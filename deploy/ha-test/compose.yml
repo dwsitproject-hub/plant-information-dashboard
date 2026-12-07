@@ -1,0 +1,77 @@
+# LOCAL two-node HA test (guide Step 3). Nothing here touches a real server or real data: its own Postgres,
+# two API nodes (what Zone A and Zone B each run) and one web container using the PRODUCTION nginx template,
+# pointed at both nodes. Driven by ha-test.sh; do not start it by hand.
+name: pid-hatest
+
+x-api: &api
+  build:
+    context: ../../Backend
+  image: pid-api:hatest
+  init: true
+  stop_grace_period: 15s
+  environment: &api-env
+    APP_ENV: hatest
+    NODE_ENV: production
+    PORT: 3010
+    DATABASE_URL: postgresql://pid_user:hatest-password@db:5432/pid_hatest
+    JWT_SECRET: hatest-jwt-secret-hatest-jwt-secret-0123456789
+    STRICT_SECRETS: "true"
+    COOKIE_SECURE: "false"
+    CORS_ORIGIN: http://127.0.0.1:8095
+    APP_PUBLIC_ORIGIN: http://127.0.0.1:8095
+    SSO_OIDC_ENABLED: "false"
+    SSO_LEGACY_BRIDGE_ENABLED: "false"
+    TRUST_PROXY: 192.168.251.0/24
+    SHUTDOWN_DRAIN_MS: "3000"
+    SHUTDOWN_FORCE_MS: "10000"
+  networks: [hatest]
+  depends_on:
+    db: { condition: service_healthy }
+
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: pid_user
+      POSTGRES_PASSWORD: hatest-password
+      POSTGRES_DB: pid_hatest
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U pid_user -d pid_hatest"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+    networks: [hatest]
+
+  api1:
+    <<: *api
+    ports: ["127.0.0.1:13001:3010"]
+    volumes:
+      - ../../Frontend/src/data:/seed/data:ro
+    environment:
+      <<: *api-env
+      SEED_DATA_DIR: /seed/data
+
+  api2:
+    <<: *api
+    ports: ["127.0.0.1:13002:3010"]
+
+  web:
+    build:
+      context: ../../Frontend
+      args: { VITE_DATA_SOURCE: api, VITE_API_URL: /api/v1 }
+    image: pid-web:hatest
+    environment:
+      PID_BACKEND_SERVERS: "server api1:3010; server api2:3010;"
+      PID_SUBNET: 192.168.251.0/24
+      PID_FE_HOST_IP: 127.0.0.1
+    volumes:
+      - ../production/nginx/pid-web.conf.template:/etc/nginx/templates/default.conf.template:ro
+    ports: ["127.0.0.1:8095:80"]
+    depends_on: [api1, api2]
+    networks: [hatest]
+
+networks:
+  hatest:
+    ipam:
+      config:
+        - subnet: 192.168.251.0/24

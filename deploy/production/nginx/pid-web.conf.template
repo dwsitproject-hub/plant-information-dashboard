@@ -54,6 +54,9 @@ server {
         proxy_pass http://pid_backend;
         proxy_http_version 1.1;
         proxy_set_header Connection "";
+        # A stopped node does not refuse the connection, it just never answers: without this cap nginx waits
+        # 60 s on it before trying the other node. 2 s, then the other node takes the request.
+        proxy_connect_timeout 2s;
         proxy_next_upstream error timeout http_502 http_503;
         proxy_next_upstream_tries 2;
         proxy_set_header Host $host;
@@ -68,6 +71,9 @@ server {
         proxy_pass http://pid_backend;
         proxy_http_version 1.1;
         proxy_set_header Connection "";
+        # A stopped node does not refuse the connection, it just never answers: without this cap nginx waits
+        # 60 s on it before trying the other node. 2 s, then the other node takes the request.
+        proxy_connect_timeout 2s;
         proxy_next_upstream error timeout http_502 http_503;
         proxy_next_upstream_tries 2;
         proxy_set_header Host $host;
