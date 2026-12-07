@@ -13,13 +13,14 @@
  */
 import dotenv from 'dotenv'
 import pg from 'pg'
+import { pgPoolConfig } from '../src/pgConfig.js'
 import { runTankGaugingPoll } from '../src/tankgauging/poll.js'
 import { runScheduledPolls } from '../src/tankgauging/schedule.js'
 
 dotenv.config()
 
 const arg = (name) => process.argv.find((a) => a.startsWith(`--${name}=`))?.slice(name.length + 3) ?? null
-const pool = new pg.Pool({ connectionString: process.env.DATABASE_URL })
+const pool = new pg.Pool(pgPoolConfig())
 
 try {
   const siteId = arg('siteId') ?? undefined

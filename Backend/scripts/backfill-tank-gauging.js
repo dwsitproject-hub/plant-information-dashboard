@@ -13,6 +13,7 @@
  */
 import dotenv from 'dotenv'
 import pg from 'pg'
+import { pgPoolConfig } from '../src/pgConfig.js'
 import { writeArchiveRounds } from '../src/tankgauging/archive.js'
 import { addDays, dayText, loadRoundSettings, localDate, roundSlots } from '../src/tankgauging/rounds.js'
 
@@ -27,7 +28,7 @@ if (sites.length === 0 || !process.env.DATABASE_URL) {
   process.exit(1)
 }
 
-const pool = new pg.Pool({ connectionString: process.env.DATABASE_URL })
+const pool = new pg.Pool(pgPoolConfig())
 const minutes = (ms) => `${Math.floor(ms / 60000)}m${String(Math.round((ms % 60000) / 1000)).padStart(2, '0')}s`
 
 /** For one site: its round times, and the rounds still missing per day, tank by tank. */

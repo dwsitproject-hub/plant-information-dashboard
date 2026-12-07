@@ -13,6 +13,7 @@
 import fs from 'node:fs'
 import dotenv from 'dotenv'
 import pg from 'pg'
+import { pgPoolConfig } from '../src/pgConfig.js'
 
 dotenv.config()
 
@@ -26,7 +27,7 @@ if (!file || !process.env.DATABASE_URL) {
 const bundle = JSON.parse(fs.readFileSync(file, 'utf8'))
 if (bundle.version !== 1) throw new Error(`Unsupported file version ${bundle.version}`)
 const t = bundle.tables
-const pool = new pg.Pool({ connectionString: process.env.DATABASE_URL })
+const pool = new pg.Pool(pgPoolConfig())
 
 // One statement per table. $1 is the table's rows as JSON.
 const STEPS = [

@@ -17,6 +17,16 @@ import tankGauging from './routes/tank-gauging.js'
 import { pool } from './db.js'
 import { errorResponse } from './errors.js'
 import { rateLimit } from './rateLimit.js'
+import { weakSecretProblems } from './startupChecks.js'
+
+// Every node must share one JWT_SECRET (HA guideline). Warn about a weak one; STRICT_SECRETS=true refuses to start.
+for (const problem of weakSecretProblems()) {
+  console.error(JSON.stringify({ level: 'warn', event: 'startup.weak_secret', problem }))
+  if (process.env.STRICT_SECRETS === 'true') process.exit(1)
+}
+
+// Set on SIGTERM: /health/ready then answers 503, so the load balancer stops sending new requests here.
+let stopping = false
 
 const app = express()
 app.disable('x-powered-by')
@@ -55,6 +65,7 @@ app.get('/api/v1/health', (_req, res) => {
 
 // Ready only when the database answers. The deploy scripts and the container healthcheck use this one.
 app.get('/api/v1/health/ready', async (_req, res) => {
+  if (stopping) return res.status(503).json({ ok: false, stopping: true })
   try {
     await Promise.race([
       pool.query('SELECT 1'),
@@ -110,17 +121,25 @@ const server = app.listen(port, () => {
   console.log(`pid-api listening on ${port}`)
 })
 
-// On stop (docker stop sends SIGTERM), finish the requests in flight, close the pool, then exit.
-let stopping = false
+// On stop (docker stop sends SIGTERM): fail /health/ready so the load balancer drains this node, optionally wait
+// SHUTDOWN_DRAIN_MS for it to notice (default 0: no wait), finish the requests in flight, close the pool, exit.
+// SHUTDOWN_FORCE_MS (default 10000) is the longest the whole stop may take; keep it below the container's
+// stop_grace_period.
+const envMs = (name, fallback) => {
+  const n = Number(process.env[name])
+  return Number.isInteger(n) && n >= 0 ? n : fallback
+}
 function shutdown(signal) {
   if (stopping) return
   stopping = true
   console.log(`pid-api ${signal}: closing`)
-  const force = setTimeout(() => process.exit(1), 10_000)
+  const force = setTimeout(() => process.exit(1), envMs('SHUTDOWN_FORCE_MS', 10_000))
   force.unref()
-  server.close(() => {
-    pool.end().finally(() => process.exit(0))
-  })
+  setTimeout(() => {
+    server.close(() => {
+      pool.end().finally(() => process.exit(0))
+    })
+  }, envMs('SHUTDOWN_DRAIN_MS', 0))
 }
 process.on('SIGTERM', () => shutdown('SIGTERM'))
 process.on('SIGINT', () => shutdown('SIGINT'))

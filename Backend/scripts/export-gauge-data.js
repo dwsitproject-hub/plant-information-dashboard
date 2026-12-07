@@ -16,6 +16,7 @@ import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import dotenv from 'dotenv'
 import pg from 'pg'
+import { pgPoolConfig } from '../src/pgConfig.js'
 
 dotenv.config()
 const here = path.dirname(fileURLToPath(import.meta.url))
@@ -34,7 +35,7 @@ if (sites.length === 0 || !process.env.DATABASE_URL) {
   process.exit(1)
 }
 
-const pool = new pg.Pool({ connectionString: process.env.DATABASE_URL })
+const pool = new pg.Pool(pgPoolConfig())
 const rows = async (sql, params) => (await pool.query(sql, params)).rows.map((row) => row.j)
 
 try {

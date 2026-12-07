@@ -3,12 +3,13 @@ import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import dotenv from 'dotenv'
 import pg from 'pg'
+import { pgPoolConfig } from '../src/pgConfig.js'
 
 dotenv.config()
 
 const here = path.dirname(fileURLToPath(import.meta.url))
 const dir = path.join(here, '../migrations')
-const pool = new pg.Pool({ connectionString: process.env.DATABASE_URL })
+const pool = new pg.Pool(pgPoolConfig())
 
 // Any fixed number; two migrate runs (for example a deploy and a manual run) wait for each other.
 const LOCK_KEY = 74_210_311

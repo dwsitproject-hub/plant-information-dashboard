@@ -57,7 +57,7 @@ PuTTY on each server:
 ss -ltn | grep -E ':(3011|3091) '
 ```
 Expected: prints nothing. If a port is taken, the preflight prints the first free one; put it in
-`/opt/pid/.env` as `PID_API_BIND=172.28.80.51:<port>` (BE) and `PID_BACKEND_URL=http://172.28.80.51:<port>`
+`/opt/pid/.env` as `PID_API_BIND=172.28.80.51:<port>` (BE) and `PID_BACKEND_SERVERS=server 172.28.80.51:<port>;` (replaces the old `PID_BACKEND_URL`; two nodes = two `server host:port;` entries)
 (FE), or `PID_WEB_BIND=172.28.80.50:<port>` (FE), and use that number wherever this guide says 3011 / 3091.
 
 Nothing here can cut other apps off from the NAS: PID's Docker network gets a fixed subnet chosen by the

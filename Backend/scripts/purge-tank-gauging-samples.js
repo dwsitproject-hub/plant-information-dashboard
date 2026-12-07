@@ -7,11 +7,12 @@
  */
 import dotenv from 'dotenv'
 import pg from 'pg'
+import { pgPoolConfig } from '../src/pgConfig.js'
 import { purgeSamples } from '../src/tankgauging/purge.js'
 
 dotenv.config()
 
-const pool = new pg.Pool({ connectionString: process.env.DATABASE_URL })
+const pool = new pg.Pool(pgPoolConfig())
 try {
   console.log(JSON.stringify(await purgeSamples(pool), null, 2))
 } catch (error) {

@@ -22,10 +22,11 @@ name: pid-prod
 services:
   pid-api:
     image: pid-api:production
-    container_name: pid-api
+    container_name: ${PID_API_CONTAINER:-pid-api}
     restart: unless-stopped
     init: true
-    stop_grace_period: 15s
+    # Longer than SHUTDOWN_DRAIN_MS + SHUTDOWN_FORCE_MS (production.env), so Docker never kills it first.
+    stop_grace_period: 30s
     env_file:
       - ./production.env
       - path: ./secrets.production.env

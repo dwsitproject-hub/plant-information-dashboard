@@ -1,4 +1,5 @@
 import pg from 'pg'
+import { pgPoolConfig } from './pgConfig.js'
 
 const { Pool } = pg
 
@@ -13,7 +14,7 @@ const int = (value, fallback) => {
 // proxy gives up, and a runaway query cannot hold a connection. PG_POOL_MAX and PG_STATEMENT_TIMEOUT_MS
 // override the defaults.
 export const pool = new Pool({
-  connectionString: process.env.DATABASE_URL,
+  ...pgPoolConfig(), // DATABASE_URL, plus DATABASE_SSL_MODE / DATABASE_SSL_CA when set
   max: int(process.env.PG_POOL_MAX, 10),
   connectionTimeoutMillis: 10_000,
   idleTimeoutMillis: 30_000,
