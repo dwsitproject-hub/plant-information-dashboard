@@ -44,3 +44,1653 @@ Skipped because there was no data
 
 The sync finished and the inserted days match the database.
 
+Status: OK
+Finished: 23 Oct 2026, 16:31 Asia/Jakarta
+Duration: 9s
+Form: F/QCO-002 Daily Quality Refinery
+Range: 2026-10-21 through 2026-10-23 (3 days)
+Source: https://logsheet-builder.gamasap.com/report/index/54c4be2f-6076-4f6e-b897-90f12622d142
+
+Result
+- Inserted: 3 days
+- Skipped (no data): 0 days
+- Failed: 0 days
+
+Inserted
+Date         Unit          Readings  Database
+2026-10-21   refinery150   24        match
+2026-10-22   refinery150   24        match
+2026-10-23   refinery150   8         match
+
+The sync finished and the inserted days match the database.
+
+Status: OK
+Finished: 26 Oct 2026, 08:24 Asia/Jakarta
+Duration: 17s
+Form: F/QCO-002 Daily Quality Refinery
+Range: 2026-10-21 through 2026-10-26 (6 days)
+Source: https://logsheet-builder.gamasap.com/report/index/54c4be2f-6076-4f6e-b897-90f12622d142
+
+Result
+- Inserted: 4 days
+- Skipped (no data): 2 days
+- Failed: 0 days
+
+Inserted
+Date         Unit          Readings  Database
+2026-10-21   refinery150   24        match
+2026-10-22   refinery150   24        match
+2026-10-23   refinery150   24        match
+2026-10-24   refinery150   24        match
+
+Skipped because there was no data
+2026-10-25   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-26   no tickets
+
+The sync finished and the inserted days match the database.
+
+Status: OK
+Finished: 26 Oct 2026, 16:01 Asia/Jakarta
+Duration: 22s
+Form: F/QCO-002 Daily Quality Refinery
+Range: 2026-10-21 through 2026-10-26 (6 days)
+Source: https://logsheet-builder.gamasap.com/report/index/54c4be2f-6076-4f6e-b897-90f12622d142
+
+Result
+- Inserted: 4 days
+- Skipped (no data): 2 days
+- Failed: 0 days
+
+Inserted
+Date         Unit          Readings  Database
+2026-10-21   refinery150   24        match
+2026-10-22   refinery150   24        match
+2026-10-23   refinery150   24        match
+2026-10-24   refinery150   24        match
+
+Skipped because there was no data
+2026-10-25   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-26   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+
+The sync finished and the inserted days match the database.
+
+Status: OK
+Finished: 27 Oct 2026, 12:37 Asia/Jakarta
+Duration: 22s
+Form: F/QCO-002 Daily Quality Refinery
+Range: 2026-10-21 through 2026-10-27 (7 days)
+Source: https://logsheet-builder.gamasap.com/report/index/54c4be2f-6076-4f6e-b897-90f12622d142
+
+Result
+- Inserted: 5 days
+- Skipped (no data): 2 days
+- Failed: 0 days
+
+Inserted
+Date         Unit          Readings  Database
+2026-10-21   refinery150   24        match
+2026-10-22   refinery150   24        match
+2026-10-23   refinery150   24        match
+2026-10-24   refinery150   24        match
+2026-10-27   refinery150   4         match
+
+Skipped because there was no data
+2026-10-25   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-26   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+
+The sync finished and the inserted days match the database.
+
+Status: OK
+Finished: 27 Oct 2026, 16:11 Asia/Jakarta
+Duration: 33s
+Form: F/QCO-002 Daily Quality Refinery
+Range: 2026-10-21 through 2026-10-27 (7 days)
+Source: https://logsheet-builder.gamasap.com/report/index/54c4be2f-6076-4f6e-b897-90f12622d142
+
+Result
+- Inserted: 4 days
+- Skipped (no data): 3 days
+- Failed: 0 days
+
+Inserted
+Date         Unit          Readings  Database
+2026-10-21   refinery150   24        match
+2026-10-22   refinery150   24        match
+2026-10-23   refinery150   24        match
+2026-10-24   refinery150   24        match
+
+Skipped because there was no data
+2026-10-25   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-26   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-27   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+
+The sync finished and the inserted days match the database.
+
+Status: FAILED
+Finished: 28 Oct 2026, 16:19 Asia/Jakarta
+Duration: 149s
+Form: F/QCO-002 Daily Quality Refinery
+Range: 2026-10-21 through 2026-10-28 (8 days)
+Source: https://logsheet-builder.gamasap.com/report/index/54c4be2f-6076-4f6e-b897-90f12622d142
+
+Result
+- Inserted: 4 days
+- Skipped (no data): 3 days
+- Failed: 1 days
+
+Inserted
+Date         Unit          Readings  Database
+2026-10-21   refinery150   24        match
+2026-10-22   refinery150   24        match
+2026-10-23   refinery150   24        match
+2026-10-24   refinery150   24        match
+
+Skipped because there was no data
+2026-10-26   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-27   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-28   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+
+Failed
+2026-10-25   fetch failed
+
+Status: OK
+Finished: 29 Oct 2026, 10:26 Asia/Jakarta
+Duration: 31s
+Form: F/QCO-002 Daily Quality Refinery
+Range: 2026-10-21 through 2026-10-29 (9 days)
+Source: https://logsheet-builder.gamasap.com/report/index/54c4be2f-6076-4f6e-b897-90f12622d142
+
+Result
+- Inserted: 4 days
+- Skipped (no data): 5 days
+- Failed: 0 days
+
+Inserted
+Date         Unit          Readings  Database
+2026-10-21   refinery150   24        match
+2026-10-22   refinery150   24        match
+2026-10-23   refinery150   24        match
+2026-10-24   refinery150   24        match
+
+Skipped because there was no data
+2026-10-25   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-26   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-27   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-28   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-29   no tickets
+
+The sync finished and the inserted days match the database.
+
+Status: OK
+Finished: 29 Oct 2026, 10:48 Asia/Jakarta
+Duration: 32s
+Form: F/QCO-002 Daily Quality Refinery
+Range: 2026-10-21 through 2026-10-29 (9 days)
+Source: https://logsheet-builder.gamasap.com/report/index/54c4be2f-6076-4f6e-b897-90f12622d142
+
+Result
+- Inserted: 4 days
+- Skipped (no data): 5 days
+- Failed: 0 days
+
+Inserted
+Date         Unit          Readings  Database
+2026-10-21   refinery150   24        match
+2026-10-22   refinery150   24        match
+2026-10-23   refinery150   24        match
+2026-10-24   refinery150   24        match
+
+Skipped because there was no data
+2026-10-25   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-26   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-27   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-28   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-29   no tickets
+
+The sync finished and the inserted days match the database.
+
+Status: OK
+Finished: 30 Oct 2026, 16:01 Asia/Jakarta
+Duration: 39s
+Form: F/QCO-002 Daily Quality Refinery
+Range: 2026-10-21 through 2026-10-30 (10 days)
+Source: https://logsheet-builder.gamasap.com/report/index/54c4be2f-6076-4f6e-b897-90f12622d142
+
+Result
+- Inserted: 4 days
+- Skipped (no data): 6 days
+- Failed: 0 days
+
+Inserted
+Date         Unit          Readings  Database
+2026-10-21   refinery150   24        match
+2026-10-22   refinery150   24        match
+2026-10-23   refinery150   24        match
+2026-10-24   refinery150   24        match
+
+Skipped because there was no data
+2026-10-25   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-26   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-27   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-28   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-29   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-30   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+
+The sync finished and the inserted days match the database.
+
+Status: OK
+Finished: 02 Nov 2026, 16:01 Asia/Jakarta
+Duration: 47s
+Form: F/QCO-002 Daily Quality Refinery
+Range: 2026-10-21 through 2026-11-02 (13 days)
+Source: https://logsheet-builder.gamasap.com/report/index/54c4be2f-6076-4f6e-b897-90f12622d142
+
+Result
+- Inserted: 4 days
+- Skipped (no data): 9 days
+- Failed: 0 days
+
+Inserted
+Date         Unit          Readings  Database
+2026-10-21   refinery150   24        match
+2026-10-22   refinery150   24        match
+2026-10-23   refinery150   24        match
+2026-10-24   refinery150   24        match
+
+Skipped because there was no data
+2026-10-25   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-26   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-27   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-28   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-29   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-30   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-31   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-01   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-02   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+
+The sync finished and the inserted days match the database.
+
+Status: OK
+Finished: 03 Nov 2026, 16:48 Asia/Jakarta
+Duration: 58s
+Form: F/QCO-002 Daily Quality Refinery
+Range: 2026-10-21 through 2026-11-03 (14 days)
+Source: https://logsheet-builder.gamasap.com/report/index/54c4be2f-6076-4f6e-b897-90f12622d142
+
+Result
+- Inserted: 4 days
+- Skipped (no data): 10 days
+- Failed: 0 days
+
+Inserted
+Date         Unit          Readings  Database
+2026-10-21   refinery150   24        match
+2026-10-22   refinery150   24        match
+2026-10-23   refinery150   24        match
+2026-10-24   refinery150   24        match
+
+Skipped because there was no data
+2026-10-25   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-26   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-27   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-28   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-29   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-30   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-31   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-01   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-02   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-03   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+
+The sync finished and the inserted days match the database.
+
+Status: OK
+Finished: 04 Nov 2026, 16:02 Asia/Jakarta
+Duration: 55s
+Form: F/QCO-002 Daily Quality Refinery
+Range: 2026-10-21 through 2026-11-04 (15 days)
+Source: https://logsheet-builder.gamasap.com/report/index/54c4be2f-6076-4f6e-b897-90f12622d142
+
+Result
+- Inserted: 4 days
+- Skipped (no data): 11 days
+- Failed: 0 days
+
+Inserted
+Date         Unit          Readings  Database
+2026-10-21   refinery150   24        match
+2026-10-22   refinery150   24        match
+2026-10-23   refinery150   24        match
+2026-10-24   refinery150   24        match
+
+Skipped because there was no data
+2026-10-25   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-26   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-27   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-28   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-29   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-30   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-31   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-01   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-02   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-03   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-04   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+
+The sync finished and the inserted days match the database.
+
+Status: OK
+Finished: 05 Nov 2026, 16:02 Asia/Jakarta
+Duration: 74s
+Form: F/QCO-002 Daily Quality Refinery
+Range: 2026-10-21 through 2026-11-05 (16 days)
+Source: https://logsheet-builder.gamasap.com/report/index/54c4be2f-6076-4f6e-b897-90f12622d142
+
+Result
+- Inserted: 4 days
+- Skipped (no data): 12 days
+- Failed: 0 days
+
+Inserted
+Date         Unit          Readings  Database
+2026-10-21   refinery150   24        match
+2026-10-22   refinery150   24        match
+2026-10-23   refinery150   24        match
+2026-10-24   refinery150   24        match
+
+Skipped because there was no data
+2026-10-25   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-26   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-27   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-28   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-29   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-30   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-31   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-01   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-02   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-03   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-04   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-05   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+
+The sync finished and the inserted days match the database.
+
+Status: OK
+Finished: 06 Nov 2026, 16:03 Asia/Jakarta
+Duration: 124s
+Form: F/QCO-002 Daily Quality Refinery
+Range: 2026-10-21 through 2026-11-06 (17 days)
+Source: https://logsheet-builder.gamasap.com/report/index/54c4be2f-6076-4f6e-b897-90f12622d142
+
+Result
+- Inserted: 4 days
+- Skipped (no data): 13 days
+- Failed: 0 days
+
+Inserted
+Date         Unit          Readings  Database
+2026-10-21   refinery150   24        match
+2026-10-22   refinery150   24        match
+2026-10-23   refinery150   24        match
+2026-10-24   refinery150   24        match
+
+Skipped because there was no data
+2026-10-25   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-26   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-27   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-28   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-29   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-30   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-31   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-01   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-02   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-03   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-04   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-05   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-06   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+
+The sync finished and the inserted days match the database.
+
+Status: OK
+Finished: 09 Nov 2026, 08:23 Asia/Jakarta
+Duration: 70s
+Form: F/QCO-002 Daily Quality Refinery
+Range: 2026-10-21 through 2026-11-09 (20 days)
+Source: https://logsheet-builder.gamasap.com/report/index/54c4be2f-6076-4f6e-b897-90f12622d142
+
+Result
+- Inserted: 4 days
+- Skipped (no data): 16 days
+- Failed: 0 days
+
+Inserted
+Date         Unit          Readings  Database
+2026-10-21   refinery150   24        match
+2026-10-22   refinery150   24        match
+2026-10-23   refinery150   24        match
+2026-10-24   refinery150   24        match
+
+Skipped because there was no data
+2026-10-25   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-26   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-27   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-28   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-29   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-30   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-31   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-01   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-02   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-03   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-04   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-05   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-06   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-07   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-08   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-09   no tickets
+
+The sync finished and the inserted days match the database.
+
+Status: OK
+Finished: 09 Nov 2026, 16:02 Asia/Jakarta
+Duration: 80s
+Form: F/QCO-002 Daily Quality Refinery
+Range: 2026-10-21 through 2026-11-09 (20 days)
+Source: https://logsheet-builder.gamasap.com/report/index/54c4be2f-6076-4f6e-b897-90f12622d142
+
+Result
+- Inserted: 4 days
+- Skipped (no data): 16 days
+- Failed: 0 days
+
+Inserted
+Date         Unit          Readings  Database
+2026-10-21   refinery150   24        match
+2026-10-22   refinery150   24        match
+2026-10-23   refinery150   24        match
+2026-10-24   refinery150   24        match
+
+Skipped because there was no data
+2026-10-25   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-26   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-27   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-28   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-29   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-30   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-31   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-01   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-02   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-03   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-04   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-05   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-06   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-07   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-08   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-09   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+
+The sync finished and the inserted days match the database.
+
+Status: OK
+Finished: 10 Nov 2026, 16:02 Asia/Jakarta
+Duration: 95s
+Form: F/QCO-002 Daily Quality Refinery
+Range: 2026-10-21 through 2026-11-10 (21 days)
+Source: https://logsheet-builder.gamasap.com/report/index/54c4be2f-6076-4f6e-b897-90f12622d142
+
+Result
+- Inserted: 4 days
+- Skipped (no data): 17 days
+- Failed: 0 days
+
+Inserted
+Date         Unit          Readings  Database
+2026-10-21   refinery150   24        match
+2026-10-22   refinery150   24        match
+2026-10-23   refinery150   24        match
+2026-10-24   refinery150   24        match
+
+Skipped because there was no data
+2026-10-25   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-26   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-27   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-28   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-29   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-30   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-31   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-01   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-02   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-03   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-04   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-05   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-06   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-07   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-08   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-09   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-10   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+
+The sync finished and the inserted days match the database.
+
+Status: OK
+Finished: 11 Nov 2026, 16:02 Asia/Jakarta
+Duration: 97s
+Form: F/QCO-002 Daily Quality Refinery
+Range: 2026-10-21 through 2026-11-11 (22 days)
+Source: https://logsheet-builder.gamasap.com/report/index/54c4be2f-6076-4f6e-b897-90f12622d142
+
+Result
+- Inserted: 4 days
+- Skipped (no data): 18 days
+- Failed: 0 days
+
+Inserted
+Date         Unit          Readings  Database
+2026-10-21   refinery150   24        match
+2026-10-22   refinery150   24        match
+2026-10-23   refinery150   24        match
+2026-10-24   refinery150   24        match
+
+Skipped because there was no data
+2026-10-25   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-26   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-27   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-28   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-29   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-30   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-31   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-01   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-02   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-03   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-04   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-05   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-06   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-07   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-08   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-09   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-10   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-11   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+
+The sync finished and the inserted days match the database.
+
+Status: OK
+Finished: 12 Nov 2026, 16:02 Asia/Jakarta
+Duration: 109s
+Form: F/QCO-002 Daily Quality Refinery
+Range: 2026-10-21 through 2026-11-12 (23 days)
+Source: https://logsheet-builder.gamasap.com/report/index/54c4be2f-6076-4f6e-b897-90f12622d142
+
+Result
+- Inserted: 4 days
+- Skipped (no data): 19 days
+- Failed: 0 days
+
+Inserted
+Date         Unit          Readings  Database
+2026-10-21   refinery150   24        match
+2026-10-22   refinery150   24        match
+2026-10-23   refinery150   24        match
+2026-10-24   refinery150   24        match
+
+Skipped because there was no data
+2026-10-25   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-26   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-27   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-28   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-29   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-30   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-31   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-01   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-02   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-03   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-04   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-05   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-06   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-07   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-08   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-09   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-10   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-11   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-12   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+
+The sync finished and the inserted days match the database.
+
+Status: OK
+Finished: 13 Nov 2026, 16:02 Asia/Jakarta
+Duration: 112s
+Form: F/QCO-002 Daily Quality Refinery
+Range: 2026-10-21 through 2026-11-13 (24 days)
+Source: https://logsheet-builder.gamasap.com/report/index/54c4be2f-6076-4f6e-b897-90f12622d142
+
+Result
+- Inserted: 4 days
+- Skipped (no data): 20 days
+- Failed: 0 days
+
+Inserted
+Date         Unit          Readings  Database
+2026-10-21   refinery150   24        match
+2026-10-22   refinery150   24        match
+2026-10-23   refinery150   24        match
+2026-10-24   refinery150   24        match
+
+Skipped because there was no data
+2026-10-25   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-26   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-27   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-28   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-29   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-30   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-31   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-01   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-02   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-03   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-04   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-05   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-06   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-07   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-08   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-09   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-10   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-11   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-12   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-13   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+
+The sync finished and the inserted days match the database.
+
+Status: OK
+Finished: 16 Nov 2026, 08:53 Asia/Jakarta
+Duration: 91s
+Form: F/QCO-002 Daily Quality Refinery
+Range: 2026-10-21 through 2026-11-16 (27 days)
+Source: https://logsheet-builder.gamasap.com/report/index/54c4be2f-6076-4f6e-b897-90f12622d142
+
+Result
+- Inserted: 4 days
+- Skipped (no data): 23 days
+- Failed: 0 days
+
+Inserted
+Date         Unit          Readings  Database
+2026-10-21   refinery150   24        match
+2026-10-22   refinery150   24        match
+2026-10-23   refinery150   24        match
+2026-10-24   refinery150   24        match
+
+Skipped because there was no data
+2026-10-25   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-26   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-27   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-28   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-29   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-30   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-31   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-01   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-02   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-03   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-04   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-05   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-06   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-07   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-08   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-09   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-10   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-11   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-12   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-13   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-14   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-15   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-16   no tickets
+
+The sync finished and the inserted days match the database.
+
+Status: OK
+Finished: 16 Nov 2026, 16:02 Asia/Jakarta
+Duration: 112s
+Form: F/QCO-002 Daily Quality Refinery
+Range: 2026-10-21 through 2026-11-16 (27 days)
+Source: https://logsheet-builder.gamasap.com/report/index/54c4be2f-6076-4f6e-b897-90f12622d142
+
+Result
+- Inserted: 4 days
+- Skipped (no data): 23 days
+- Failed: 0 days
+
+Inserted
+Date         Unit          Readings  Database
+2026-10-21   refinery150   24        match
+2026-10-22   refinery150   24        match
+2026-10-23   refinery150   24        match
+2026-10-24   refinery150   24        match
+
+Skipped because there was no data
+2026-10-25   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-26   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-27   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-28   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-29   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-30   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-31   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-01   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-02   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-03   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-04   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-05   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-06   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-07   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-08   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-09   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-10   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-11   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-12   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-13   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-14   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-15   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-16   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+
+The sync finished and the inserted days match the database.
+
+Status: OK
+Finished: 17 Nov 2026, 16:02 Asia/Jakarta
+Duration: 105s
+Form: F/QCO-002 Daily Quality Refinery
+Range: 2026-10-21 through 2026-11-17 (28 days)
+Source: https://logsheet-builder.gamasap.com/report/index/54c4be2f-6076-4f6e-b897-90f12622d142
+
+Result
+- Inserted: 4 days
+- Skipped (no data): 24 days
+- Failed: 0 days
+
+Inserted
+Date         Unit          Readings  Database
+2026-10-21   refinery150   24        match
+2026-10-22   refinery150   24        match
+2026-10-23   refinery150   24        match
+2026-10-24   refinery150   24        match
+
+Skipped because there was no data
+2026-10-25   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-26   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-27   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-28   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-29   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-30   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-31   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-01   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-02   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-03   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-04   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-05   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-06   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-07   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-08   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-09   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-10   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-11   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-12   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-13   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-14   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-15   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-16   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-17   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+
+The sync finished and the inserted days match the database.
+
+Status: OK
+Finished: 18 Nov 2026, 16:02 Asia/Jakarta
+Duration: 123s
+Form: F/QCO-002 Daily Quality Refinery
+Range: 2026-10-21 through 2026-11-18 (29 days)
+Source: https://logsheet-builder.gamasap.com/report/index/54c4be2f-6076-4f6e-b897-90f12622d142
+
+Result
+- Inserted: 4 days
+- Skipped (no data): 25 days
+- Failed: 0 days
+
+Inserted
+Date         Unit          Readings  Database
+2026-10-21   refinery150   24        match
+2026-10-22   refinery150   24        match
+2026-10-23   refinery150   24        match
+2026-10-24   refinery150   24        match
+
+Skipped because there was no data
+2026-10-25   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-26   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-27   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-28   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-29   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-30   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-31   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-01   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-02   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-03   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-04   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-05   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-06   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-07   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-08   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-09   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-10   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-11   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-12   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-13   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-14   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-15   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-16   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-17   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-18   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+
+The sync finished and the inserted days match the database.
+
+Status: OK
+Finished: 20 Nov 2026, 16:02 Asia/Jakarta
+Duration: 148s
+Form: F/QCO-002 Daily Quality Refinery
+Range: 2026-10-21 through 2026-11-20 (31 days)
+Source: https://logsheet-builder.gamasap.com/report/index/54c4be2f-6076-4f6e-b897-90f12622d142
+
+Result
+- Inserted: 4 days
+- Skipped (no data): 27 days
+- Failed: 0 days
+
+Inserted
+Date         Unit          Readings  Database
+2026-10-21   refinery150   24        match
+2026-10-22   refinery150   24        match
+2026-10-23   refinery150   24        match
+2026-10-24   refinery150   24        match
+
+Skipped because there was no data
+2026-10-25   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-26   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-27   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-28   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-29   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-30   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-31   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-01   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-02   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-03   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-04   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-05   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-06   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-07   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-08   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-09   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-10   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-11   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-12   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-13   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-14   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-15   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-16   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-17   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-18   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-19   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-20   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+
+The sync finished and the inserted days match the database.
+
+Status: OK
+Finished: 23 Nov 2026, 09:40 Asia/Jakarta
+Duration: 135s
+Form: F/QCO-002 Daily Quality Refinery
+Range: 2026-10-21 through 2026-11-23 (34 days)
+Source: https://logsheet-builder.gamasap.com/report/index/54c4be2f-6076-4f6e-b897-90f12622d142
+
+Result
+- Inserted: 4 days
+- Skipped (no data): 30 days
+- Failed: 0 days
+
+Inserted
+Date         Unit          Readings  Database
+2026-10-21   refinery150   24        match
+2026-10-22   refinery150   24        match
+2026-10-23   refinery150   24        match
+2026-10-24   refinery150   24        match
+
+Skipped because there was no data
+2026-10-25   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-26   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-27   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-28   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-29   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-30   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-31   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-01   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-02   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-03   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-04   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-05   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-06   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-07   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-08   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-09   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-10   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-11   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-12   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-13   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-14   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-15   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-16   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-17   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-18   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-19   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-20   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-21   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-22   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-23   no tickets
+
+The sync finished and the inserted days match the database.
+
+Status: OK
+Finished: 23 Nov 2026, 16:05 Asia/Jakarta
+Duration: 132s
+Form: F/QCO-002 Daily Quality Refinery
+Range: 2026-10-21 through 2026-11-23 (34 days)
+Source: https://logsheet-builder.gamasap.com/report/index/54c4be2f-6076-4f6e-b897-90f12622d142
+
+Result
+- Inserted: 4 days
+- Skipped (no data): 30 days
+- Failed: 0 days
+
+Inserted
+Date         Unit          Readings  Database
+2026-10-21   refinery150   24        match
+2026-10-22   refinery150   24        match
+2026-10-23   refinery150   24        match
+2026-10-24   refinery150   24        match
+
+Skipped because there was no data
+2026-10-25   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-26   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-27   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-28   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-29   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-30   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-31   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-01   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-02   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-03   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-04   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-05   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-06   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-07   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-08   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-09   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-10   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-11   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-12   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-13   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-14   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-15   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-16   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-17   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-18   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-19   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-20   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-21   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-22   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-23   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+
+The sync finished and the inserted days match the database.
+
+Status: OK
+Finished: 24 Nov 2026, 16:03 Asia/Jakarta
+Duration: 148s
+Form: F/QCO-002 Daily Quality Refinery
+Range: 2026-10-21 through 2026-11-24 (35 days)
+Source: https://logsheet-builder.gamasap.com/report/index/54c4be2f-6076-4f6e-b897-90f12622d142
+
+Result
+- Inserted: 4 days
+- Skipped (no data): 31 days
+- Failed: 0 days
+
+Inserted
+Date         Unit          Readings  Database
+2026-10-21   refinery150   24        match
+2026-10-22   refinery150   24        match
+2026-10-23   refinery150   24        match
+2026-10-24   refinery150   24        match
+
+Skipped because there was no data
+2026-10-25   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-26   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-27   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-28   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-29   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-30   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-31   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-01   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-02   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-03   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-04   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-05   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-06   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-07   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-08   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-09   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-10   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-11   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-12   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-13   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-14   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-15   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-16   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-17   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-18   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-19   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-20   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-21   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-22   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-23   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-24   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+
+The sync finished and the inserted days match the database.
+
+Status: OK
+Finished: 25 Nov 2026, 16:03 Asia/Jakarta
+Duration: 153s
+Form: F/QCO-002 Daily Quality Refinery
+Range: 2026-10-21 through 2026-11-25 (36 days)
+Source: https://logsheet-builder.gamasap.com/report/index/54c4be2f-6076-4f6e-b897-90f12622d142
+
+Result
+- Inserted: 4 days
+- Skipped (no data): 32 days
+- Failed: 0 days
+
+Inserted
+Date         Unit          Readings  Database
+2026-10-21   refinery150   24        match
+2026-10-22   refinery150   24        match
+2026-10-23   refinery150   24        match
+2026-10-24   refinery150   24        match
+
+Skipped because there was no data
+2026-10-25   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-26   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-27   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-28   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-29   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-30   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-31   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-01   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-02   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-03   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-04   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-05   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-06   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-07   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-08   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-09   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-10   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-11   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-12   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-13   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-14   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-15   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-16   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-17   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-18   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-19   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-20   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-21   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-22   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-23   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-24   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-25   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+
+The sync finished and the inserted days match the database.
+
+Status: OK
+Finished: 26 Nov 2026, 16:08 Asia/Jakarta
+Duration: 132s
+Form: F/QCO-002 Daily Quality Refinery
+Range: 2026-10-21 through 2026-11-26 (37 days)
+Source: https://logsheet-builder.gamasap.com/report/index/54c4be2f-6076-4f6e-b897-90f12622d142
+
+Result
+- Inserted: 4 days
+- Skipped (no data): 33 days
+- Failed: 0 days
+
+Inserted
+Date         Unit          Readings  Database
+2026-10-21   refinery150   24        match
+2026-10-22   refinery150   24        match
+2026-10-23   refinery150   24        match
+2026-10-24   refinery150   24        match
+
+Skipped because there was no data
+2026-10-25   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-26   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-27   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-28   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-29   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-30   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-31   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-01   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-02   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-03   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-04   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-05   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-06   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-07   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-08   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-09   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-10   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-11   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-12   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-13   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-14   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-15   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-16   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-17   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-18   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-19   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-20   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-21   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-22   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-23   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-24   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-25   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-26   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+
+The sync finished and the inserted days match the database.
+
+Status: OK
+Finished: 27 Nov 2026, 16:03 Asia/Jakarta
+Duration: 175s
+Form: F/QCO-002 Daily Quality Refinery
+Range: 2026-10-21 through 2026-11-27 (38 days)
+Source: https://logsheet-builder.gamasap.com/report/index/54c4be2f-6076-4f6e-b897-90f12622d142
+
+Result
+- Inserted: 4 days
+- Skipped (no data): 34 days
+- Failed: 0 days
+
+Inserted
+Date         Unit          Readings  Database
+2026-10-21   refinery150   24        match
+2026-10-22   refinery150   24        match
+2026-10-23   refinery150   24        match
+2026-10-24   refinery150   24        match
+
+Skipped because there was no data
+2026-10-25   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-26   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-27   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-28   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-29   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-30   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-31   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-01   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-02   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-03   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-04   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-05   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-06   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-07   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-08   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-09   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-10   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-11   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-12   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-13   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-14   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-15   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-16   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-17   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-18   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-19   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-20   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-21   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-22   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-23   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-24   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-25   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-26   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-27   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+
+The sync finished and the inserted days match the database.
+
+Status: OK
+Finished: 30 Nov 2026, 08:33 Asia/Jakarta
+Duration: 180s
+Form: F/QCO-002 Daily Quality Refinery
+Range: 2026-10-21 through 2026-11-30 (41 days)
+Source: https://logsheet-builder.gamasap.com/report/index/54c4be2f-6076-4f6e-b897-90f12622d142
+
+Result
+- Inserted: 4 days
+- Skipped (no data): 37 days
+- Failed: 0 days
+
+Inserted
+Date         Unit          Readings  Database
+2026-10-21   refinery150   24        match
+2026-10-22   refinery150   24        match
+2026-10-23   refinery150   24        match
+2026-10-24   refinery150   24        match
+
+Skipped because there was no data
+2026-10-25   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-26   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-27   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-28   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-29   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-30   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-31   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-01   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-02   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-03   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-04   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-05   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-06   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-07   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-08   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-09   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-10   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-11   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-12   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-13   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-14   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-15   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-16   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-17   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-18   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-19   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-20   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-21   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-22   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-23   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-24   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-25   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-26   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-27   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-28   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-29   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-30   no tickets
+
+The sync finished and the inserted days match the database.
+
+Status: OK
+Finished: 30 Nov 2026, 16:03 Asia/Jakarta
+Duration: 170s
+Form: F/QCO-002 Daily Quality Refinery
+Range: 2026-10-21 through 2026-11-30 (41 days)
+Source: https://logsheet-builder.gamasap.com/report/index/54c4be2f-6076-4f6e-b897-90f12622d142
+
+Result
+- Inserted: 4 days
+- Skipped (no data): 37 days
+- Failed: 0 days
+
+Inserted
+Date         Unit          Readings  Database
+2026-10-21   refinery150   24        match
+2026-10-22   refinery150   24        match
+2026-10-23   refinery150   24        match
+2026-10-24   refinery150   24        match
+
+Skipped because there was no data
+2026-10-25   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-26   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-27   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-28   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-29   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-30   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-31   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-01   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-02   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-03   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-04   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-05   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-06   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-07   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-08   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-09   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-10   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-11   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-12   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-13   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-14   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-15   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-16   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-17   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-18   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-19   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-20   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-21   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-22   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-23   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-24   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-25   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-26   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-27   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-28   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-29   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-30   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+
+The sync finished and the inserted days match the database.
+
+Status: OK
+Finished: 01 Dec 2026, 16:03 Asia/Jakarta
+Duration: 182s
+Form: F/QCO-002 Daily Quality Refinery
+Range: 2026-10-21 through 2026-12-01 (42 days)
+Source: https://logsheet-builder.gamasap.com/report/index/54c4be2f-6076-4f6e-b897-90f12622d142
+
+Result
+- Inserted: 4 days
+- Skipped (no data): 38 days
+- Failed: 0 days
+
+Inserted
+Date         Unit          Readings  Database
+2026-10-21   refinery150   24        match
+2026-10-22   refinery150   24        match
+2026-10-23   refinery150   24        match
+2026-10-24   refinery150   24        match
+
+Skipped because there was no data
+2026-10-25   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-26   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-27   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-28   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-29   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-30   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-31   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-01   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-02   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-03   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-04   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-05   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-06   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-07   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-08   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-09   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-10   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-11   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-12   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-13   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-14   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-15   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-16   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-17   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-18   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-19   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-20   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-21   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-22   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-23   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-24   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-25   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-26   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-27   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-28   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-29   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-30   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-12-01   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+
+The sync finished and the inserted days match the database.
+
+Status: OK
+Finished: 02 Dec 2026, 16:21 Asia/Jakarta
+Duration: 200s
+Form: F/QCO-002 Daily Quality Refinery
+Range: 2026-10-21 through 2026-12-02 (43 days)
+Source: https://logsheet-builder.gamasap.com/report/index/54c4be2f-6076-4f6e-b897-90f12622d142
+
+Result
+- Inserted: 4 days
+- Skipped (no data): 39 days
+- Failed: 0 days
+
+Inserted
+Date         Unit          Readings  Database
+2026-10-21   refinery150   24        match
+2026-10-22   refinery150   24        match
+2026-10-23   refinery150   24        match
+2026-10-24   refinery150   24        match
+
+Skipped because there was no data
+2026-10-25   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-26   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-27   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-28   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-29   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-30   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-31   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-01   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-02   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-03   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-04   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-05   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-06   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-07   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-08   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-09   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-10   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-11   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-12   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-13   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-14   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-15   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-16   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-17   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-18   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-19   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-20   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-21   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-22   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-23   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-24   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-25   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-26   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-27   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-28   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-29   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-30   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-12-01   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-12-02   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+
+The sync finished and the inserted days match the database.
+
+Status: OK
+Finished: 03 Dec 2026, 16:03 Asia/Jakarta
+Duration: 196s
+Form: F/QCO-002 Daily Quality Refinery
+Range: 2026-10-21 through 2026-12-03 (44 days)
+Source: https://logsheet-builder.gamasap.com/report/index/54c4be2f-6076-4f6e-b897-90f12622d142
+
+Result
+- Inserted: 4 days
+- Skipped (no data): 40 days
+- Failed: 0 days
+
+Inserted
+Date         Unit          Readings  Database
+2026-10-21   refinery150   24        match
+2026-10-22   refinery150   24        match
+2026-10-23   refinery150   24        match
+2026-10-24   refinery150   24        match
+
+Skipped because there was no data
+2026-10-25   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-26   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-27   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-28   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-29   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-30   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-31   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-01   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-02   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-03   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-04   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-05   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-06   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-07   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-08   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-09   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-10   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-11   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-12   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-13   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-14   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-15   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-16   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-17   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-18   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-19   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-20   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-21   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-22   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-23   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-24   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-25   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-26   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-27   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-28   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-29   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-30   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-12-01   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-12-02   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-12-03   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+
+The sync finished and the inserted days match the database.
+
+Status: FAILED
+Finished: 04 Dec 2026, 16:07 Asia/Jakarta
+Duration: 425s
+Form: F/QCO-002 Daily Quality Refinery
+Range: 2026-10-21 through 2026-12-04 (45 days)
+Source: https://logsheet-builder.gamasap.com/report/index/54c4be2f-6076-4f6e-b897-90f12622d142
+
+Result
+- Inserted: 4 days
+- Skipped (no data): 22 days
+- Failed: 19 days
+
+Inserted
+Date         Unit          Readings  Database
+2026-10-21   refinery150   24        match
+2026-10-22   refinery150   24        match
+2026-10-23   refinery150   24        match
+2026-10-24   refinery150   24        match
+
+Skipped because there was no data
+2026-10-25   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-26   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-27   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-28   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-29   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-30   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-31   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-01   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-02   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-03   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-04   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-05   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-06   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-07   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-08   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-09   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-10   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-11   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-20   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-21   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-22   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-23   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+
+Failed
+2026-11-12   fetch failed
+2026-11-13   fetch failed
+2026-11-14   fetch failed
+2026-11-15   fetch failed
+2026-11-16   fetch failed
+2026-11-17   fetch failed
+2026-11-18   fetch failed
+2026-11-19   fetch failed
+2026-11-24   fetch failed
+2026-11-25   fetch failed
+2026-11-26   fetch failed
+2026-11-27   fetch failed
+2026-11-28   fetch failed
+2026-11-29   fetch failed
+2026-11-30   fetch failed
+2026-12-01   fetch failed
+2026-12-02   fetch failed
+2026-12-03   fetch failed
+2026-12-04   fetch failed
+
+Status: OK
+Finished: 07 Dec 2026, 08:36 Asia/Jakarta
+Duration: 182s
+Form: F/QCO-002 Daily Quality Refinery
+Range: 2026-10-21 through 2026-12-07 (48 days)
+Source: https://logsheet-builder.gamasap.com/report/index/54c4be2f-6076-4f6e-b897-90f12622d142
+
+Result
+- Inserted: 4 days
+- Skipped (no data): 44 days
+- Failed: 0 days
+
+Inserted
+Date         Unit          Readings  Database
+2026-10-21   refinery150   24        match
+2026-10-22   refinery150   24        match
+2026-10-23   refinery150   24        match
+2026-10-24   refinery150   24        match
+
+Skipped because there was no data
+2026-10-25   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-26   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-27   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-28   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-29   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-10-30   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-10-31   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-01   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-02   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-03   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-04   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-05   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-06   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-07   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-08   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-09   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-10   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-11   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-12   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-13   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-14   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-15   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-16   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-17   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-18   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-19   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-20   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-21   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-22   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-23   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-24   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-25   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-26   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-11-27   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-28   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-29   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-11-30   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-12-01   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-12-02   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-12-03   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-12-04   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-12-05   unmapped plant: Refinery 500 MTD, Refinery 150 MTD
+2026-12-06   unmapped plant: Refinery 150 MTD, Refinery 500 MTD
+2026-12-07   no tickets
+
+The sync finished and the inserted days match the database.
+

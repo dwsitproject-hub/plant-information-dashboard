@@ -1,13 +1,13 @@
 Status: OK
-Finished: 2026-10-23 09:01:11 WIB
-Duration: 100s
+Finished: 2026-12-07 08:38:18 WIB
+Duration: 330s
 
 Jobs
-sounding            OK      exit 0     11s
-tnf004              OK      exit 0     4s
-rfa004a             OK      exit 0     5s
-rfa004b             OK      exit 0     3s
-analytical          OK      exit 0     4s
-refinery-quality    OK      exit 0     9s
-utility             OK      exit 0     64s
+sounding            OK      exit 0     12s
+tnf004              OK      exit 0     8s
+rfa004a             OK      exit 0     7s
+rfa004b             OK      exit 0     6s
+analytical          OK      exit 0     11s
+refinery-quality    OK      exit 0     183s
+utility             OK      exit 0     104s
 

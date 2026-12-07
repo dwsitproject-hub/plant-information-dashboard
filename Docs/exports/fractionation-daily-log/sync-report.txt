@@ -1,24 +1,29 @@
 Fractionation daily log (F/RFA-004(B))
 Status: OK
-Ran at: 2026-10-23 08:59:53 WIB
-Range: 2026-10-23 through 2026-10-23 (1 day)
+Ran at: 2026-12-07 08:33:21 WIB
+Range: 2026-12-05 through 2026-12-07 (3 days)
 Source: https://logsheet-builder.gamasap.com/report/index/476fba4b-8ee8-4e3b-8fb1-627da45a47d3
 
-The sync finished. No sheet in this range had tickets, so nothing was saved.
+The sync finished. Days with tickets were saved and written to production days.
 
 Result
-- Downloaded: 0 days
+- Downloaded: 2 days
 - Skipped (no tickets): 1 day
 - Failed: 0 days
-- Production days written: 0
-- Flows: 0
+- Production days written: 2
+- Flows: 45
 - Materials: 0
-- Utilities: 0
-- Remarks: 0
+- Utilities: 10
+- Remarks: 3
 
 A day is downloaded when Total Ticket is greater than 0.
 Each downloaded day replaces that process unit’s production day. This job does not rewrite the local dashboard JSON.
 
+Downloaded
+Date         Tickets  Unit          Workbook
+2026-12-05   16       fractionation400  F-RFA-004B_2026-12-05.xlsx
+2026-12-06   19       fractionation400  F-RFA-004B_2026-12-06.xlsx
+
 Skipped because Total Ticket was 0
-2026-10-23   tickets 0
+2026-12-07   tickets 0
 

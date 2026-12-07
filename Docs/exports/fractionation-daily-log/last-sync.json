@@ -1,15 +1,40 @@
 {
-  "ranAt": "2026-10-23 08:59:53 WIB",
-  "from": "2026-10-23",
-  "to": "2026-10-23",
-  "downloaded": [],
+  "ranAt": "2026-12-07 08:33:21 WIB",
+  "from": "2026-12-05",
+  "to": "2026-12-07",
+  "downloaded": [
+    {
+      "day": "2026-12-05",
+      "tickets": 16,
+      "bytes": 28228,
+      "file": "D:\\Cursor\\Plant Information Dashboard\\Docs\\exports\\fractionation-daily-log\\F-RFA-004B_2026-12-05.xlsx",
+      "processUnit": "fractionation400"
+    },
+    {
+      "day": "2026-12-06",
+      "tickets": 19,
+      "bytes": 28555,
+      "file": "D:\\Cursor\\Plant Information Dashboard\\Docs\\exports\\fractionation-daily-log\\F-RFA-004B_2026-12-06.xlsx",
+      "processUnit": "fractionation400"
+    }
+  ],
   "skipped": [
     {
-      "day": "2026-10-23",
+      "day": "2026-12-07",
       "tickets": 0
     }
   ],
   "failed": [],
-  "ingested": null,
+  "ingested": {
+    "formCode": "F/RFA-004(B)",
+    "downloaded": 2,
+    "skipped": 1,
+    "days": 2,
+    "flows": 45,
+    "materials": 0,
+    "utilities": 10,
+    "remarks": 3,
+    "unknownUnits": []
+  },
   "status": "OK"
 }

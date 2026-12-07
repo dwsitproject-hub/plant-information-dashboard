@@ -129,3 +129,921 @@ Skipped because Total Ticket was 0
 2026-10-21   tickets 0
 
 ---
+Monitor Masuk dan Keluar Minyak (F/TNF-004)
+Status: OK
+Ran at: 2026-10-23 16:31:27 WIB
+Range: 2026-10-23 through 2026-10-23 (1 day)
+Source: https://logsheet-builder.gamasap.com/report/index/200e78d6-a1d6-4cfe-b01c-69b02909d345
+
+The sync finished. Downloaded days were written to the database.
+
+Result
+- Downloaded: 1 day
+- Skipped (no tickets): 0 days
+- Failed: 0 days
+- Database visits written: 8
+
+A day is downloaded when Total Ticket is greater than 0.
+Vehicle visits are stored in Postgres. The workbook stays as the downloaded source.
+
+Downloaded
+Date         Tickets  Visits  Workbook
+2026-10-23   8        8       F-TNF-004_2026-10-23.xlsx
+
+---
+Monitor Masuk dan Keluar Minyak (F/TNF-004)
+Status: OK
+Ran at: 2026-10-26 08:24:10 WIB
+Range: 2026-10-24 through 2026-10-26 (3 days)
+Source: https://logsheet-builder.gamasap.com/report/index/200e78d6-a1d6-4cfe-b01c-69b02909d345
+
+The sync finished. Downloaded days were written to the database.
+
+Result
+- Downloaded: 1 day
+- Skipped (no tickets): 2 days
+- Failed: 0 days
+- Database visits written: 10
+
+A day is downloaded when Total Ticket is greater than 0.
+Vehicle visits are stored in Postgres. The workbook stays as the downloaded source.
+
+Downloaded
+Date         Tickets  Visits  Workbook
+2026-10-24   10       10      F-TNF-004_2026-10-24.xlsx
+
+Skipped because Total Ticket was 0
+2026-10-25   tickets 0
+2026-10-26   tickets 0
+
+---
+Monitor Masuk dan Keluar Minyak (F/TNF-004)
+Status: FAILED
+Ran at: 2026-10-26 16:00:19 WIB
+Range: the job stopped before a date range was chosen
+Source: https://logsheet-builder.gamasap.com/report/index/200e78d6-a1d6-4cfe-b01c-69b02909d345
+
+The sync did not finish cleanly. The failed days below were not stored.
+
+Result
+- Downloaded: 0 days
+- Skipped (no tickets): 0 days
+- Failed: 1 day
+- Database visits written: 0
+
+A day is downloaded when Total Ticket is greater than 0.
+Vehicle visits are stored in Postgres. The workbook stays as the downloaded source.
+
+Failed
+-   fetch failed
+
+---
+Monitor Masuk dan Keluar Minyak (F/TNF-004)
+Status: OK
+Ran at: 2026-10-27 12:37:01 WIB
+Range: 2026-10-25 through 2026-10-27 (3 days)
+Source: https://logsheet-builder.gamasap.com/report/index/200e78d6-a1d6-4cfe-b01c-69b02909d345
+
+The sync finished. Downloaded days were written to the database.
+
+Result
+- Downloaded: 1 day
+- Skipped (no tickets): 2 days
+- Failed: 0 days
+- Database visits written: 7
+
+A day is downloaded when Total Ticket is greater than 0.
+Vehicle visits are stored in Postgres. The workbook stays as the downloaded source.
+
+Downloaded
+Date         Tickets  Visits  Workbook
+2026-10-26   7        7       F-TNF-004_2026-10-26.xlsx
+
+Skipped because Total Ticket was 0
+2026-10-25   tickets 0
+2026-10-27   tickets 0
+
+---
+Monitor Masuk dan Keluar Minyak (F/TNF-004)
+Status: OK
+Ran at: 2026-10-27 16:10:09 WIB
+Range: 2026-10-27 through 2026-10-27 (1 day)
+Source: https://logsheet-builder.gamasap.com/report/index/200e78d6-a1d6-4cfe-b01c-69b02909d345
+
+The sync finished. Downloaded days were written to the database.
+
+Result
+- Downloaded: 1 day
+- Skipped (no tickets): 0 days
+- Failed: 0 days
+- Database visits written: 2
+
+A day is downloaded when Total Ticket is greater than 0.
+Vehicle visits are stored in Postgres. The workbook stays as the downloaded source.
+
+Downloaded
+Date         Tickets  Visits  Workbook
+2026-10-27   2        2       F-TNF-004_2026-10-27.xlsx
+
+---
+Monitor Masuk dan Keluar Minyak (F/TNF-004)
+Status: OK
+Ran at: 2026-10-28 16:17:04 WIB
+Range: 2026-10-28 through 2026-10-28 (1 day)
+Source: https://logsheet-builder.gamasap.com/report/index/200e78d6-a1d6-4cfe-b01c-69b02909d345
+
+The sync finished. Downloaded days were written to the database.
+
+Result
+- Downloaded: 1 day
+- Skipped (no tickets): 0 days
+- Failed: 0 days
+- Database visits written: 5
+
+A day is downloaded when Total Ticket is greater than 0.
+Vehicle visits are stored in Postgres. The workbook stays as the downloaded source.
+
+Downloaded
+Date         Tickets  Visits  Workbook
+2026-10-28   5        5       F-TNF-004_2026-10-28.xlsx
+
+---
+Monitor Masuk dan Keluar Minyak (F/TNF-004)
+Status: OK
+Ran at: 2026-10-29 10:26:01 WIB
+Range: 2026-10-29 through 2026-10-29 (1 day)
+Source: https://logsheet-builder.gamasap.com/report/index/200e78d6-a1d6-4cfe-b01c-69b02909d345
+
+The sync finished. Downloaded days were written to the database.
+
+Result
+- Downloaded: 1 day
+- Skipped (no tickets): 0 days
+- Failed: 0 days
+- Database visits written: 3
+
+A day is downloaded when Total Ticket is greater than 0.
+Vehicle visits are stored in Postgres. The workbook stays as the downloaded source.
+
+Downloaded
+Date         Tickets  Visits  Workbook
+2026-10-29   3        3       F-TNF-004_2026-10-29.xlsx
+
+---
+Monitor Masuk dan Keluar Minyak (F/TNF-004)
+Status: OK
+Ran at: 2026-10-29 10:47:42 WIB
+Range: 2026-10-29 through 2026-10-29 (1 day)
+Source: https://logsheet-builder.gamasap.com/report/index/200e78d6-a1d6-4cfe-b01c-69b02909d345
+
+The sync finished. Downloaded days were written to the database.
+
+Result
+- Downloaded: 1 day
+- Skipped (no tickets): 0 days
+- Failed: 0 days
+- Database visits written: 3
+
+A day is downloaded when Total Ticket is greater than 0.
+Vehicle visits are stored in Postgres. The workbook stays as the downloaded source.
+
+Downloaded
+Date         Tickets  Visits  Workbook
+2026-10-29   3        3       F-TNF-004_2026-10-29.xlsx
+
+---
+Monitor Masuk dan Keluar Minyak (F/TNF-004)
+Status: OK
+Ran at: 2026-10-29 16:33:42 WIB
+Range: 2026-10-29 through 2026-10-29 (1 day)
+Source: https://logsheet-builder.gamasap.com/report/index/200e78d6-a1d6-4cfe-b01c-69b02909d345
+
+The sync finished. Downloaded days were written to the database.
+
+Result
+- Downloaded: 1 day
+- Skipped (no tickets): 0 days
+- Failed: 0 days
+- Database visits written: 3
+
+A day is downloaded when Total Ticket is greater than 0.
+Vehicle visits are stored in Postgres. The workbook stays as the downloaded source.
+
+Downloaded
+Date         Tickets  Visits  Workbook
+2026-10-29   3        3       F-TNF-004_2026-10-29.xlsx
+
+---
+Monitor Masuk dan Keluar Minyak (F/TNF-004)
+Status: OK
+Ran at: 2026-10-30 16:00:15 WIB
+Range: 2026-10-30 through 2026-10-30 (1 day)
+Source: https://logsheet-builder.gamasap.com/report/index/200e78d6-a1d6-4cfe-b01c-69b02909d345
+
+The sync finished. Downloaded days were written to the database.
+
+Result
+- Downloaded: 1 day
+- Skipped (no tickets): 0 days
+- Failed: 0 days
+- Database visits written: 6
+
+A day is downloaded when Total Ticket is greater than 0.
+Vehicle visits are stored in Postgres. The workbook stays as the downloaded source.
+
+Downloaded
+Date         Tickets  Visits  Workbook
+2026-10-30   6        6       F-TNF-004_2026-10-30.xlsx
+
+---
+Monitor Masuk dan Keluar Minyak (F/TNF-004)
+Status: OK
+Ran at: 2026-11-02 16:00:18 WIB
+Range: 2026-10-31 through 2026-11-02 (3 days)
+Source: https://logsheet-builder.gamasap.com/report/index/200e78d6-a1d6-4cfe-b01c-69b02909d345
+
+The sync finished. Downloaded days were written to the database.
+
+Result
+- Downloaded: 2 days
+- Skipped (no tickets): 1 day
+- Failed: 0 days
+- Database visits written: 8
+
+A day is downloaded when Total Ticket is greater than 0.
+Vehicle visits are stored in Postgres. The workbook stays as the downloaded source.
+
+Downloaded
+Date         Tickets  Visits  Workbook
+2026-10-31   5        5       F-TNF-004_2026-10-31.xlsx
+2026-11-01   3        3       F-TNF-004_2026-11-01.xlsx
+
+Skipped because Total Ticket was 0
+2026-11-02   tickets 0
+
+---
+Monitor Masuk dan Keluar Minyak (F/TNF-004)
+Status: OK
+Ran at: 2026-11-03 16:47:21 WIB
+Range: 2026-11-02 through 2026-11-03 (2 days)
+Source: https://logsheet-builder.gamasap.com/report/index/200e78d6-a1d6-4cfe-b01c-69b02909d345
+
+The sync finished. Downloaded days were written to the database.
+
+Result
+- Downloaded: 1 day
+- Skipped (no tickets): 1 day
+- Failed: 0 days
+- Database visits written: 3
+
+A day is downloaded when Total Ticket is greater than 0.
+Vehicle visits are stored in Postgres. The workbook stays as the downloaded source.
+
+Downloaded
+Date         Tickets  Visits  Workbook
+2026-11-02   3        3       F-TNF-004_2026-11-02.xlsx
+
+Skipped because Total Ticket was 0
+2026-11-03   tickets 0
+
+---
+Monitor Masuk dan Keluar Minyak (F/TNF-004)
+Status: FAILED
+Ran at: 2026-11-04 16:00:39 WIB
+Range: the job stopped before a date range was chosen
+Source: https://logsheet-builder.gamasap.com/report/index/200e78d6-a1d6-4cfe-b01c-69b02909d345
+
+The sync did not finish cleanly. The failed days below were not stored.
+
+Result
+- Downloaded: 0 days
+- Skipped (no tickets): 0 days
+- Failed: 1 day
+- Database visits written: 0
+
+A day is downloaded when Total Ticket is greater than 0.
+Vehicle visits are stored in Postgres. The workbook stays as the downloaded source.
+
+Failed
+-   fetch failed
+
+---
+Monitor Masuk dan Keluar Minyak (F/TNF-004)
+Status: OK
+Ran at: 2026-11-05 16:00:17 WIB
+Range: 2026-11-03 through 2026-11-05 (3 days)
+Source: https://logsheet-builder.gamasap.com/report/index/200e78d6-a1d6-4cfe-b01c-69b02909d345
+
+The sync finished. Downloaded days were written to the database.
+
+Result
+- Downloaded: 2 days
+- Skipped (no tickets): 1 day
+- Failed: 0 days
+- Database visits written: 15
+
+A day is downloaded when Total Ticket is greater than 0.
+Vehicle visits are stored in Postgres. The workbook stays as the downloaded source.
+
+Downloaded
+Date         Tickets  Visits  Workbook
+2026-11-04   14       14      F-TNF-004_2026-11-04.xlsx
+2026-11-05   1        1       F-TNF-004_2026-11-05.xlsx
+
+Skipped because Total Ticket was 0
+2026-11-03   tickets 0
+
+---
+Monitor Masuk dan Keluar Minyak (F/TNF-004)
+Status: FAILED
+Ran at: 2026-11-06 16:00:37 WIB
+Range: the job stopped before a date range was chosen
+Source: https://logsheet-builder.gamasap.com/report/index/200e78d6-a1d6-4cfe-b01c-69b02909d345
+
+The sync did not finish cleanly. The failed days below were not stored.
+
+Result
+- Downloaded: 0 days
+- Skipped (no tickets): 0 days
+- Failed: 1 day
+- Database visits written: 0
+
+A day is downloaded when Total Ticket is greater than 0.
+Vehicle visits are stored in Postgres. The workbook stays as the downloaded source.
+
+Failed
+-   fetch failed
+
+---
+Monitor Masuk dan Keluar Minyak (F/TNF-004)
+Status: OK
+Ran at: 2026-11-09 08:21:38 WIB
+Range: 2026-11-06 through 2026-11-09 (4 days)
+Source: https://logsheet-builder.gamasap.com/report/index/200e78d6-a1d6-4cfe-b01c-69b02909d345
+
+The sync finished. Downloaded days were written to the database.
+
+Result
+- Downloaded: 1 day
+- Skipped (no tickets): 3 days
+- Failed: 0 days
+- Database visits written: 5
+
+A day is downloaded when Total Ticket is greater than 0.
+Vehicle visits are stored in Postgres. The workbook stays as the downloaded source.
+
+Downloaded
+Date         Tickets  Visits  Workbook
+2026-11-07   5        5       F-TNF-004_2026-11-07.xlsx
+
+Skipped because Total Ticket was 0
+2026-11-06   tickets 0
+2026-11-08   tickets 0
+2026-11-09   tickets 0
+
+---
+Monitor Masuk dan Keluar Minyak (F/TNF-004)
+Status: OK
+Ran at: 2026-11-09 16:00:18 WIB
+Range: 2026-11-08 through 2026-11-09 (2 days)
+Source: https://logsheet-builder.gamasap.com/report/index/200e78d6-a1d6-4cfe-b01c-69b02909d345
+
+The sync finished. Downloaded days were written to the database.
+
+Result
+- Downloaded: 1 day
+- Skipped (no tickets): 1 day
+- Failed: 0 days
+- Database visits written: 8
+
+A day is downloaded when Total Ticket is greater than 0.
+Vehicle visits are stored in Postgres. The workbook stays as the downloaded source.
+
+Downloaded
+Date         Tickets  Visits  Workbook
+2026-11-09   8        8       F-TNF-004_2026-11-09.xlsx
+
+Skipped because Total Ticket was 0
+2026-11-08   tickets 0
+
+---
+Monitor Masuk dan Keluar Minyak (F/TNF-004)
+Status: OK
+Ran at: 2026-11-10 16:00:18 WIB
+Range: 2026-11-10 through 2026-11-10 (1 day)
+Source: https://logsheet-builder.gamasap.com/report/index/200e78d6-a1d6-4cfe-b01c-69b02909d345
+
+The sync finished. Downloaded days were written to the database.
+
+Result
+- Downloaded: 1 day
+- Skipped (no tickets): 0 days
+- Failed: 0 days
+- Database visits written: 7
+
+A day is downloaded when Total Ticket is greater than 0.
+Vehicle visits are stored in Postgres. The workbook stays as the downloaded source.
+
+Downloaded
+Date         Tickets  Visits  Workbook
+2026-11-10   7        7       F-TNF-004_2026-11-10.xlsx
+
+---
+Monitor Masuk dan Keluar Minyak (F/TNF-004)
+Status: OK
+Ran at: 2026-11-11 16:00:13 WIB
+Range: 2026-11-11 through 2026-11-11 (1 day)
+Source: https://logsheet-builder.gamasap.com/report/index/200e78d6-a1d6-4cfe-b01c-69b02909d345
+
+The sync finished. Downloaded days were written to the database.
+
+Result
+- Downloaded: 1 day
+- Skipped (no tickets): 0 days
+- Failed: 0 days
+- Database visits written: 13
+
+A day is downloaded when Total Ticket is greater than 0.
+Vehicle visits are stored in Postgres. The workbook stays as the downloaded source.
+
+Downloaded
+Date         Tickets  Visits  Workbook
+2026-11-11   13       13      F-TNF-004_2026-11-11.xlsx
+
+---
+Monitor Masuk dan Keluar Minyak (F/TNF-004)
+Status: OK
+Ran at: 2026-11-12 16:00:17 WIB
+Range: 2026-11-12 through 2026-11-12 (1 day)
+Source: https://logsheet-builder.gamasap.com/report/index/200e78d6-a1d6-4cfe-b01c-69b02909d345
+
+The sync finished. Downloaded days were written to the database.
+
+Result
+- Downloaded: 1 day
+- Skipped (no tickets): 0 days
+- Failed: 0 days
+- Database visits written: 26
+
+A day is downloaded when Total Ticket is greater than 0.
+Vehicle visits are stored in Postgres. The workbook stays as the downloaded source.
+
+Downloaded
+Date         Tickets  Visits  Workbook
+2026-11-12   26       26      F-TNF-004_2026-11-12.xlsx
+
+---
+Monitor Masuk dan Keluar Minyak (F/TNF-004)
+Status: OK
+Ran at: 2026-11-13 16:00:15 WIB
+Range: 2026-11-13 through 2026-11-13 (1 day)
+Source: https://logsheet-builder.gamasap.com/report/index/200e78d6-a1d6-4cfe-b01c-69b02909d345
+
+The sync finished. No sheet in this range had tickets, so nothing was written.
+
+Result
+- Downloaded: 0 days
+- Skipped (no tickets): 1 day
+- Failed: 0 days
+- Database visits written: 0
+
+A day is downloaded when Total Ticket is greater than 0.
+Vehicle visits are stored in Postgres. The workbook stays as the downloaded source.
+
+Skipped because Total Ticket was 0
+2026-11-13   tickets 0
+
+---
+Monitor Masuk dan Keluar Minyak (F/TNF-004)
+Status: OK
+Ran at: 2026-11-16 08:51:37 WIB
+Range: 2026-11-13 through 2026-11-16 (4 days)
+Source: https://logsheet-builder.gamasap.com/report/index/200e78d6-a1d6-4cfe-b01c-69b02909d345
+
+The sync finished. Downloaded days were written to the database.
+
+Result
+- Downloaded: 4 days
+- Skipped (no tickets): 0 days
+- Failed: 0 days
+- Database visits written: 49
+
+A day is downloaded when Total Ticket is greater than 0.
+Vehicle visits are stored in Postgres. The workbook stays as the downloaded source.
+
+Downloaded
+Date         Tickets  Visits  Workbook
+2026-11-13   17       17      F-TNF-004_2026-11-13.xlsx
+2026-11-14   9        9       F-TNF-004_2026-11-14.xlsx
+2026-11-15   14       14      F-TNF-004_2026-11-15.xlsx
+2026-11-16   9        9       F-TNF-004_2026-11-16.xlsx
+
+---
+Monitor Masuk dan Keluar Minyak (F/TNF-004)
+Status: OK
+Ran at: 2026-11-16 16:00:15 WIB
+Range: 2026-11-16 through 2026-11-16 (1 day)
+Source: https://logsheet-builder.gamasap.com/report/index/200e78d6-a1d6-4cfe-b01c-69b02909d345
+
+The sync finished. Downloaded days were written to the database.
+
+Result
+- Downloaded: 1 day
+- Skipped (no tickets): 0 days
+- Failed: 0 days
+- Database visits written: 13
+
+A day is downloaded when Total Ticket is greater than 0.
+Vehicle visits are stored in Postgres. The workbook stays as the downloaded source.
+
+Downloaded
+Date         Tickets  Visits  Workbook
+2026-11-16   13       13      F-TNF-004_2026-11-16.xlsx
+
+---
+Monitor Masuk dan Keluar Minyak (F/TNF-004)
+Status: OK
+Ran at: 2026-11-17 16:00:17 WIB
+Range: 2026-11-17 through 2026-11-17 (1 day)
+Source: https://logsheet-builder.gamasap.com/report/index/200e78d6-a1d6-4cfe-b01c-69b02909d345
+
+The sync finished. Downloaded days were written to the database.
+
+Result
+- Downloaded: 1 day
+- Skipped (no tickets): 0 days
+- Failed: 0 days
+- Database visits written: 31
+
+A day is downloaded when Total Ticket is greater than 0.
+Vehicle visits are stored in Postgres. The workbook stays as the downloaded source.
+
+Downloaded
+Date         Tickets  Visits  Workbook
+2026-11-17   32       31      F-TNF-004_2026-11-17.xlsx
+
+---
+Monitor Masuk dan Keluar Minyak (F/TNF-004)
+Status: OK
+Ran at: 2026-11-18 16:00:20 WIB
+Range: 2026-11-18 through 2026-11-18 (1 day)
+Source: https://logsheet-builder.gamasap.com/report/index/200e78d6-a1d6-4cfe-b01c-69b02909d345
+
+The sync finished. Downloaded days were written to the database.
+
+Result
+- Downloaded: 1 day
+- Skipped (no tickets): 0 days
+- Failed: 0 days
+- Database visits written: 15
+
+A day is downloaded when Total Ticket is greater than 0.
+Vehicle visits are stored in Postgres. The workbook stays as the downloaded source.
+
+Downloaded
+Date         Tickets  Visits  Workbook
+2026-11-18   15       15      F-TNF-004_2026-11-18.xlsx
+
+---
+Monitor Masuk dan Keluar Minyak (F/TNF-004)
+Status: OK
+Ran at: 2026-11-19 16:00:22 WIB
+Range: 2026-11-19 through 2026-11-19 (1 day)
+Source: https://logsheet-builder.gamasap.com/report/index/200e78d6-a1d6-4cfe-b01c-69b02909d345
+
+The sync finished. Downloaded days were written to the database.
+
+Result
+- Downloaded: 1 day
+- Skipped (no tickets): 0 days
+- Failed: 0 days
+- Database visits written: 14
+
+A day is downloaded when Total Ticket is greater than 0.
+Vehicle visits are stored in Postgres. The workbook stays as the downloaded source.
+
+Downloaded
+Date         Tickets  Visits  Workbook
+2026-11-19   14       14      F-TNF-004_2026-11-19.xlsx
+
+---
+Monitor Masuk dan Keluar Minyak (F/TNF-004)
+Status: OK
+Ran at: 2026-11-20 16:00:13 WIB
+Range: 2026-11-20 through 2026-11-20 (1 day)
+Source: https://logsheet-builder.gamasap.com/report/index/200e78d6-a1d6-4cfe-b01c-69b02909d345
+
+The sync finished. No sheet in this range had tickets, so nothing was written.
+
+Result
+- Downloaded: 0 days
+- Skipped (no tickets): 1 day
+- Failed: 0 days
+- Database visits written: 0
+
+A day is downloaded when Total Ticket is greater than 0.
+Vehicle visits are stored in Postgres. The workbook stays as the downloaded source.
+
+Skipped because Total Ticket was 0
+2026-11-20   tickets 0
+
+---
+Monitor Masuk dan Keluar Minyak (F/TNF-004)
+Status: OK
+Ran at: 2026-11-23 09:37:54 WIB
+Range: 2026-11-20 through 2026-11-23 (4 days)
+Source: https://logsheet-builder.gamasap.com/report/index/200e78d6-a1d6-4cfe-b01c-69b02909d345
+
+The sync finished. Downloaded days were written to the database.
+
+Result
+- Downloaded: 2 days
+- Skipped (no tickets): 2 days
+- Failed: 0 days
+- Database visits written: 13
+
+A day is downloaded when Total Ticket is greater than 0.
+Vehicle visits are stored in Postgres. The workbook stays as the downloaded source.
+
+Downloaded
+Date         Tickets  Visits  Workbook
+2026-11-20   6        6       F-TNF-004_2026-11-20.xlsx
+2026-11-22   14       7       F-TNF-004_2026-11-22.xlsx
+
+Skipped because Total Ticket was 0
+2026-11-21   tickets 0
+2026-11-23   tickets 0
+
+---
+Monitor Masuk dan Keluar Minyak (F/TNF-004)
+Status: OK
+Ran at: 2026-11-23 16:02:15 WIB
+Range: 2026-11-23 through 2026-11-23 (1 day)
+Source: https://logsheet-builder.gamasap.com/report/index/200e78d6-a1d6-4cfe-b01c-69b02909d345
+
+The sync finished. Downloaded days were written to the database.
+
+Result
+- Downloaded: 1 day
+- Skipped (no tickets): 0 days
+- Failed: 0 days
+- Database visits written: 13
+
+A day is downloaded when Total Ticket is greater than 0.
+Vehicle visits are stored in Postgres. The workbook stays as the downloaded source.
+
+Downloaded
+Date         Tickets  Visits  Workbook
+2026-11-23   13       13      F-TNF-004_2026-11-23.xlsx
+
+---
+Monitor Masuk dan Keluar Minyak (F/TNF-004)
+Status: OK
+Ran at: 2026-11-24 16:00:15 WIB
+Range: 2026-11-24 through 2026-11-24 (1 day)
+Source: https://logsheet-builder.gamasap.com/report/index/200e78d6-a1d6-4cfe-b01c-69b02909d345
+
+The sync finished. Downloaded days were written to the database.
+
+Result
+- Downloaded: 1 day
+- Skipped (no tickets): 0 days
+- Failed: 0 days
+- Database visits written: 17
+
+A day is downloaded when Total Ticket is greater than 0.
+Vehicle visits are stored in Postgres. The workbook stays as the downloaded source.
+
+Downloaded
+Date         Tickets  Visits  Workbook
+2026-11-24   17       17      F-TNF-004_2026-11-24.xlsx
+
+---
+Monitor Masuk dan Keluar Minyak (F/TNF-004)
+Status: OK
+Ran at: 2026-11-25 16:00:16 WIB
+Range: 2026-11-25 through 2026-11-25 (1 day)
+Source: https://logsheet-builder.gamasap.com/report/index/200e78d6-a1d6-4cfe-b01c-69b02909d345
+
+The sync finished. Downloaded days were written to the database.
+
+Result
+- Downloaded: 1 day
+- Skipped (no tickets): 0 days
+- Failed: 0 days
+- Database visits written: 13
+
+A day is downloaded when Total Ticket is greater than 0.
+Vehicle visits are stored in Postgres. The workbook stays as the downloaded source.
+
+Downloaded
+Date         Tickets  Visits  Workbook
+2026-11-25   13       13      F-TNF-004_2026-11-25.xlsx
+
+---
+Monitor Masuk dan Keluar Minyak (F/TNF-004)
+Status: OK
+Ran at: 2026-11-26 16:06:26 WIB
+Range: 2026-11-26 through 2026-11-26 (1 day)
+Source: https://logsheet-builder.gamasap.com/report/index/200e78d6-a1d6-4cfe-b01c-69b02909d345
+
+The sync finished. Downloaded days were written to the database.
+
+Result
+- Downloaded: 1 day
+- Skipped (no tickets): 0 days
+- Failed: 0 days
+- Database visits written: 11
+
+A day is downloaded when Total Ticket is greater than 0.
+Vehicle visits are stored in Postgres. The workbook stays as the downloaded source.
+
+Downloaded
+Date         Tickets  Visits  Workbook
+2026-11-26   11       11      F-TNF-004_2026-11-26.xlsx
+
+---
+Monitor Masuk dan Keluar Minyak (F/TNF-004)
+Status: OK
+Ran at: 2026-11-27 16:00:12 WIB
+Range: 2026-11-27 through 2026-11-27 (1 day)
+Source: https://logsheet-builder.gamasap.com/report/index/200e78d6-a1d6-4cfe-b01c-69b02909d345
+
+The sync finished. Downloaded days were written to the database.
+
+Result
+- Downloaded: 1 day
+- Skipped (no tickets): 0 days
+- Failed: 0 days
+- Database visits written: 20
+
+A day is downloaded when Total Ticket is greater than 0.
+Vehicle visits are stored in Postgres. The workbook stays as the downloaded source.
+
+Downloaded
+Date         Tickets  Visits  Workbook
+2026-11-27   20       20      F-TNF-004_2026-11-27.xlsx
+
+---
+Monitor Masuk dan Keluar Minyak (F/TNF-004)
+Status: OK
+Ran at: 2026-11-30 08:29:43 WIB
+Range: 2026-11-28 through 2026-11-30 (3 days)
+Source: https://logsheet-builder.gamasap.com/report/index/200e78d6-a1d6-4cfe-b01c-69b02909d345
+
+The sync finished. Downloaded days were written to the database.
+
+Result
+- Downloaded: 2 days
+- Skipped (no tickets): 1 day
+- Failed: 0 days
+- Database visits written: 86
+
+A day is downloaded when Total Ticket is greater than 0.
+Vehicle visits are stored in Postgres. The workbook stays as the downloaded source.
+
+Downloaded
+Date         Tickets  Visits  Workbook
+2026-11-28   50       50      F-TNF-004_2026-11-28.xlsx
+2026-11-29   36       36      F-TNF-004_2026-11-29.xlsx
+
+Skipped because Total Ticket was 0
+2026-11-30   tickets 0
+
+---
+Monitor Masuk dan Keluar Minyak (F/TNF-004)
+Status: OK
+Ran at: 2026-11-30 16:00:14 WIB
+Range: 2026-11-30 through 2026-11-30 (1 day)
+Source: https://logsheet-builder.gamasap.com/report/index/200e78d6-a1d6-4cfe-b01c-69b02909d345
+
+The sync finished. No sheet in this range had tickets, so nothing was written.
+
+Result
+- Downloaded: 0 days
+- Skipped (no tickets): 1 day
+- Failed: 0 days
+- Database visits written: 0
+
+A day is downloaded when Total Ticket is greater than 0.
+Vehicle visits are stored in Postgres. The workbook stays as the downloaded source.
+
+Skipped because Total Ticket was 0
+2026-11-30   tickets 0
+
+---
+Monitor Masuk dan Keluar Minyak (F/TNF-004)
+Status: OK
+Ran at: 2026-12-01 16:00:15 WIB
+Range: 2026-11-30 through 2026-12-01 (2 days)
+Source: https://logsheet-builder.gamasap.com/report/index/200e78d6-a1d6-4cfe-b01c-69b02909d345
+
+The sync finished. Downloaded days were written to the database.
+
+Result
+- Downloaded: 1 day
+- Skipped (no tickets): 1 day
+- Failed: 0 days
+- Database visits written: 11
+
+A day is downloaded when Total Ticket is greater than 0.
+Vehicle visits are stored in Postgres. The workbook stays as the downloaded source.
+
+Downloaded
+Date         Tickets  Visits  Workbook
+2026-12-01   11       11      F-TNF-004_2026-12-01.xlsx
+
+Skipped because Total Ticket was 0
+2026-11-30   tickets 0
+
+---
+Monitor Masuk dan Keluar Minyak (F/TNF-004)
+Status: OK
+Ran at: 2026-12-02 16:17:44 WIB
+Range: 2026-12-02 through 2026-12-02 (1 day)
+Source: https://logsheet-builder.gamasap.com/report/index/200e78d6-a1d6-4cfe-b01c-69b02909d345
+
+The sync finished. Downloaded days were written to the database.
+
+Result
+- Downloaded: 1 day
+- Skipped (no tickets): 0 days
+- Failed: 0 days
+- Database visits written: 17
+
+A day is downloaded when Total Ticket is greater than 0.
+Vehicle visits are stored in Postgres. The workbook stays as the downloaded source.
+
+Downloaded
+Date         Tickets  Visits  Workbook
+2026-12-02   17       17      F-TNF-004_2026-12-02.xlsx
+
+---
+Monitor Masuk dan Keluar Minyak (F/TNF-004)
+Status: OK
+Ran at: 2026-12-03 16:00:14 WIB
+Range: 2026-12-03 through 2026-12-03 (1 day)
+Source: https://logsheet-builder.gamasap.com/report/index/200e78d6-a1d6-4cfe-b01c-69b02909d345
+
+The sync finished. Downloaded days were written to the database.
+
+Result
+- Downloaded: 1 day
+- Skipped (no tickets): 0 days
+- Failed: 0 days
+- Database visits written: 33
+
+A day is downloaded when Total Ticket is greater than 0.
+Vehicle visits are stored in Postgres. The workbook stays as the downloaded source.
+
+Downloaded
+Date         Tickets  Visits  Workbook
+2026-12-03   33       33      F-TNF-004_2026-12-03.xlsx
+
+---
+Monitor Masuk dan Keluar Minyak (F/TNF-004)
+Status: OK
+Ran at: 2026-12-04 16:00:17 WIB
+Range: 2026-12-04 through 2026-12-04 (1 day)
+Source: https://logsheet-builder.gamasap.com/report/index/200e78d6-a1d6-4cfe-b01c-69b02909d345
+
+The sync finished. Downloaded days were written to the database.
+
+Result
+- Downloaded: 1 day
+- Skipped (no tickets): 0 days
+- Failed: 0 days
+- Database visits written: 23
+
+A day is downloaded when Total Ticket is greater than 0.
+Vehicle visits are stored in Postgres. The workbook stays as the downloaded source.
+
+Downloaded
+Date         Tickets  Visits  Workbook
+2026-12-04   23       23      F-TNF-004_2026-12-04.xlsx
+
+---
+Monitor Masuk dan Keluar Minyak (F/TNF-004)
+Status: OK
+Ran at: 2026-12-07 08:33:08 WIB
+Range: 2026-12-05 through 2026-12-07 (3 days)
+Source: https://logsheet-builder.gamasap.com/report/index/200e78d6-a1d6-4cfe-b01c-69b02909d345
+
+The sync finished. Downloaded days were written to the database.
+
+Result
+- Downloaded: 3 days
+- Skipped (no tickets): 0 days
+- Failed: 0 days
+- Database visits written: 136
+
+A day is downloaded when Total Ticket is greater than 0.
+Vehicle visits are stored in Postgres. The workbook stays as the downloaded source.
+
+Downloaded
+Date         Tickets  Visits  Workbook
+2026-12-05   41       41      F-TNF-004_2026-12-05.xlsx
+2026-12-06   52       52      F-TNF-004_2026-12-06.xlsx
+2026-12-07   43       43      F-TNF-004_2026-12-07.xlsx
+
+---

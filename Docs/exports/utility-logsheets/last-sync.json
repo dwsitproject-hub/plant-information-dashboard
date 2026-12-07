@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-10-23 09:01:11 WIB",
+  "ranAt": "2026-12-07 08:38:18 WIB",
   "from": null,
   "to": null,
   "forms": [
@@ -9,32 +9,38 @@
       "folder": "Operational Boiler Daily Report Taihu 15 TPH",
       "downloaded": [
         {
-          "day": "2026-10-21",
-          "tickets": 198,
-          "bytes": 66009,
-          "file": "D:\\Cursor\\Plant Information Dashboard\\Docs\\exports\\utility-logsheets\\Operational Boiler Daily Report Taihu 15 TPH\\UTILITY_2877806f_2026-10-21.xlsx"
+          "day": "2026-12-04",
+          "tickets": 375,
+          "bytes": 42207,
+          "file": "D:\\Cursor\\Plant Information Dashboard\\Docs\\exports\\utility-logsheets\\Operational Boiler Daily Report Taihu 15 TPH\\UTILITY_2877806f_2026-12-04.xlsx"
         },
         {
-          "day": "2026-10-22",
-          "tickets": 208,
-          "bytes": 36149,
-          "file": "D:\\Cursor\\Plant Information Dashboard\\Docs\\exports\\utility-logsheets\\Operational Boiler Daily Report Taihu 15 TPH\\UTILITY_2877806f_2026-10-22.xlsx"
+          "day": "2026-12-05",
+          "tickets": 396,
+          "bytes": 43269,
+          "file": "D:\\Cursor\\Plant Information Dashboard\\Docs\\exports\\utility-logsheets\\Operational Boiler Daily Report Taihu 15 TPH\\UTILITY_2877806f_2026-12-05.xlsx"
         },
         {
-          "day": "2026-10-23",
-          "tickets": 208,
-          "bytes": 34421,
-          "file": "D:\\Cursor\\Plant Information Dashboard\\Docs\\exports\\utility-logsheets\\Operational Boiler Daily Report Taihu 15 TPH\\UTILITY_2877806f_2026-10-23.xlsx"
+          "day": "2026-12-06",
+          "tickets": 215,
+          "bytes": 37331,
+          "file": "D:\\Cursor\\Plant Information Dashboard\\Docs\\exports\\utility-logsheets\\Operational Boiler Daily Report Taihu 15 TPH\\UTILITY_2877806f_2026-12-06.xlsx"
+        },
+        {
+          "day": "2026-12-07",
+          "tickets": 72,
+          "bytes": 29875,
+          "file": "D:\\Cursor\\Plant Information Dashboard\\Docs\\exports\\utility-logsheets\\Operational Boiler Daily Report Taihu 15 TPH\\UTILITY_2877806f_2026-12-07.xlsx"
         }
       ],
       "skipped": [],
       "failed": [],
       "ingested": {
         "formCode": "F/UTI-001",
-        "downloaded": 3,
+        "downloaded": 4,
         "skipped": 0,
-        "days": 3,
-        "readings": 1108,
+        "days": 4,
+        "readings": 1785,
         "materials": 0,
         "loaderRuns": 0,
         "checks": 0,
@@ -48,32 +54,38 @@
       "folder": "Operational Boiler Taihu 15 t h Daily Report (Local)",
       "downloaded": [
         {
-          "day": "2026-10-21",
-          "tickets": 21010,
-          "bytes": 63111,
-          "file": "D:\\Cursor\\Plant Information Dashboard\\Docs\\exports\\utility-logsheets\\Operational Boiler Taihu 15 t h Daily Report (Local)\\UTILITY_f9db0b0c_2026-10-21.xlsx"
+          "day": "2026-12-04",
+          "tickets": 40990,
+          "bytes": 35266,
+          "file": "D:\\Cursor\\Plant Information Dashboard\\Docs\\exports\\utility-logsheets\\Operational Boiler Taihu 15 t h Daily Report (Local)\\UTILITY_f9db0b0c_2026-12-04.xlsx"
         },
         {
-          "day": "2026-10-22",
-          "tickets": 21010,
-          "bytes": 35872,
-          "file": "D:\\Cursor\\Plant Information Dashboard\\Docs\\exports\\utility-logsheets\\Operational Boiler Taihu 15 t h Daily Report (Local)\\UTILITY_f9db0b0c_2026-10-22.xlsx"
+          "day": "2026-12-05",
+          "tickets": 40990,
+          "bytes": 35259,
+          "file": "D:\\Cursor\\Plant Information Dashboard\\Docs\\exports\\utility-logsheets\\Operational Boiler Taihu 15 t h Daily Report (Local)\\UTILITY_f9db0b0c_2026-12-05.xlsx"
         },
         {
-          "day": "2026-10-23",
-          "tickets": 21010,
-          "bytes": 30536,
-          "file": "D:\\Cursor\\Plant Information Dashboard\\Docs\\exports\\utility-logsheets\\Operational Boiler Taihu 15 t h Daily Report (Local)\\UTILITY_f9db0b0c_2026-10-23.xlsx"
+          "day": "2026-12-06",
+          "tickets": 40990,
+          "bytes": 34519,
+          "file": "D:\\Cursor\\Plant Information Dashboard\\Docs\\exports\\utility-logsheets\\Operational Boiler Taihu 15 t h Daily Report (Local)\\UTILITY_f9db0b0c_2026-12-06.xlsx"
+        },
+        {
+          "day": "2026-12-07",
+          "tickets": 40990,
+          "bytes": 27557,
+          "file": "D:\\Cursor\\Plant Information Dashboard\\Docs\\exports\\utility-logsheets\\Operational Boiler Taihu 15 t h Daily Report (Local)\\UTILITY_f9db0b0c_2026-12-07.xlsx"
         }
       ],
       "skipped": [],
       "failed": [],
       "ingested": {
         "formCode": "F/UTI-002",
-        "downloaded": 3,
+        "downloaded": 4,
         "skipped": 0,
-        "days": 3,
-        "readings": 921,
+        "days": 4,
+        "readings": 1215,
         "materials": 0,
         "loaderRuns": 0,
         "checks": 0,
@@ -88,7 +100,7 @@
       "downloaded": [],
       "skipped": [
         {
-          "day": "2026-10-23",
+          "day": "2026-12-07",
           "tickets": 0
         }
       ],
@@ -112,32 +124,38 @@
       "folder": "Form Pemakaian Bahan bakar Priscolin Taihu 15t h Boiler",
       "downloaded": [
         {
-          "day": "2026-10-21",
+          "day": "2026-12-04",
+          "tickets": 19,
+          "bytes": 26135,
+          "file": "D:\\Cursor\\Plant Information Dashboard\\Docs\\exports\\utility-logsheets\\Form Pemakaian Bahan bakar Priscolin Taihu 15t h Boiler\\UTILITY_0a1b0c28_2026-12-04.xlsx"
+        },
+        {
+          "day": "2026-12-05",
           "tickets": 15,
-          "bytes": 55409,
-          "file": "D:\\Cursor\\Plant Information Dashboard\\Docs\\exports\\utility-logsheets\\Form Pemakaian Bahan bakar Priscolin Taihu 15t h Boiler\\UTILITY_0a1b0c28_2026-10-21.xlsx"
+          "bytes": 25986,
+          "file": "D:\\Cursor\\Plant Information Dashboard\\Docs\\exports\\utility-logsheets\\Form Pemakaian Bahan bakar Priscolin Taihu 15t h Boiler\\UTILITY_0a1b0c28_2026-12-05.xlsx"
         },
         {
-          "day": "2026-10-22",
-          "tickets": 10,
-          "bytes": 25762,
-          "file": "D:\\Cursor\\Plant Information Dashboard\\Docs\\exports\\utility-logsheets\\Form Pemakaian Bahan bakar Priscolin Taihu 15t h Boiler\\UTILITY_0a1b0c28_2026-10-22.xlsx"
+          "day": "2026-12-06",
+          "tickets": 20,
+          "bytes": 26143,
+          "file": "D:\\Cursor\\Plant Information Dashboard\\Docs\\exports\\utility-logsheets\\Form Pemakaian Bahan bakar Priscolin Taihu 15t h Boiler\\UTILITY_0a1b0c28_2026-12-06.xlsx"
         },
         {
-          "day": "2026-10-23",
-          "tickets": 5,
-          "bytes": 25542,
-          "file": "D:\\Cursor\\Plant Information Dashboard\\Docs\\exports\\utility-logsheets\\Form Pemakaian Bahan bakar Priscolin Taihu 15t h Boiler\\UTILITY_0a1b0c28_2026-10-23.xlsx"
+          "day": "2026-12-07",
+          "tickets": 7,
+          "bytes": 25582,
+          "file": "D:\\Cursor\\Plant Information Dashboard\\Docs\\exports\\utility-logsheets\\Form Pemakaian Bahan bakar Priscolin Taihu 15t h Boiler\\UTILITY_0a1b0c28_2026-12-07.xlsx"
         }
       ],
       "skipped": [],
       "failed": [],
       "ingested": {
         "formCode": "F/UTI-004",
-        "downloaded": 3,
+        "downloaded": 4,
         "skipped": 0,
-        "days": 3,
-        "readings": 114,
+        "days": 4,
+        "readings": 239,
         "materials": 0,
         "loaderRuns": 0,
         "checks": 0,
@@ -151,30 +169,40 @@
       "folder": "Logbook Pemakaian Chemical Boiler",
       "downloaded": [
         {
-          "day": "2026-10-22",
-          "tickets": 4,
-          "bytes": 25529,
-          "file": "D:\\Cursor\\Plant Information Dashboard\\Docs\\exports\\utility-logsheets\\Logbook Pemakaian Chemical Boiler\\UTILITY_232ca732_2026-10-22.xlsx"
+          "day": "2026-12-03",
+          "tickets": 3,
+          "bytes": 25478,
+          "file": "D:\\Cursor\\Plant Information Dashboard\\Docs\\exports\\utility-logsheets\\Logbook Pemakaian Chemical Boiler\\UTILITY_232ca732_2026-12-03.xlsx"
+        },
+        {
+          "day": "2026-12-07",
+          "tickets": 6,
+          "bytes": 25572,
+          "file": "D:\\Cursor\\Plant Information Dashboard\\Docs\\exports\\utility-logsheets\\Logbook Pemakaian Chemical Boiler\\UTILITY_232ca732_2026-12-07.xlsx"
         }
       ],
       "skipped": [
         {
-          "day": "2026-10-21",
+          "day": "2026-12-04",
           "tickets": 0
         },
         {
-          "day": "2026-10-23",
+          "day": "2026-12-05",
+          "tickets": 0
+        },
+        {
+          "day": "2026-12-06",
           "tickets": 0
         }
       ],
       "failed": [],
       "ingested": {
         "formCode": "F/UTI-005",
-        "downloaded": 1,
-        "skipped": 2,
-        "days": 1,
+        "downloaded": 2,
+        "skipped": 3,
+        "days": 2,
         "readings": 0,
-        "materials": 4,
+        "materials": 9,
         "loaderRuns": 0,
         "checks": 0,
         "jobs": 0,
@@ -188,7 +216,7 @@
       "downloaded": [],
       "skipped": [
         {
-          "day": "2026-10-23",
+          "day": "2026-12-07",
           "tickets": 0
         }
       ],
@@ -212,32 +240,38 @@
       "folder": "Logsheet Batu Bara",
       "downloaded": [
         {
-          "day": "2026-10-21",
+          "day": "2026-12-04",
           "tickets": 2,
-          "bytes": 55665,
-          "file": "D:\\Cursor\\Plant Information Dashboard\\Docs\\exports\\utility-logsheets\\Logsheet Batu Bara\\UTILITY_1d5bb87a_2026-10-21.xlsx"
+          "bytes": 26143,
+          "file": "D:\\Cursor\\Plant Information Dashboard\\Docs\\exports\\utility-logsheets\\Logsheet Batu Bara\\UTILITY_1d5bb87a_2026-12-04.xlsx"
         },
         {
-          "day": "2026-10-22",
-          "tickets": 1,
-          "bytes": 26026,
-          "file": "D:\\Cursor\\Plant Information Dashboard\\Docs\\exports\\utility-logsheets\\Logsheet Batu Bara\\UTILITY_1d5bb87a_2026-10-22.xlsx"
+          "day": "2026-12-05",
+          "tickets": 2,
+          "bytes": 26102,
+          "file": "D:\\Cursor\\Plant Information Dashboard\\Docs\\exports\\utility-logsheets\\Logsheet Batu Bara\\UTILITY_1d5bb87a_2026-12-05.xlsx"
         },
         {
-          "day": "2026-10-23",
+          "day": "2026-12-06",
+          "tickets": 2,
+          "bytes": 26168,
+          "file": "D:\\Cursor\\Plant Information Dashboard\\Docs\\exports\\utility-logsheets\\Logsheet Batu Bara\\UTILITY_1d5bb87a_2026-12-06.xlsx"
+        },
+        {
+          "day": "2026-12-07",
           "tickets": 1,
-          "bytes": 26028,
-          "file": "D:\\Cursor\\Plant Information Dashboard\\Docs\\exports\\utility-logsheets\\Logsheet Batu Bara\\UTILITY_1d5bb87a_2026-10-23.xlsx"
+          "bytes": 26046,
+          "file": "D:\\Cursor\\Plant Information Dashboard\\Docs\\exports\\utility-logsheets\\Logsheet Batu Bara\\UTILITY_1d5bb87a_2026-12-07.xlsx"
         }
       ],
       "skipped": [],
       "failed": [],
       "ingested": {
         "formCode": "F/UTI-010",
-        "downloaded": 3,
+        "downloaded": 4,
         "skipped": 0,
-        "days": 3,
-        "readings": 30,
+        "days": 4,
+        "readings": 62,
         "materials": 0,
         "loaderRuns": 0,
         "checks": 0,
@@ -249,37 +283,175 @@
       "id": "8faf8a0f-7938-405b-8caf-c6cb3763c247",
       "title": "Logsheet Operational Wheel loader Preventive Maintenance Daily Checklist",
       "folder": "Logsheet Operational Wheel loader Preventive Maintenance Daily Checklist",
-      "downloaded": [
+      "downloaded": [],
+      "skipped": [
         {
-          "day": "2026-10-21",
-          "tickets": 24,
-          "bytes": 55274,
-          "file": "D:\\Cursor\\Plant Information Dashboard\\Docs\\exports\\utility-logsheets\\Logsheet Operational Wheel loader Preventive Maintenance Daily Checklist\\UTILITY_8faf8a0f_2026-10-21.xlsx"
+          "day": "2026-10-30",
+          "tickets": 0
         },
         {
-          "day": "2026-10-22",
-          "tickets": 24,
-          "bytes": 25726,
-          "file": "D:\\Cursor\\Plant Information Dashboard\\Docs\\exports\\utility-logsheets\\Logsheet Operational Wheel loader Preventive Maintenance Daily Checklist\\UTILITY_8faf8a0f_2026-10-22.xlsx"
+          "day": "2026-10-31",
+          "tickets": 0
         },
         {
-          "day": "2026-10-23",
-          "tickets": 11,
-          "bytes": 25509,
-          "file": "D:\\Cursor\\Plant Information Dashboard\\Docs\\exports\\utility-logsheets\\Logsheet Operational Wheel loader Preventive Maintenance Daily Checklist\\UTILITY_8faf8a0f_2026-10-23.xlsx"
+          "day": "2026-11-01",
+          "tickets": 0
+        },
+        {
+          "day": "2026-11-02",
+          "tickets": 0
+        },
+        {
+          "day": "2026-11-03",
+          "tickets": 0
+        },
+        {
+          "day": "2026-11-04",
+          "tickets": 0
+        },
+        {
+          "day": "2026-11-05",
+          "tickets": 0
+        },
+        {
+          "day": "2026-11-06",
+          "tickets": 0
+        },
+        {
+          "day": "2026-11-07",
+          "tickets": 0
+        },
+        {
+          "day": "2026-11-08",
+          "tickets": 0
+        },
+        {
+          "day": "2026-11-09",
+          "tickets": 0
+        },
+        {
+          "day": "2026-11-10",
+          "tickets": 0
+        },
+        {
+          "day": "2026-11-11",
+          "tickets": 0
+        },
+        {
+          "day": "2026-11-12",
+          "tickets": 0
+        },
+        {
+          "day": "2026-11-13",
+          "tickets": 0
+        },
+        {
+          "day": "2026-11-14",
+          "tickets": 0
+        },
+        {
+          "day": "2026-11-15",
+          "tickets": 0
+        },
+        {
+          "day": "2026-11-16",
+          "tickets": 0
+        },
+        {
+          "day": "2026-11-17",
+          "tickets": 0
+        },
+        {
+          "day": "2026-11-18",
+          "tickets": 0
+        },
+        {
+          "day": "2026-11-19",
+          "tickets": 0
+        },
+        {
+          "day": "2026-11-20",
+          "tickets": 0
+        },
+        {
+          "day": "2026-11-21",
+          "tickets": 0
+        },
+        {
+          "day": "2026-11-22",
+          "tickets": 0
+        },
+        {
+          "day": "2026-11-23",
+          "tickets": 0
+        },
+        {
+          "day": "2026-11-24",
+          "tickets": 0
+        },
+        {
+          "day": "2026-11-25",
+          "tickets": 0
+        },
+        {
+          "day": "2026-11-26",
+          "tickets": 0
+        },
+        {
+          "day": "2026-11-27",
+          "tickets": 0
+        },
+        {
+          "day": "2026-11-28",
+          "tickets": 0
+        },
+        {
+          "day": "2026-11-29",
+          "tickets": 0
+        },
+        {
+          "day": "2026-11-30",
+          "tickets": 0
+        },
+        {
+          "day": "2026-12-01",
+          "tickets": 0
+        },
+        {
+          "day": "2026-12-02",
+          "tickets": 0
+        },
+        {
+          "day": "2026-12-03",
+          "tickets": 0
+        },
+        {
+          "day": "2026-12-04",
+          "tickets": 0
+        },
+        {
+          "day": "2026-12-05",
+          "tickets": 0
+        },
+        {
+          "day": "2026-12-06",
+          "tickets": 0
+        },
+        {
+          "day": "2026-12-07",
+          "tickets": 0
         }
       ],
-      "skipped": [],
       "failed": [],
       "ingested": {
         "formCode": "F/UTI-011(a)",
-        "downloaded": 3,
-        "skipped": 0,
-        "days": 3,
+        "downloaded": 0,
+        "skipped": 39,
+        "days": 0,
         "readings": 0,
         "materials": 0,
         "loaderRuns": 0,
-        "checks": 59,
+        "checks": 0,
         "jobs": 0,
         "jobChecks": 0
       }
@@ -288,36 +460,174 @@
       "id": "f49949cb-4e6d-4958-a7df-9c40e89b90fd",
       "title": "Operational Wheel Loader Fuel Level & Loader Hour Meter",
       "folder": "Operational Wheel Loader Fuel Level & Loader Hour Meter",
-      "downloaded": [
+      "downloaded": [],
+      "skipped": [
         {
-          "day": "2026-10-21",
-          "tickets": 2,
-          "bytes": 55249,
-          "file": "D:\\Cursor\\Plant Information Dashboard\\Docs\\exports\\utility-logsheets\\Operational Wheel Loader Fuel Level & Loader Hour Meter\\UTILITY_f49949cb_2026-10-21.xlsx"
+          "day": "2026-10-30",
+          "tickets": 0
         },
         {
-          "day": "2026-10-22",
-          "tickets": 2,
-          "bytes": 25686,
-          "file": "D:\\Cursor\\Plant Information Dashboard\\Docs\\exports\\utility-logsheets\\Operational Wheel Loader Fuel Level & Loader Hour Meter\\UTILITY_f49949cb_2026-10-22.xlsx"
+          "day": "2026-10-31",
+          "tickets": 0
         },
         {
-          "day": "2026-10-23",
-          "tickets": 1,
-          "bytes": 25611,
-          "file": "D:\\Cursor\\Plant Information Dashboard\\Docs\\exports\\utility-logsheets\\Operational Wheel Loader Fuel Level & Loader Hour Meter\\UTILITY_f49949cb_2026-10-23.xlsx"
+          "day": "2026-11-01",
+          "tickets": 0
+        },
+        {
+          "day": "2026-11-02",
+          "tickets": 0
+        },
+        {
+          "day": "2026-11-03",
+          "tickets": 0
+        },
+        {
+          "day": "2026-11-04",
+          "tickets": 0
+        },
+        {
+          "day": "2026-11-05",
+          "tickets": 0
+        },
+        {
+          "day": "2026-11-06",
+          "tickets": 0
+        },
+        {
+          "day": "2026-11-07",
+          "tickets": 0
+        },
+        {
+          "day": "2026-11-08",
+          "tickets": 0
+        },
+        {
+          "day": "2026-11-09",
+          "tickets": 0
+        },
+        {
+          "day": "2026-11-10",
+          "tickets": 0
+        },
+        {
+          "day": "2026-11-11",
+          "tickets": 0
+        },
+        {
+          "day": "2026-11-12",
+          "tickets": 0
+        },
+        {
+          "day": "2026-11-13",
+          "tickets": 0
+        },
+        {
+          "day": "2026-11-14",
+          "tickets": 0
+        },
+        {
+          "day": "2026-11-15",
+          "tickets": 0
+        },
+        {
+          "day": "2026-11-16",
+          "tickets": 0
+        },
+        {
+          "day": "2026-11-17",
+          "tickets": 0
+        },
+        {
+          "day": "2026-11-18",
+          "tickets": 0
+        },
+        {
+          "day": "2026-11-19",
+          "tickets": 0
+        },
+        {
+          "day": "2026-11-20",
+          "tickets": 0
+        },
+        {
+          "day": "2026-11-21",
+          "tickets": 0
+        },
+        {
+          "day": "2026-11-22",
+          "tickets": 0
+        },
+        {
+          "day": "2026-11-23",
+          "tickets": 0
+        },
+        {
+          "day": "2026-11-24",
+          "tickets": 0
+        },
+        {
+          "day": "2026-11-25",
+          "tickets": 0
+        },
+        {
+          "day": "2026-11-26",
+          "tickets": 0
+        },
+        {
+          "day": "2026-11-27",
+          "tickets": 0
+        },
+        {
+          "day": "2026-11-28",
+          "tickets": 0
+        },
+        {
+          "day": "2026-11-29",
+          "tickets": 0
+        },
+        {
+          "day": "2026-11-30",
+          "tickets": 0
+        },
+        {
+          "day": "2026-12-01",
+          "tickets": 0
+        },
+        {
+          "day": "2026-12-02",
+          "tickets": 0
+        },
+        {
+          "day": "2026-12-03",
+          "tickets": 0
+        },
+        {
+          "day": "2026-12-04",
+          "tickets": 0
+        },
+        {
+          "day": "2026-12-05",
+          "tickets": 0
+        },
+        {
+          "day": "2026-12-06",
+          "tickets": 0
+        },
+        {
+          "day": "2026-12-07",
+          "tickets": 0
         }
       ],
-      "skipped": [],
       "failed": [],
       "ingested": {
         "formCode": "F/UTI-011(b)",
-        "downloaded": 3,
-        "skipped": 0,
-        "days": 3,
+        "downloaded": 0,
+        "skipped": 39,
+        "days": 0,
         "readings": 0,
         "materials": 0,
-        "loaderRuns": 5,
+        "loaderRuns": 0,
         "checks": 0,
         "jobs": 0,
         "jobChecks": 0
@@ -329,32 +639,38 @@
       "folder": "Laporan Analisa Air Boiler",
       "downloaded": [
         {
-          "day": "2026-10-21",
-          "tickets": 33,
-          "bytes": 57200,
-          "file": "D:\\Cursor\\Plant Information Dashboard\\Docs\\exports\\utility-logsheets\\Laporan Analisa Air Boiler\\UTILITY_834ce78e_2026-10-21.xlsx"
+          "day": "2026-12-04",
+          "tickets": 20,
+          "bytes": 27132,
+          "file": "D:\\Cursor\\Plant Information Dashboard\\Docs\\exports\\utility-logsheets\\Laporan Analisa Air Boiler\\UTILITY_834ce78e_2026-12-04.xlsx"
         },
         {
-          "day": "2026-10-22",
-          "tickets": 10,
-          "bytes": 26554,
-          "file": "D:\\Cursor\\Plant Information Dashboard\\Docs\\exports\\utility-logsheets\\Laporan Analisa Air Boiler\\UTILITY_834ce78e_2026-10-22.xlsx"
+          "day": "2026-12-05",
+          "tickets": 20,
+          "bytes": 27158,
+          "file": "D:\\Cursor\\Plant Information Dashboard\\Docs\\exports\\utility-logsheets\\Laporan Analisa Air Boiler\\UTILITY_834ce78e_2026-12-05.xlsx"
         },
         {
-          "day": "2026-10-23",
+          "day": "2026-12-06",
+          "tickets": 20,
+          "bytes": 27163,
+          "file": "D:\\Cursor\\Plant Information Dashboard\\Docs\\exports\\utility-logsheets\\Laporan Analisa Air Boiler\\UTILITY_834ce78e_2026-12-06.xlsx"
+        },
+        {
+          "day": "2026-12-07",
           "tickets": 10,
-          "bytes": 26539,
-          "file": "D:\\Cursor\\Plant Information Dashboard\\Docs\\exports\\utility-logsheets\\Laporan Analisa Air Boiler\\UTILITY_834ce78e_2026-10-23.xlsx"
+          "bytes": 26559,
+          "file": "D:\\Cursor\\Plant Information Dashboard\\Docs\\exports\\utility-logsheets\\Laporan Analisa Air Boiler\\UTILITY_834ce78e_2026-12-07.xlsx"
         }
       ],
       "skipped": [],
       "failed": [],
       "ingested": {
         "formCode": "F/UTI-012",
-        "downloaded": 3,
+        "downloaded": 4,
         "skipped": 0,
-        "days": 3,
-        "readings": 102,
+        "days": 4,
+        "readings": 139,
         "materials": 0,
         "loaderRuns": 0,
         "checks": 0,
@@ -368,32 +684,37 @@
       "folder": "Laporan Analisa Air WTP & WWTP",
       "downloaded": [
         {
-          "day": "2026-10-21",
-          "tickets": 6,
-          "bytes": 57153,
-          "file": "D:\\Cursor\\Plant Information Dashboard\\Docs\\exports\\utility-logsheets\\Laporan Analisa Air WTP & WWTP\\UTILITY_767e5297_2026-10-21.xlsx"
-        },
-        {
-          "day": "2026-10-22",
+          "day": "2026-12-04",
           "tickets": 12,
-          "bytes": 28477,
-          "file": "D:\\Cursor\\Plant Information Dashboard\\Docs\\exports\\utility-logsheets\\Laporan Analisa Air WTP & WWTP\\UTILITY_767e5297_2026-10-22.xlsx"
+          "bytes": 28335,
+          "file": "D:\\Cursor\\Plant Information Dashboard\\Docs\\exports\\utility-logsheets\\Laporan Analisa Air WTP & WWTP\\UTILITY_767e5297_2026-12-04.xlsx"
         },
         {
-          "day": "2026-10-23",
+          "day": "2026-12-05",
+          "tickets": 12,
+          "bytes": 28491,
+          "file": "D:\\Cursor\\Plant Information Dashboard\\Docs\\exports\\utility-logsheets\\Laporan Analisa Air WTP & WWTP\\UTILITY_767e5297_2026-12-05.xlsx"
+        },
+        {
+          "day": "2026-12-07",
           "tickets": 6,
-          "bytes": 27560,
-          "file": "D:\\Cursor\\Plant Information Dashboard\\Docs\\exports\\utility-logsheets\\Laporan Analisa Air WTP & WWTP\\UTILITY_767e5297_2026-10-23.xlsx"
+          "bytes": 27607,
+          "file": "D:\\Cursor\\Plant Information Dashboard\\Docs\\exports\\utility-logsheets\\Laporan Analisa Air WTP & WWTP\\UTILITY_767e5297_2026-12-07.xlsx"
         }
       ],
-      "skipped": [],
+      "skipped": [
+        {
+          "day": "2026-12-06",
+          "tickets": 0
+        }
+      ],
       "failed": [],
       "ingested": {
         "formCode": "F/WTP-001",
         "downloaded": 3,
-        "skipped": 0,
+        "skipped": 1,
         "days": 3,
-        "readings": 133,
+        "readings": 167,
         "materials": 0,
         "loaderRuns": 0,
         "checks": 0,
@@ -408,87 +729,91 @@
       "downloaded": [],
       "skipped": [
         {
-          "day": "2026-10-03",
+          "day": "2026-11-16",
           "tickets": 0
         },
         {
-          "day": "2026-10-04",
+          "day": "2026-11-17",
           "tickets": 0
         },
         {
-          "day": "2026-10-05",
+          "day": "2026-11-18",
           "tickets": 0
         },
         {
-          "day": "2026-10-06",
+          "day": "2026-11-19",
           "tickets": 0
         },
         {
-          "day": "2026-10-07",
+          "day": "2026-11-20",
           "tickets": 0
         },
         {
-          "day": "2026-10-08",
+          "day": "2026-11-21",
           "tickets": 0
         },
         {
-          "day": "2026-10-09",
+          "day": "2026-11-22",
           "tickets": 0
         },
         {
-          "day": "2026-10-10",
+          "day": "2026-11-23",
           "tickets": 0
         },
         {
-          "day": "2026-10-11",
+          "day": "2026-11-24",
           "tickets": 0
         },
         {
-          "day": "2026-10-12",
+          "day": "2026-11-25",
           "tickets": 0
         },
         {
-          "day": "2026-10-13",
+          "day": "2026-11-26",
           "tickets": 0
         },
         {
-          "day": "2026-10-14",
+          "day": "2026-11-27",
           "tickets": 0
         },
         {
-          "day": "2026-10-15",
+          "day": "2026-11-28",
           "tickets": 0
         },
         {
-          "day": "2026-10-16",
+          "day": "2026-11-29",
           "tickets": 0
         },
         {
-          "day": "2026-10-17",
+          "day": "2026-11-30",
           "tickets": 0
         },
         {
-          "day": "2026-10-18",
+          "day": "2026-12-01",
           "tickets": 0
         },
         {
-          "day": "2026-10-19",
+          "day": "2026-12-02",
           "tickets": 0
         },
         {
-          "day": "2026-10-20",
+          "day": "2026-12-03",
           "tickets": 0
         },
         {
-          "day": "2026-10-21",
+          "day": "2026-12-04",
           "tickets": 0
         },
         {
-          "day": "2026-10-22",
+          "day": "2026-12-05",
           "tickets": 0
         },
         {
-          "day": "2026-10-23",
+          "day": "2026-12-06",
+          "tickets": 0
+        },
+        {
+          "day": "2026-12-07",
           "tickets": 0
         }
       ],
@@ -496,7 +821,7 @@
       "ingested": {
         "formCode": "F/WTP-006",
         "downloaded": 0,
-        "skipped": 21,
+        "skipped": 22,
         "days": 0,
         "readings": 0,
         "materials": 0,
@@ -512,32 +837,37 @@
       "folder": "WWTP Operational",
       "downloaded": [
         {
-          "day": "2026-10-21",
-          "tickets": 20,
-          "bytes": 55845,
-          "file": "D:\\Cursor\\Plant Information Dashboard\\Docs\\exports\\utility-logsheets\\WWTP Operational\\UTILITY_0826ff96_2026-10-21.xlsx"
-        },
-        {
-          "day": "2026-10-22",
-          "tickets": 33,
-          "bytes": 26516,
-          "file": "D:\\Cursor\\Plant Information Dashboard\\Docs\\exports\\utility-logsheets\\WWTP Operational\\UTILITY_0826ff96_2026-10-22.xlsx"
-        },
-        {
-          "day": "2026-10-23",
+          "day": "2026-12-04",
           "tickets": 14,
-          "bytes": 26173,
-          "file": "D:\\Cursor\\Plant Information Dashboard\\Docs\\exports\\utility-logsheets\\WWTP Operational\\UTILITY_0826ff96_2026-10-23.xlsx"
+          "bytes": 26210,
+          "file": "D:\\Cursor\\Plant Information Dashboard\\Docs\\exports\\utility-logsheets\\WWTP Operational\\UTILITY_0826ff96_2026-12-04.xlsx"
+        },
+        {
+          "day": "2026-12-05",
+          "tickets": 36,
+          "bytes": 26619,
+          "file": "D:\\Cursor\\Plant Information Dashboard\\Docs\\exports\\utility-logsheets\\WWTP Operational\\UTILITY_0826ff96_2026-12-05.xlsx"
+        },
+        {
+          "day": "2026-12-07",
+          "tickets": 18,
+          "bytes": 26282,
+          "file": "D:\\Cursor\\Plant Information Dashboard\\Docs\\exports\\utility-logsheets\\WWTP Operational\\UTILITY_0826ff96_2026-12-07.xlsx"
         }
       ],
-      "skipped": [],
+      "skipped": [
+        {
+          "day": "2026-12-06",
+          "tickets": 0
+        }
+      ],
       "failed": [],
       "ingested": {
         "formCode": "F/WWTP-001",
         "downloaded": 3,
-        "skipped": 0,
+        "skipped": 1,
         "days": 3,
-        "readings": 65,
+        "readings": 76,
         "materials": 0,
         "loaderRuns": 0,
         "checks": 0,

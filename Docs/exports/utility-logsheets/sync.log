@@ -747,3 +747,3408 @@ Downloaded 3 days, skipped 0 days, failed 0 days
   2026-10-23   tickets 14   UTILITY_0826ff96_2026-10-23.xlsx
 
 ---
+Utility Log Sheet reports
+Status: OK
+Ran at: 2026-10-23 16:32:20 WIB
+Range: the job stopped before a date range was chosen
+
+The sync finished. Days with tickets were saved and written to utility days.
+
+Result
+- Reports: 13
+- Downloaded: 9 days
+- Skipped (no tickets): 24 days
+- Failed: 0 days
+- Utility days written: 9
+- Readings: 517
+- Material uses: 0
+- Loader runs: 2
+- Checks: 23
+- Jobs: 0
+
+A day is downloaded when Total Ticket is greater than 0.
+Each saved workbook replaces that form’s utility day. Steam on these sheets is not the production-report steam total.
+
+Operational Boiler Daily Report Taihu 15 TPH
+2877806f-02dc-4332-8a18-1d515c531001
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-10-23   tickets 235   UTILITY_2877806f_2026-10-23.xlsx
+
+Operational Boiler Taihu 15 t/h Daily Report (Local)
+f9db0b0c-6518-4ca7-80dc-f5763521857f
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-10-23   tickets 21029   UTILITY_f9db0b0c_2026-10-23.xlsx
+
+Operational Boiler Daily Report Wuxi 15 TPH
+3538d238-442b-4add-9f9d-ce14aae06ba8
+Downloaded 0 days, skipped 1 day, failed 0 days
+  Skipped: 2026-10-23
+
+Form Pemakaian Bahan bakar Priscolin Taihu 15t/h Boiler
+0a1b0c28-1780-43d9-8c79-46b9ce2a82b1
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-10-23   tickets 8   UTILITY_0a1b0c28_2026-10-23.xlsx
+
+Logbook Pemakaian Chemical Boiler
+232ca732-aae1-49e9-937e-80d3d0f156bd
+Downloaded 0 days, skipped 1 day, failed 0 days
+  Skipped: 2026-10-23
+
+Monitoring Display Meter Listrik
+cc2e0682-4681-4ef9-a13d-3a51dd786c86
+Downloaded 0 days, skipped 1 day, failed 0 days
+  Skipped: 2026-10-23
+
+Logsheet Batu Bara
+1d5bb87a-74f1-41a5-b692-ad210107a0d6
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-10-23   tickets 2   UTILITY_1d5bb87a_2026-10-23.xlsx
+
+Logsheet Operational Wheel loader Preventive Maintenance Daily Checklist
+8faf8a0f-7938-405b-8caf-c6cb3763c247
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-10-23   tickets 23   UTILITY_8faf8a0f_2026-10-23.xlsx
+
+Operational Wheel Loader Fuel Level & Loader Hour Meter
+f49949cb-4e6d-4958-a7df-9c40e89b90fd
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-10-23   tickets 2   UTILITY_f49949cb_2026-10-23.xlsx
+
+Laporan Analisa Air Boiler
+834ce78e-3eed-4f3b-bef4-af84dc50728e
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-10-23   tickets 10   UTILITY_834ce78e_2026-10-23.xlsx
+
+Laporan Analisa Air WTP & WWTP
+767e5297-f861-4a65-ab27-cbb0d07f8253
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-10-23   tickets 6   UTILITY_767e5297_2026-10-23.xlsx
+
+Realization & Verification Cleaning RO
+305c8641-93d0-4c55-9d71-28ee9d7eeee3
+Downloaded 0 days, skipped 21 days, failed 0 days
+  Skipped: 2026-10-03, 2026-10-04, 2026-10-05, 2026-10-06, 2026-10-07, 2026-10-08, 2026-10-09, 2026-10-10, 2026-10-11, 2026-10-12, 2026-10-13, 2026-10-14, 2026-10-15, 2026-10-16, 2026-10-17, 2026-10-18, 2026-10-19, 2026-10-20, 2026-10-21, 2026-10-22, 2026-10-23
+
+WWTP Operational
+0826ff96-b12d-42db-ad59-93bea313e4da
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-10-23   tickets 14   UTILITY_0826ff96_2026-10-23.xlsx
+
+---
+Utility Log Sheet reports
+Status: OK
+Ran at: 2026-10-26 08:26:24 WIB
+Range: the job stopped before a date range was chosen
+
+The sync finished. Days with tickets were saved and written to utility days.
+
+Result
+- Reports: 13
+- Downloaded: 28 days
+- Skipped (no tickets): 29 days
+- Failed: 0 days
+- Utility days written: 28
+- Readings: 2768
+- Material uses: 0
+- Loader runs: 7
+- Checks: 80
+- Jobs: 1
+
+A day is downloaded when Total Ticket is greater than 0.
+Each saved workbook replaces that form’s utility day. Steam on these sheets is not the production-report steam total.
+
+Operational Boiler Daily Report Taihu 15 TPH
+2877806f-02dc-4332-8a18-1d515c531001
+Downloaded 3 days, skipped 0 days, failed 0 days
+  2026-10-24   tickets 314   UTILITY_2877806f_2026-10-24.xlsx
+  2026-10-25   tickets 327   UTILITY_2877806f_2026-10-25.xlsx
+  2026-10-26   tickets 197   UTILITY_2877806f_2026-10-26.xlsx
+
+Operational Boiler Taihu 15 t/h Daily Report (Local)
+f9db0b0c-6518-4ca7-80dc-f5763521857f
+Downloaded 3 days, skipped 0 days, failed 0 days
+  2026-10-24   tickets 22400   UTILITY_f9db0b0c_2026-10-24.xlsx
+  2026-10-25   tickets 22400   UTILITY_f9db0b0c_2026-10-25.xlsx
+  2026-10-26   tickets 22400   UTILITY_f9db0b0c_2026-10-26.xlsx
+
+Operational Boiler Daily Report Wuxi 15 TPH
+3538d238-442b-4add-9f9d-ce14aae06ba8
+Downloaded 0 days, skipped 1 day, failed 0 days
+  Skipped: 2026-10-26
+
+Form Pemakaian Bahan bakar Priscolin Taihu 15t/h Boiler
+0a1b0c28-1780-43d9-8c79-46b9ce2a82b1
+Downloaded 3 days, skipped 0 days, failed 0 days
+  2026-10-24   tickets 15   UTILITY_0a1b0c28_2026-10-24.xlsx
+  2026-10-25   tickets 18   UTILITY_0a1b0c28_2026-10-25.xlsx
+  2026-10-26   tickets 8   UTILITY_0a1b0c28_2026-10-26.xlsx
+
+Logbook Pemakaian Chemical Boiler
+232ca732-aae1-49e9-937e-80d3d0f156bd
+Downloaded 0 days, skipped 4 days, failed 0 days
+  Skipped: 2026-10-23, 2026-10-24, 2026-10-25, 2026-10-26
+
+Monitoring Display Meter Listrik
+cc2e0682-4681-4ef9-a13d-3a51dd786c86
+Downloaded 0 days, skipped 1 day, failed 0 days
+  Skipped: 2026-10-26
+
+Logsheet Batu Bara
+1d5bb87a-74f1-41a5-b692-ad210107a0d6
+Downloaded 3 days, skipped 0 days, failed 0 days
+  2026-10-24   tickets 3   UTILITY_1d5bb87a_2026-10-24.xlsx
+  2026-10-25   tickets 4   UTILITY_1d5bb87a_2026-10-25.xlsx
+  2026-10-26   tickets 1   UTILITY_1d5bb87a_2026-10-26.xlsx
+
+Logsheet Operational Wheel loader Preventive Maintenance Daily Checklist
+8faf8a0f-7938-405b-8caf-c6cb3763c247
+Downloaded 3 days, skipped 0 days, failed 0 days
+  2026-10-24   tickets 35   UTILITY_8faf8a0f_2026-10-24.xlsx
+  2026-10-25   tickets 35   UTILITY_8faf8a0f_2026-10-25.xlsx
+  2026-10-26   tickets 11   UTILITY_8faf8a0f_2026-10-26.xlsx
+
+Operational Wheel Loader Fuel Level & Loader Hour Meter
+f49949cb-4e6d-4958-a7df-9c40e89b90fd
+Downloaded 3 days, skipped 0 days, failed 0 days
+  2026-10-24   tickets 3   UTILITY_f49949cb_2026-10-24.xlsx
+  2026-10-25   tickets 3   UTILITY_f49949cb_2026-10-25.xlsx
+  2026-10-26   tickets 1   UTILITY_f49949cb_2026-10-26.xlsx
+
+Laporan Analisa Air Boiler
+834ce78e-3eed-4f3b-bef4-af84dc50728e
+Downloaded 3 days, skipped 0 days, failed 0 days
+  2026-10-24   tickets 32   UTILITY_834ce78e_2026-10-24.xlsx
+  2026-10-25   tickets 32   UTILITY_834ce78e_2026-10-25.xlsx
+  2026-10-26   tickets 10   UTILITY_834ce78e_2026-10-26.xlsx
+
+Laporan Analisa Air WTP & WWTP
+767e5297-f861-4a65-ab27-cbb0d07f8253
+Downloaded 3 days, skipped 0 days, failed 0 days
+  2026-10-24   tickets 18   UTILITY_767e5297_2026-10-24.xlsx
+  2026-10-25   tickets 18   UTILITY_767e5297_2026-10-25.xlsx
+  2026-10-26   tickets 10   UTILITY_767e5297_2026-10-26.xlsx
+
+Realization & Verification Cleaning RO
+305c8641-93d0-4c55-9d71-28ee9d7eeee3
+Downloaded 1 day, skipped 23 days, failed 0 days
+  2026-10-26   tickets 1   UTILITY_305c8641_2026-10-26.xlsx
+  Skipped: 2026-10-03, 2026-10-04, 2026-10-05, 2026-10-06, 2026-10-07, 2026-10-08, 2026-10-09, 2026-10-10, 2026-10-11, 2026-10-12, 2026-10-13, 2026-10-14, 2026-10-15, 2026-10-16, 2026-10-17, 2026-10-18, 2026-10-19, 2026-10-20, 2026-10-21, 2026-10-22, 2026-10-23, 2026-10-24, 2026-10-25
+
+WWTP Operational
+0826ff96-b12d-42db-ad59-93bea313e4da
+Downloaded 3 days, skipped 0 days, failed 0 days
+  2026-10-24   tickets 46   UTILITY_0826ff96_2026-10-24.xlsx
+  2026-10-25   tickets 31   UTILITY_0826ff96_2026-10-25.xlsx
+  2026-10-26   tickets 14   UTILITY_0826ff96_2026-10-26.xlsx
+
+---
+Utility Log Sheet reports
+Status: OK
+Ran at: 2026-10-26 16:01:33 WIB
+Range: the job stopped before a date range was chosen
+
+The sync finished. Days with tickets were saved and written to utility days.
+
+Result
+- Reports: 13
+- Downloaded: 10 days
+- Skipped (no tickets): 6 days
+- Failed: 0 days
+- Utility days written: 10
+- Readings: 725
+- Material uses: 0
+- Loader runs: 2
+- Checks: 23
+- Jobs: 1
+
+A day is downloaded when Total Ticket is greater than 0.
+Each saved workbook replaces that form’s utility day. Steam on these sheets is not the production-report steam total.
+
+Operational Boiler Daily Report Taihu 15 TPH
+2877806f-02dc-4332-8a18-1d515c531001
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-10-26   tickets 242   UTILITY_2877806f_2026-10-26.xlsx
+
+Operational Boiler Taihu 15 t/h Daily Report (Local)
+f9db0b0c-6518-4ca7-80dc-f5763521857f
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-10-26   tickets 22476   UTILITY_f9db0b0c_2026-10-26.xlsx
+
+Operational Boiler Daily Report Wuxi 15 TPH
+3538d238-442b-4add-9f9d-ce14aae06ba8
+Downloaded 0 days, skipped 1 day, failed 0 days
+  Skipped: 2026-10-26
+
+Form Pemakaian Bahan bakar Priscolin Taihu 15t/h Boiler
+0a1b0c28-1780-43d9-8c79-46b9ce2a82b1
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-10-26   tickets 14   UTILITY_0a1b0c28_2026-10-26.xlsx
+
+Logbook Pemakaian Chemical Boiler
+232ca732-aae1-49e9-937e-80d3d0f156bd
+Downloaded 0 days, skipped 4 days, failed 0 days
+  Skipped: 2026-10-23, 2026-10-24, 2026-10-25, 2026-10-26
+
+Monitoring Display Meter Listrik
+cc2e0682-4681-4ef9-a13d-3a51dd786c86
+Downloaded 0 days, skipped 1 day, failed 0 days
+  Skipped: 2026-10-26
+
+Logsheet Batu Bara
+1d5bb87a-74f1-41a5-b692-ad210107a0d6
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-10-26   tickets 2   UTILITY_1d5bb87a_2026-10-26.xlsx
+
+Logsheet Operational Wheel loader Preventive Maintenance Daily Checklist
+8faf8a0f-7938-405b-8caf-c6cb3763c247
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-10-26   tickets 23   UTILITY_8faf8a0f_2026-10-26.xlsx
+
+Operational Wheel Loader Fuel Level & Loader Hour Meter
+f49949cb-4e6d-4958-a7df-9c40e89b90fd
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-10-26   tickets 2   UTILITY_f49949cb_2026-10-26.xlsx
+
+Laporan Analisa Air Boiler
+834ce78e-3eed-4f3b-bef4-af84dc50728e
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-10-26   tickets 20   UTILITY_834ce78e_2026-10-26.xlsx
+
+Laporan Analisa Air WTP & WWTP
+767e5297-f861-4a65-ab27-cbb0d07f8253
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-10-26   tickets 16   UTILITY_767e5297_2026-10-26.xlsx
+
+Realization & Verification Cleaning RO
+305c8641-93d0-4c55-9d71-28ee9d7eeee3
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-10-26   tickets 1   UTILITY_305c8641_2026-10-26.xlsx
+
+WWTP Operational
+0826ff96-b12d-42db-ad59-93bea313e4da
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-10-26   tickets 34   UTILITY_0826ff96_2026-10-26.xlsx
+
+---
+Utility Log Sheet reports
+Status: OK
+Ran at: 2026-10-27 12:38:00 WIB
+Range: the job stopped before a date range was chosen
+
+The sync finished. Days with tickets were saved and written to utility days.
+
+Result
+- Reports: 13
+- Downloaded: 9 days
+- Skipped (no tickets): 8 days
+- Failed: 0 days
+- Utility days written: 9
+- Readings: 614
+- Material uses: 0
+- Loader runs: 1
+- Checks: 11
+- Jobs: 0
+
+A day is downloaded when Total Ticket is greater than 0.
+Each saved workbook replaces that form’s utility day. Steam on these sheets is not the production-report steam total.
+
+Operational Boiler Daily Report Taihu 15 TPH
+2877806f-02dc-4332-8a18-1d515c531001
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-10-27   tickets 230   UTILITY_2877806f_2026-10-27.xlsx
+
+Operational Boiler Taihu 15 t/h Daily Report (Local)
+f9db0b0c-6518-4ca7-80dc-f5763521857f
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-10-27   tickets 22924   UTILITY_f9db0b0c_2026-10-27.xlsx
+
+Operational Boiler Daily Report Wuxi 15 TPH
+3538d238-442b-4add-9f9d-ce14aae06ba8
+Downloaded 0 days, skipped 1 day, failed 0 days
+  Skipped: 2026-10-27
+
+Form Pemakaian Bahan bakar Priscolin Taihu 15t/h Boiler
+0a1b0c28-1780-43d9-8c79-46b9ce2a82b1
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-10-27   tickets 11   UTILITY_0a1b0c28_2026-10-27.xlsx
+
+Logbook Pemakaian Chemical Boiler
+232ca732-aae1-49e9-937e-80d3d0f156bd
+Downloaded 0 days, skipped 5 days, failed 0 days
+  Skipped: 2026-10-23, 2026-10-24, 2026-10-25, 2026-10-26, 2026-10-27
+
+Monitoring Display Meter Listrik
+cc2e0682-4681-4ef9-a13d-3a51dd786c86
+Downloaded 0 days, skipped 1 day, failed 0 days
+  Skipped: 2026-10-27
+
+Logsheet Batu Bara
+1d5bb87a-74f1-41a5-b692-ad210107a0d6
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-10-27   tickets 1   UTILITY_1d5bb87a_2026-10-27.xlsx
+
+Logsheet Operational Wheel loader Preventive Maintenance Daily Checklist
+8faf8a0f-7938-405b-8caf-c6cb3763c247
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-10-27   tickets 11   UTILITY_8faf8a0f_2026-10-27.xlsx
+
+Operational Wheel Loader Fuel Level & Loader Hour Meter
+f49949cb-4e6d-4958-a7df-9c40e89b90fd
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-10-27   tickets 1   UTILITY_f49949cb_2026-10-27.xlsx
+
+Laporan Analisa Air Boiler
+834ce78e-3eed-4f3b-bef4-af84dc50728e
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-10-27   tickets 10   UTILITY_834ce78e_2026-10-27.xlsx
+
+Laporan Analisa Air WTP & WWTP
+767e5297-f861-4a65-ab27-cbb0d07f8253
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-10-27   tickets 6   UTILITY_767e5297_2026-10-27.xlsx
+
+Realization & Verification Cleaning RO
+305c8641-93d0-4c55-9d71-28ee9d7eeee3
+Downloaded 0 days, skipped 1 day, failed 0 days
+  Skipped: 2026-10-27
+
+WWTP Operational
+0826ff96-b12d-42db-ad59-93bea313e4da
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-10-27   tickets 11   UTILITY_0826ff96_2026-10-27.xlsx
+
+---
+Utility Log Sheet reports
+Status: OK
+Ran at: 2026-10-27 16:11:31 WIB
+Range: the job stopped before a date range was chosen
+
+The sync finished. Days with tickets were saved and written to utility days.
+
+Result
+- Reports: 13
+- Downloaded: 9 days
+- Skipped (no tickets): 8 days
+- Failed: 0 days
+- Utility days written: 9
+- Readings: 754
+- Material uses: 0
+- Loader runs: 1
+- Checks: 11
+- Jobs: 0
+
+A day is downloaded when Total Ticket is greater than 0.
+Each saved workbook replaces that form’s utility day. Steam on these sheets is not the production-report steam total.
+
+Operational Boiler Daily Report Taihu 15 TPH
+2877806f-02dc-4332-8a18-1d515c531001
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-10-27   tickets 248   UTILITY_2877806f_2026-10-27.xlsx
+
+Operational Boiler Taihu 15 t/h Daily Report (Local)
+f9db0b0c-6518-4ca7-80dc-f5763521857f
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-10-27   tickets 23007   UTILITY_f9db0b0c_2026-10-27.xlsx
+
+Operational Boiler Daily Report Wuxi 15 TPH
+3538d238-442b-4add-9f9d-ce14aae06ba8
+Downloaded 0 days, skipped 1 day, failed 0 days
+  Skipped: 2026-10-27
+
+Form Pemakaian Bahan bakar Priscolin Taihu 15t/h Boiler
+0a1b0c28-1780-43d9-8c79-46b9ce2a82b1
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-10-27   tickets 14   UTILITY_0a1b0c28_2026-10-27.xlsx
+
+Logbook Pemakaian Chemical Boiler
+232ca732-aae1-49e9-937e-80d3d0f156bd
+Downloaded 0 days, skipped 5 days, failed 0 days
+  Skipped: 2026-10-23, 2026-10-24, 2026-10-25, 2026-10-26, 2026-10-27
+
+Monitoring Display Meter Listrik
+cc2e0682-4681-4ef9-a13d-3a51dd786c86
+Downloaded 0 days, skipped 1 day, failed 0 days
+  Skipped: 2026-10-27
+
+Logsheet Batu Bara
+1d5bb87a-74f1-41a5-b692-ad210107a0d6
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-10-27   tickets 1   UTILITY_1d5bb87a_2026-10-27.xlsx
+
+Logsheet Operational Wheel loader Preventive Maintenance Daily Checklist
+8faf8a0f-7938-405b-8caf-c6cb3763c247
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-10-27   tickets 11   UTILITY_8faf8a0f_2026-10-27.xlsx
+
+Operational Wheel Loader Fuel Level & Loader Hour Meter
+f49949cb-4e6d-4958-a7df-9c40e89b90fd
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-10-27   tickets 1   UTILITY_f49949cb_2026-10-27.xlsx
+
+Laporan Analisa Air Boiler
+834ce78e-3eed-4f3b-bef4-af84dc50728e
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-10-27   tickets 10   UTILITY_834ce78e_2026-10-27.xlsx
+
+Laporan Analisa Air WTP & WWTP
+767e5297-f861-4a65-ab27-cbb0d07f8253
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-10-27   tickets 6   UTILITY_767e5297_2026-10-27.xlsx
+
+Realization & Verification Cleaning RO
+305c8641-93d0-4c55-9d71-28ee9d7eeee3
+Downloaded 0 days, skipped 1 day, failed 0 days
+  Skipped: 2026-10-27
+
+WWTP Operational
+0826ff96-b12d-42db-ad59-93bea313e4da
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-10-27   tickets 11   UTILITY_0826ff96_2026-10-27.xlsx
+
+---
+Utility Log Sheet reports
+Status: OK
+Ran at: 2026-10-28 16:21:51 WIB
+Range: the job stopped before a date range was chosen
+
+The sync finished. Days with tickets were saved and written to utility days.
+
+Result
+- Reports: 13
+- Downloaded: 10 days
+- Skipped (no tickets): 9 days
+- Failed: 0 days
+- Utility days written: 10
+- Readings: 363
+- Material uses: 3
+- Loader runs: 1
+- Checks: 11
+- Jobs: 0
+
+A day is downloaded when Total Ticket is greater than 0.
+Each saved workbook replaces that form’s utility day. Steam on these sheets is not the production-report steam total.
+
+Operational Boiler Daily Report Taihu 15 TPH
+2877806f-02dc-4332-8a18-1d515c531001
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-10-28   tickets 167   UTILITY_2877806f_2026-10-28.xlsx
+
+Operational Boiler Taihu 15 t/h Daily Report (Local)
+f9db0b0c-6518-4ca7-80dc-f5763521857f
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-10-28   tickets 23266   UTILITY_f9db0b0c_2026-10-28.xlsx
+
+Operational Boiler Daily Report Wuxi 15 TPH
+3538d238-442b-4add-9f9d-ce14aae06ba8
+Downloaded 0 days, skipped 1 day, failed 0 days
+  Skipped: 2026-10-28
+
+Form Pemakaian Bahan bakar Priscolin Taihu 15t/h Boiler
+0a1b0c28-1780-43d9-8c79-46b9ce2a82b1
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-10-28   tickets 15   UTILITY_0a1b0c28_2026-10-28.xlsx
+
+Logbook Pemakaian Chemical Boiler
+232ca732-aae1-49e9-937e-80d3d0f156bd
+Downloaded 1 day, skipped 5 days, failed 0 days
+  2026-10-27   tickets 3   UTILITY_232ca732_2026-10-27.xlsx
+  Skipped: 2026-10-23, 2026-10-24, 2026-10-25, 2026-10-26, 2026-10-28
+
+Monitoring Display Meter Listrik
+cc2e0682-4681-4ef9-a13d-3a51dd786c86
+Downloaded 0 days, skipped 1 day, failed 0 days
+  Skipped: 2026-10-28
+
+Logsheet Batu Bara
+1d5bb87a-74f1-41a5-b692-ad210107a0d6
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-10-28   tickets 1   UTILITY_1d5bb87a_2026-10-28.xlsx
+
+Logsheet Operational Wheel loader Preventive Maintenance Daily Checklist
+8faf8a0f-7938-405b-8caf-c6cb3763c247
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-10-28   tickets 11   UTILITY_8faf8a0f_2026-10-28.xlsx
+
+Operational Wheel Loader Fuel Level & Loader Hour Meter
+f49949cb-4e6d-4958-a7df-9c40e89b90fd
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-10-28   tickets 1   UTILITY_f49949cb_2026-10-28.xlsx
+
+Laporan Analisa Air Boiler
+834ce78e-3eed-4f3b-bef4-af84dc50728e
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-10-28   tickets 10   UTILITY_834ce78e_2026-10-28.xlsx
+
+Laporan Analisa Air WTP & WWTP
+767e5297-f861-4a65-ab27-cbb0d07f8253
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-10-28   tickets 6   UTILITY_767e5297_2026-10-28.xlsx
+
+Realization & Verification Cleaning RO
+305c8641-93d0-4c55-9d71-28ee9d7eeee3
+Downloaded 0 days, skipped 2 days, failed 0 days
+  Skipped: 2026-10-27, 2026-10-28
+
+WWTP Operational
+0826ff96-b12d-42db-ad59-93bea313e4da
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-10-28   tickets 13   UTILITY_0826ff96_2026-10-28.xlsx
+
+---
+Utility Log Sheet reports
+Status: OK
+Ran at: 2026-10-29 10:27:04 WIB
+Range: the job stopped before a date range was chosen
+
+The sync finished. Days with tickets were saved and written to utility days.
+
+Result
+- Reports: 13
+- Downloaded: 9 days
+- Skipped (no tickets): 7 days
+- Failed: 0 days
+- Utility days written: 9
+- Readings: 263
+- Material uses: 0
+- Loader runs: 1
+- Checks: 11
+- Jobs: 0
+
+A day is downloaded when Total Ticket is greater than 0.
+Each saved workbook replaces that form’s utility day. Steam on these sheets is not the production-report steam total.
+
+Operational Boiler Daily Report Taihu 15 TPH
+2877806f-02dc-4332-8a18-1d515c531001
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-10-29   tickets 139   UTILITY_2877806f_2026-10-29.xlsx
+
+Operational Boiler Taihu 15 t/h Daily Report (Local)
+f9db0b0c-6518-4ca7-80dc-f5763521857f
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-10-29   tickets 23575   UTILITY_f9db0b0c_2026-10-29.xlsx
+
+Operational Boiler Daily Report Wuxi 15 TPH
+3538d238-442b-4add-9f9d-ce14aae06ba8
+Downloaded 0 days, skipped 1 day, failed 0 days
+  Skipped: 2026-10-29
+
+Form Pemakaian Bahan bakar Priscolin Taihu 15t/h Boiler
+0a1b0c28-1780-43d9-8c79-46b9ce2a82b1
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-10-29   tickets 7   UTILITY_0a1b0c28_2026-10-29.xlsx
+
+Logbook Pemakaian Chemical Boiler
+232ca732-aae1-49e9-937e-80d3d0f156bd
+Downloaded 0 days, skipped 2 days, failed 0 days
+  Skipped: 2026-10-28, 2026-10-29
+
+Monitoring Display Meter Listrik
+cc2e0682-4681-4ef9-a13d-3a51dd786c86
+Downloaded 0 days, skipped 1 day, failed 0 days
+  Skipped: 2026-10-29
+
+Logsheet Batu Bara
+1d5bb87a-74f1-41a5-b692-ad210107a0d6
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-10-29   tickets 1   UTILITY_1d5bb87a_2026-10-29.xlsx
+
+Logsheet Operational Wheel loader Preventive Maintenance Daily Checklist
+8faf8a0f-7938-405b-8caf-c6cb3763c247
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-10-29   tickets 11   UTILITY_8faf8a0f_2026-10-29.xlsx
+
+Operational Wheel Loader Fuel Level & Loader Hour Meter
+f49949cb-4e6d-4958-a7df-9c40e89b90fd
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-10-29   tickets 1   UTILITY_f49949cb_2026-10-29.xlsx
+
+Laporan Analisa Air Boiler
+834ce78e-3eed-4f3b-bef4-af84dc50728e
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-10-29   tickets 10   UTILITY_834ce78e_2026-10-29.xlsx
+
+Laporan Analisa Air WTP & WWTP
+767e5297-f861-4a65-ab27-cbb0d07f8253
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-10-29   tickets 6   UTILITY_767e5297_2026-10-29.xlsx
+
+Realization & Verification Cleaning RO
+305c8641-93d0-4c55-9d71-28ee9d7eeee3
+Downloaded 0 days, skipped 3 days, failed 0 days
+  Skipped: 2026-10-27, 2026-10-28, 2026-10-29
+
+WWTP Operational
+0826ff96-b12d-42db-ad59-93bea313e4da
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-10-29   tickets 13   UTILITY_0826ff96_2026-10-29.xlsx
+
+---
+Utility Log Sheet reports
+Status: OK
+Ran at: 2026-10-29 10:48:46 WIB
+Range: the job stopped before a date range was chosen
+
+The sync finished. Days with tickets were saved and written to utility days.
+
+Result
+- Reports: 13
+- Downloaded: 9 days
+- Skipped (no tickets): 7 days
+- Failed: 0 days
+- Utility days written: 9
+- Readings: 286
+- Material uses: 0
+- Loader runs: 1
+- Checks: 11
+- Jobs: 0
+
+A day is downloaded when Total Ticket is greater than 0.
+Each saved workbook replaces that form’s utility day. Steam on these sheets is not the production-report steam total.
+
+Operational Boiler Daily Report Taihu 15 TPH
+2877806f-02dc-4332-8a18-1d515c531001
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-10-29   tickets 148   UTILITY_2877806f_2026-10-29.xlsx
+
+Operational Boiler Taihu 15 t/h Daily Report (Local)
+f9db0b0c-6518-4ca7-80dc-f5763521857f
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-10-29   tickets 23575   UTILITY_f9db0b0c_2026-10-29.xlsx
+
+Operational Boiler Daily Report Wuxi 15 TPH
+3538d238-442b-4add-9f9d-ce14aae06ba8
+Downloaded 0 days, skipped 1 day, failed 0 days
+  Skipped: 2026-10-29
+
+Form Pemakaian Bahan bakar Priscolin Taihu 15t/h Boiler
+0a1b0c28-1780-43d9-8c79-46b9ce2a82b1
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-10-29   tickets 7   UTILITY_0a1b0c28_2026-10-29.xlsx
+
+Logbook Pemakaian Chemical Boiler
+232ca732-aae1-49e9-937e-80d3d0f156bd
+Downloaded 0 days, skipped 2 days, failed 0 days
+  Skipped: 2026-10-28, 2026-10-29
+
+Monitoring Display Meter Listrik
+cc2e0682-4681-4ef9-a13d-3a51dd786c86
+Downloaded 0 days, skipped 1 day, failed 0 days
+  Skipped: 2026-10-29
+
+Logsheet Batu Bara
+1d5bb87a-74f1-41a5-b692-ad210107a0d6
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-10-29   tickets 1   UTILITY_1d5bb87a_2026-10-29.xlsx
+
+Logsheet Operational Wheel loader Preventive Maintenance Daily Checklist
+8faf8a0f-7938-405b-8caf-c6cb3763c247
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-10-29   tickets 11   UTILITY_8faf8a0f_2026-10-29.xlsx
+
+Operational Wheel Loader Fuel Level & Loader Hour Meter
+f49949cb-4e6d-4958-a7df-9c40e89b90fd
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-10-29   tickets 1   UTILITY_f49949cb_2026-10-29.xlsx
+
+Laporan Analisa Air Boiler
+834ce78e-3eed-4f3b-bef4-af84dc50728e
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-10-29   tickets 10   UTILITY_834ce78e_2026-10-29.xlsx
+
+Laporan Analisa Air WTP & WWTP
+767e5297-f861-4a65-ab27-cbb0d07f8253
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-10-29   tickets 6   UTILITY_767e5297_2026-10-29.xlsx
+
+Realization & Verification Cleaning RO
+305c8641-93d0-4c55-9d71-28ee9d7eeee3
+Downloaded 0 days, skipped 3 days, failed 0 days
+  Skipped: 2026-10-27, 2026-10-28, 2026-10-29
+
+WWTP Operational
+0826ff96-b12d-42db-ad59-93bea313e4da
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-10-29   tickets 13   UTILITY_0826ff96_2026-10-29.xlsx
+
+---
+Utility Log Sheet reports
+Status: OK
+Ran at: 2026-10-30 16:01:49 WIB
+Range: the job stopped before a date range was chosen
+
+The sync finished. Days with tickets were saved and written to utility days.
+
+Result
+- Reports: 13
+- Downloaded: 5 days
+- Skipped (no tickets): 13 days
+- Failed: 0 days
+- Utility days written: 5
+- Readings: 424
+- Material uses: 0
+- Loader runs: 0
+- Checks: 0
+- Jobs: 0
+
+A day is downloaded when Total Ticket is greater than 0.
+Each saved workbook replaces that form’s utility day. Steam on these sheets is not the production-report steam total.
+
+Operational Boiler Daily Report Taihu 15 TPH
+2877806f-02dc-4332-8a18-1d515c531001
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-10-30   tickets 81   UTILITY_2877806f_2026-10-30.xlsx
+
+Operational Boiler Taihu 15 t/h Daily Report (Local)
+f9db0b0c-6518-4ca7-80dc-f5763521857f
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-10-30   tickets 23835   UTILITY_f9db0b0c_2026-10-30.xlsx
+
+Operational Boiler Daily Report Wuxi 15 TPH
+3538d238-442b-4add-9f9d-ce14aae06ba8
+Downloaded 0 days, skipped 1 day, failed 0 days
+  Skipped: 2026-10-30
+
+Form Pemakaian Bahan bakar Priscolin Taihu 15t/h Boiler
+0a1b0c28-1780-43d9-8c79-46b9ce2a82b1
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-10-30   tickets 9   UTILITY_0a1b0c28_2026-10-30.xlsx
+
+Logbook Pemakaian Chemical Boiler
+232ca732-aae1-49e9-937e-80d3d0f156bd
+Downloaded 0 days, skipped 3 days, failed 0 days
+  Skipped: 2026-10-28, 2026-10-29, 2026-10-30
+
+Monitoring Display Meter Listrik
+cc2e0682-4681-4ef9-a13d-3a51dd786c86
+Downloaded 0 days, skipped 1 day, failed 0 days
+  Skipped: 2026-10-30
+
+Logsheet Batu Bara
+1d5bb87a-74f1-41a5-b692-ad210107a0d6
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-10-30   tickets 1   UTILITY_1d5bb87a_2026-10-30.xlsx
+
+Logsheet Operational Wheel loader Preventive Maintenance Daily Checklist
+8faf8a0f-7938-405b-8caf-c6cb3763c247
+Downloaded 0 days, skipped 1 day, failed 0 days
+  Skipped: 2026-10-30
+
+Operational Wheel Loader Fuel Level & Loader Hour Meter
+f49949cb-4e6d-4958-a7df-9c40e89b90fd
+Downloaded 0 days, skipped 1 day, failed 0 days
+  Skipped: 2026-10-30
+
+Laporan Analisa Air Boiler
+834ce78e-3eed-4f3b-bef4-af84dc50728e
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-10-30   tickets 20   UTILITY_834ce78e_2026-10-30.xlsx
+
+Laporan Analisa Air WTP & WWTP
+767e5297-f861-4a65-ab27-cbb0d07f8253
+Downloaded 0 days, skipped 1 day, failed 0 days
+  Skipped: 2026-10-30
+
+Realization & Verification Cleaning RO
+305c8641-93d0-4c55-9d71-28ee9d7eeee3
+Downloaded 0 days, skipped 4 days, failed 0 days
+  Skipped: 2026-10-27, 2026-10-28, 2026-10-29, 2026-10-30
+
+WWTP Operational
+0826ff96-b12d-42db-ad59-93bea313e4da
+Downloaded 0 days, skipped 1 day, failed 0 days
+  Skipped: 2026-10-30
+
+---
+Utility Log Sheet reports
+Status: OK
+Ran at: 2026-11-02 16:02:44 WIB
+Range: the job stopped before a date range was chosen
+
+The sync finished. Days with tickets were saved and written to utility days.
+
+Result
+- Reports: 13
+- Downloaded: 16 days
+- Skipped (no tickets): 30 days
+- Failed: 0 days
+- Utility days written: 16
+- Readings: 2184
+- Material uses: 4
+- Loader runs: 0
+- Checks: 0
+- Jobs: 0
+
+A day is downloaded when Total Ticket is greater than 0.
+Each saved workbook replaces that form’s utility day. Steam on these sheets is not the production-report steam total.
+
+Operational Boiler Daily Report Taihu 15 TPH
+2877806f-02dc-4332-8a18-1d515c531001
+Downloaded 3 days, skipped 0 days, failed 0 days
+  2026-10-31   tickets 231   UTILITY_2877806f_2026-10-31.xlsx
+  2026-11-01   tickets 260   UTILITY_2877806f_2026-11-01.xlsx
+  2026-11-02   tickets 253   UTILITY_2877806f_2026-11-02.xlsx
+
+Operational Boiler Taihu 15 t/h Daily Report (Local)
+f9db0b0c-6518-4ca7-80dc-f5763521857f
+Downloaded 3 days, skipped 0 days, failed 0 days
+  2026-10-31   tickets 24943   UTILITY_f9db0b0c_2026-10-31.xlsx
+  2026-11-01   tickets 24943   UTILITY_f9db0b0c_2026-11-01.xlsx
+  2026-11-02   tickets 24943   UTILITY_f9db0b0c_2026-11-02.xlsx
+
+Operational Boiler Daily Report Wuxi 15 TPH
+3538d238-442b-4add-9f9d-ce14aae06ba8
+Downloaded 0 days, skipped 1 day, failed 0 days
+  Skipped: 2026-11-02
+
+Form Pemakaian Bahan bakar Priscolin Taihu 15t/h Boiler
+0a1b0c28-1780-43d9-8c79-46b9ce2a82b1
+Downloaded 3 days, skipped 0 days, failed 0 days
+  2026-10-31   tickets 18   UTILITY_0a1b0c28_2026-10-31.xlsx
+  2026-11-01   tickets 19   UTILITY_0a1b0c28_2026-11-01.xlsx
+  2026-11-02   tickets 12   UTILITY_0a1b0c28_2026-11-02.xlsx
+
+Logbook Pemakaian Chemical Boiler
+232ca732-aae1-49e9-937e-80d3d0f156bd
+Downloaded 1 day, skipped 5 days, failed 0 days
+  2026-11-02   tickets 5   UTILITY_232ca732_2026-11-02.xlsx
+  Skipped: 2026-10-28, 2026-10-29, 2026-10-30, 2026-10-31, 2026-11-01
+
+Monitoring Display Meter Listrik
+cc2e0682-4681-4ef9-a13d-3a51dd786c86
+Downloaded 0 days, skipped 1 day, failed 0 days
+  Skipped: 2026-11-02
+
+Logsheet Batu Bara
+1d5bb87a-74f1-41a5-b692-ad210107a0d6
+Downloaded 3 days, skipped 0 days, failed 0 days
+  2026-10-31   tickets 3   UTILITY_1d5bb87a_2026-10-31.xlsx
+  2026-11-01   tickets 2   UTILITY_1d5bb87a_2026-11-01.xlsx
+  2026-11-02   tickets 1   UTILITY_1d5bb87a_2026-11-02.xlsx
+
+Logsheet Operational Wheel loader Preventive Maintenance Daily Checklist
+8faf8a0f-7938-405b-8caf-c6cb3763c247
+Downloaded 0 days, skipped 4 days, failed 0 days
+  Skipped: 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02
+
+Operational Wheel Loader Fuel Level & Loader Hour Meter
+f49949cb-4e6d-4958-a7df-9c40e89b90fd
+Downloaded 0 days, skipped 4 days, failed 0 days
+  Skipped: 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02
+
+Laporan Analisa Air Boiler
+834ce78e-3eed-4f3b-bef4-af84dc50728e
+Downloaded 3 days, skipped 0 days, failed 0 days
+  2026-10-31   tickets 30   UTILITY_834ce78e_2026-10-31.xlsx
+  2026-11-01   tickets 31   UTILITY_834ce78e_2026-11-01.xlsx
+  2026-11-02   tickets 20   UTILITY_834ce78e_2026-11-02.xlsx
+
+Laporan Analisa Air WTP & WWTP
+767e5297-f861-4a65-ab27-cbb0d07f8253
+Downloaded 0 days, skipped 4 days, failed 0 days
+  Skipped: 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02
+
+Realization & Verification Cleaning RO
+305c8641-93d0-4c55-9d71-28ee9d7eeee3
+Downloaded 0 days, skipped 7 days, failed 0 days
+  Skipped: 2026-10-27, 2026-10-28, 2026-10-29, 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02
+
+WWTP Operational
+0826ff96-b12d-42db-ad59-93bea313e4da
+Downloaded 0 days, skipped 4 days, failed 0 days
+  Skipped: 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02
+
+---
+Utility Log Sheet reports
+Status: OK
+Ran at: 2026-11-03 16:49:04 WIB
+Range: the job stopped before a date range was chosen
+
+The sync finished. Days with tickets were saved and written to utility days.
+
+Result
+- Reports: 13
+- Downloaded: 5 days
+- Skipped (no tickets): 31 days
+- Failed: 0 days
+- Utility days written: 5
+- Readings: 351
+- Material uses: 0
+- Loader runs: 0
+- Checks: 0
+- Jobs: 0
+
+A day is downloaded when Total Ticket is greater than 0.
+Each saved workbook replaces that form’s utility day. Steam on these sheets is not the production-report steam total.
+
+Operational Boiler Daily Report Taihu 15 TPH
+2877806f-02dc-4332-8a18-1d515c531001
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-03   tickets 63   UTILITY_2877806f_2026-11-03.xlsx
+
+Operational Boiler Taihu 15 t/h Daily Report (Local)
+f9db0b0c-6518-4ca7-80dc-f5763521857f
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-03   tickets 25404   UTILITY_f9db0b0c_2026-11-03.xlsx
+
+Operational Boiler Daily Report Wuxi 15 TPH
+3538d238-442b-4add-9f9d-ce14aae06ba8
+Downloaded 0 days, skipped 1 day, failed 0 days
+  Skipped: 2026-11-03
+
+Form Pemakaian Bahan bakar Priscolin Taihu 15t/h Boiler
+0a1b0c28-1780-43d9-8c79-46b9ce2a82b1
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-03   tickets 6   UTILITY_0a1b0c28_2026-11-03.xlsx
+
+Logbook Pemakaian Chemical Boiler
+232ca732-aae1-49e9-937e-80d3d0f156bd
+Downloaded 0 days, skipped 1 day, failed 0 days
+  Skipped: 2026-11-03
+
+Monitoring Display Meter Listrik
+cc2e0682-4681-4ef9-a13d-3a51dd786c86
+Downloaded 0 days, skipped 1 day, failed 0 days
+  Skipped: 2026-11-03
+
+Logsheet Batu Bara
+1d5bb87a-74f1-41a5-b692-ad210107a0d6
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-03   tickets 1   UTILITY_1d5bb87a_2026-11-03.xlsx
+
+Logsheet Operational Wheel loader Preventive Maintenance Daily Checklist
+8faf8a0f-7938-405b-8caf-c6cb3763c247
+Downloaded 0 days, skipped 5 days, failed 0 days
+  Skipped: 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03
+
+Operational Wheel Loader Fuel Level & Loader Hour Meter
+f49949cb-4e6d-4958-a7df-9c40e89b90fd
+Downloaded 0 days, skipped 5 days, failed 0 days
+  Skipped: 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03
+
+Laporan Analisa Air Boiler
+834ce78e-3eed-4f3b-bef4-af84dc50728e
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-03   tickets 10   UTILITY_834ce78e_2026-11-03.xlsx
+
+Laporan Analisa Air WTP & WWTP
+767e5297-f861-4a65-ab27-cbb0d07f8253
+Downloaded 0 days, skipped 5 days, failed 0 days
+  Skipped: 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03
+
+Realization & Verification Cleaning RO
+305c8641-93d0-4c55-9d71-28ee9d7eeee3
+Downloaded 0 days, skipped 8 days, failed 0 days
+  Skipped: 2026-10-27, 2026-10-28, 2026-10-29, 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03
+
+WWTP Operational
+0826ff96-b12d-42db-ad59-93bea313e4da
+Downloaded 0 days, skipped 5 days, failed 0 days
+  Skipped: 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03
+
+---
+Utility Log Sheet reports
+Status: OK
+Ran at: 2026-11-04 16:02:32 WIB
+Range: the job stopped before a date range was chosen
+
+The sync finished. Days with tickets were saved and written to utility days.
+
+Result
+- Reports: 13
+- Downloaded: 5 days
+- Skipped (no tickets): 37 days
+- Failed: 0 days
+- Utility days written: 5
+- Readings: 472
+- Material uses: 0
+- Loader runs: 0
+- Checks: 0
+- Jobs: 0
+
+A day is downloaded when Total Ticket is greater than 0.
+Each saved workbook replaces that form’s utility day. Steam on these sheets is not the production-report steam total.
+
+Operational Boiler Daily Report Taihu 15 TPH
+2877806f-02dc-4332-8a18-1d515c531001
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-04   tickets 175   UTILITY_2877806f_2026-11-04.xlsx
+
+Operational Boiler Taihu 15 t/h Daily Report (Local)
+f9db0b0c-6518-4ca7-80dc-f5763521857f
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-04   tickets 25535   UTILITY_f9db0b0c_2026-11-04.xlsx
+
+Operational Boiler Daily Report Wuxi 15 TPH
+3538d238-442b-4add-9f9d-ce14aae06ba8
+Downloaded 0 days, skipped 1 day, failed 0 days
+  Skipped: 2026-11-04
+
+Form Pemakaian Bahan bakar Priscolin Taihu 15t/h Boiler
+0a1b0c28-1780-43d9-8c79-46b9ce2a82b1
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-04   tickets 12   UTILITY_0a1b0c28_2026-11-04.xlsx
+
+Logbook Pemakaian Chemical Boiler
+232ca732-aae1-49e9-937e-80d3d0f156bd
+Downloaded 0 days, skipped 2 days, failed 0 days
+  Skipped: 2026-11-03, 2026-11-04
+
+Monitoring Display Meter Listrik
+cc2e0682-4681-4ef9-a13d-3a51dd786c86
+Downloaded 0 days, skipped 1 day, failed 0 days
+  Skipped: 2026-11-04
+
+Logsheet Batu Bara
+1d5bb87a-74f1-41a5-b692-ad210107a0d6
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-04   tickets 1   UTILITY_1d5bb87a_2026-11-04.xlsx
+
+Logsheet Operational Wheel loader Preventive Maintenance Daily Checklist
+8faf8a0f-7938-405b-8caf-c6cb3763c247
+Downloaded 0 days, skipped 6 days, failed 0 days
+  Skipped: 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04
+
+Operational Wheel Loader Fuel Level & Loader Hour Meter
+f49949cb-4e6d-4958-a7df-9c40e89b90fd
+Downloaded 0 days, skipped 6 days, failed 0 days
+  Skipped: 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04
+
+Laporan Analisa Air Boiler
+834ce78e-3eed-4f3b-bef4-af84dc50728e
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-04   tickets 30   UTILITY_834ce78e_2026-11-04.xlsx
+
+Laporan Analisa Air WTP & WWTP
+767e5297-f861-4a65-ab27-cbb0d07f8253
+Downloaded 0 days, skipped 6 days, failed 0 days
+  Skipped: 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04
+
+Realization & Verification Cleaning RO
+305c8641-93d0-4c55-9d71-28ee9d7eeee3
+Downloaded 0 days, skipped 9 days, failed 0 days
+  Skipped: 2026-10-27, 2026-10-28, 2026-10-29, 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04
+
+WWTP Operational
+0826ff96-b12d-42db-ad59-93bea313e4da
+Downloaded 0 days, skipped 6 days, failed 0 days
+  Skipped: 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04
+
+---
+Utility Log Sheet reports
+Status: OK
+Ran at: 2026-11-05 16:02:42 WIB
+Range: the job stopped before a date range was chosen
+
+The sync finished. Days with tickets were saved and written to utility days.
+
+Result
+- Reports: 13
+- Downloaded: 5 days
+- Skipped (no tickets): 43 days
+- Failed: 0 days
+- Utility days written: 5
+- Readings: 499
+- Material uses: 0
+- Loader runs: 0
+- Checks: 0
+- Jobs: 0
+
+A day is downloaded when Total Ticket is greater than 0.
+Each saved workbook replaces that form’s utility day. Steam on these sheets is not the production-report steam total.
+
+Operational Boiler Daily Report Taihu 15 TPH
+2877806f-02dc-4332-8a18-1d515c531001
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-05   tickets 163   UTILITY_2877806f_2026-11-05.xlsx
+
+Operational Boiler Taihu 15 t/h Daily Report (Local)
+f9db0b0c-6518-4ca7-80dc-f5763521857f
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-05   tickets 26086   UTILITY_f9db0b0c_2026-11-05.xlsx
+
+Operational Boiler Daily Report Wuxi 15 TPH
+3538d238-442b-4add-9f9d-ce14aae06ba8
+Downloaded 0 days, skipped 1 day, failed 0 days
+  Skipped: 2026-11-05
+
+Form Pemakaian Bahan bakar Priscolin Taihu 15t/h Boiler
+0a1b0c28-1780-43d9-8c79-46b9ce2a82b1
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-05   tickets 11   UTILITY_0a1b0c28_2026-11-05.xlsx
+
+Logbook Pemakaian Chemical Boiler
+232ca732-aae1-49e9-937e-80d3d0f156bd
+Downloaded 0 days, skipped 3 days, failed 0 days
+  Skipped: 2026-11-03, 2026-11-04, 2026-11-05
+
+Monitoring Display Meter Listrik
+cc2e0682-4681-4ef9-a13d-3a51dd786c86
+Downloaded 0 days, skipped 1 day, failed 0 days
+  Skipped: 2026-11-05
+
+Logsheet Batu Bara
+1d5bb87a-74f1-41a5-b692-ad210107a0d6
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-05   tickets 1   UTILITY_1d5bb87a_2026-11-05.xlsx
+
+Logsheet Operational Wheel loader Preventive Maintenance Daily Checklist
+8faf8a0f-7938-405b-8caf-c6cb3763c247
+Downloaded 0 days, skipped 7 days, failed 0 days
+  Skipped: 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05
+
+Operational Wheel Loader Fuel Level & Loader Hour Meter
+f49949cb-4e6d-4958-a7df-9c40e89b90fd
+Downloaded 0 days, skipped 7 days, failed 0 days
+  Skipped: 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05
+
+Laporan Analisa Air Boiler
+834ce78e-3eed-4f3b-bef4-af84dc50728e
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-05   tickets 20   UTILITY_834ce78e_2026-11-05.xlsx
+
+Laporan Analisa Air WTP & WWTP
+767e5297-f861-4a65-ab27-cbb0d07f8253
+Downloaded 0 days, skipped 7 days, failed 0 days
+  Skipped: 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05
+
+Realization & Verification Cleaning RO
+305c8641-93d0-4c55-9d71-28ee9d7eeee3
+Downloaded 0 days, skipped 10 days, failed 0 days
+  Skipped: 2026-10-27, 2026-10-28, 2026-10-29, 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05
+
+WWTP Operational
+0826ff96-b12d-42db-ad59-93bea313e4da
+Downloaded 0 days, skipped 7 days, failed 0 days
+  Skipped: 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05
+
+---
+Utility Log Sheet reports
+Status: OK
+Ran at: 2026-11-06 16:04:07 WIB
+Range: the job stopped before a date range was chosen
+
+The sync finished. Days with tickets were saved and written to utility days.
+
+Result
+- Reports: 13
+- Downloaded: 5 days
+- Skipped (no tickets): 49 days
+- Failed: 0 days
+- Utility days written: 5
+- Readings: 251
+- Material uses: 0
+- Loader runs: 0
+- Checks: 0
+- Jobs: 0
+
+A day is downloaded when Total Ticket is greater than 0.
+Each saved workbook replaces that form’s utility day. Steam on these sheets is not the production-report steam total.
+
+Operational Boiler Daily Report Taihu 15 TPH
+2877806f-02dc-4332-8a18-1d515c531001
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-06   tickets 85   UTILITY_2877806f_2026-11-06.xlsx
+
+Operational Boiler Taihu 15 t/h Daily Report (Local)
+f9db0b0c-6518-4ca7-80dc-f5763521857f
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-06   tickets 26524   UTILITY_f9db0b0c_2026-11-06.xlsx
+
+Operational Boiler Daily Report Wuxi 15 TPH
+3538d238-442b-4add-9f9d-ce14aae06ba8
+Downloaded 0 days, skipped 1 day, failed 0 days
+  Skipped: 2026-11-06
+
+Form Pemakaian Bahan bakar Priscolin Taihu 15t/h Boiler
+0a1b0c28-1780-43d9-8c79-46b9ce2a82b1
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-06   tickets 7   UTILITY_0a1b0c28_2026-11-06.xlsx
+
+Logbook Pemakaian Chemical Boiler
+232ca732-aae1-49e9-937e-80d3d0f156bd
+Downloaded 0 days, skipped 4 days, failed 0 days
+  Skipped: 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06
+
+Monitoring Display Meter Listrik
+cc2e0682-4681-4ef9-a13d-3a51dd786c86
+Downloaded 0 days, skipped 1 day, failed 0 days
+  Skipped: 2026-11-06
+
+Logsheet Batu Bara
+1d5bb87a-74f1-41a5-b692-ad210107a0d6
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-06   tickets 1   UTILITY_1d5bb87a_2026-11-06.xlsx
+
+Logsheet Operational Wheel loader Preventive Maintenance Daily Checklist
+8faf8a0f-7938-405b-8caf-c6cb3763c247
+Downloaded 0 days, skipped 8 days, failed 0 days
+  Skipped: 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06
+
+Operational Wheel Loader Fuel Level & Loader Hour Meter
+f49949cb-4e6d-4958-a7df-9c40e89b90fd
+Downloaded 0 days, skipped 8 days, failed 0 days
+  Skipped: 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06
+
+Laporan Analisa Air Boiler
+834ce78e-3eed-4f3b-bef4-af84dc50728e
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-06   tickets 10   UTILITY_834ce78e_2026-11-06.xlsx
+
+Laporan Analisa Air WTP & WWTP
+767e5297-f861-4a65-ab27-cbb0d07f8253
+Downloaded 0 days, skipped 8 days, failed 0 days
+  Skipped: 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06
+
+Realization & Verification Cleaning RO
+305c8641-93d0-4c55-9d71-28ee9d7eeee3
+Downloaded 0 days, skipped 11 days, failed 0 days
+  Skipped: 2026-10-27, 2026-10-28, 2026-10-29, 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06
+
+WWTP Operational
+0826ff96-b12d-42db-ad59-93bea313e4da
+Downloaded 0 days, skipped 8 days, failed 0 days
+  Skipped: 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06
+
+---
+Utility Log Sheet reports
+Status: OK
+Ran at: 2026-11-09 08:25:13 WIB
+Range: the job stopped before a date range was chosen
+
+The sync finished. Days with tickets were saved and written to utility days.
+
+Result
+- Reports: 13
+- Downloaded: 15 days
+- Skipped (no tickets): 67 days
+- Failed: 0 days
+- Utility days written: 15
+- Readings: 2319
+- Material uses: 0
+- Loader runs: 0
+- Checks: 0
+- Jobs: 0
+
+A day is downloaded when Total Ticket is greater than 0.
+Each saved workbook replaces that form’s utility day. Steam on these sheets is not the production-report steam total.
+
+Operational Boiler Daily Report Taihu 15 TPH
+2877806f-02dc-4332-8a18-1d515c531001
+Downloaded 3 days, skipped 0 days, failed 0 days
+  2026-11-07   tickets 288   UTILITY_2877806f_2026-11-07.xlsx
+  2026-11-08   tickets 296   UTILITY_2877806f_2026-11-08.xlsx
+  2026-11-09   tickets 73   UTILITY_2877806f_2026-11-09.xlsx
+
+Operational Boiler Taihu 15 t/h Daily Report (Local)
+f9db0b0c-6518-4ca7-80dc-f5763521857f
+Downloaded 3 days, skipped 0 days, failed 0 days
+  2026-11-07   tickets 27680   UTILITY_f9db0b0c_2026-11-07.xlsx
+  2026-11-08   tickets 27680   UTILITY_f9db0b0c_2026-11-08.xlsx
+  2026-11-09   tickets 27680   UTILITY_f9db0b0c_2026-11-09.xlsx
+
+Operational Boiler Daily Report Wuxi 15 TPH
+3538d238-442b-4add-9f9d-ce14aae06ba8
+Downloaded 0 days, skipped 1 day, failed 0 days
+  Skipped: 2026-11-09
+
+Form Pemakaian Bahan bakar Priscolin Taihu 15t/h Boiler
+0a1b0c28-1780-43d9-8c79-46b9ce2a82b1
+Downloaded 3 days, skipped 0 days, failed 0 days
+  2026-11-07   tickets 19   UTILITY_0a1b0c28_2026-11-07.xlsx
+  2026-11-08   tickets 18   UTILITY_0a1b0c28_2026-11-08.xlsx
+  2026-11-09   tickets 6   UTILITY_0a1b0c28_2026-11-09.xlsx
+
+Logbook Pemakaian Chemical Boiler
+232ca732-aae1-49e9-937e-80d3d0f156bd
+Downloaded 0 days, skipped 7 days, failed 0 days
+  Skipped: 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-09
+
+Monitoring Display Meter Listrik
+cc2e0682-4681-4ef9-a13d-3a51dd786c86
+Downloaded 0 days, skipped 1 day, failed 0 days
+  Skipped: 2026-11-09
+
+Logsheet Batu Bara
+1d5bb87a-74f1-41a5-b692-ad210107a0d6
+Downloaded 3 days, skipped 0 days, failed 0 days
+  2026-11-07   tickets 3   UTILITY_1d5bb87a_2026-11-07.xlsx
+  2026-11-08   tickets 3   UTILITY_1d5bb87a_2026-11-08.xlsx
+  2026-11-09   tickets 1   UTILITY_1d5bb87a_2026-11-09.xlsx
+
+Logsheet Operational Wheel loader Preventive Maintenance Daily Checklist
+8faf8a0f-7938-405b-8caf-c6cb3763c247
+Downloaded 0 days, skipped 11 days, failed 0 days
+  Skipped: 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-09
+
+Operational Wheel Loader Fuel Level & Loader Hour Meter
+f49949cb-4e6d-4958-a7df-9c40e89b90fd
+Downloaded 0 days, skipped 11 days, failed 0 days
+  Skipped: 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-09
+
+Laporan Analisa Air Boiler
+834ce78e-3eed-4f3b-bef4-af84dc50728e
+Downloaded 3 days, skipped 0 days, failed 0 days
+  2026-11-07   tickets 30   UTILITY_834ce78e_2026-11-07.xlsx
+  2026-11-08   tickets 30   UTILITY_834ce78e_2026-11-08.xlsx
+  2026-11-09   tickets 11   UTILITY_834ce78e_2026-11-09.xlsx
+
+Laporan Analisa Air WTP & WWTP
+767e5297-f861-4a65-ab27-cbb0d07f8253
+Downloaded 0 days, skipped 11 days, failed 0 days
+  Skipped: 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-09
+
+Realization & Verification Cleaning RO
+305c8641-93d0-4c55-9d71-28ee9d7eeee3
+Downloaded 0 days, skipped 14 days, failed 0 days
+  Skipped: 2026-10-27, 2026-10-28, 2026-10-29, 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-09
+
+WWTP Operational
+0826ff96-b12d-42db-ad59-93bea313e4da
+Downloaded 0 days, skipped 11 days, failed 0 days
+  Skipped: 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-09
+
+---
+Utility Log Sheet reports
+Status: OK
+Ran at: 2026-11-09 16:02:37 WIB
+Range: the job stopped before a date range was chosen
+
+The sync finished. Days with tickets were saved and written to utility days.
+
+Result
+- Reports: 13
+- Downloaded: 5 days
+- Skipped (no tickets): 67 days
+- Failed: 0 days
+- Utility days written: 5
+- Readings: 410
+- Material uses: 0
+- Loader runs: 0
+- Checks: 0
+- Jobs: 0
+
+A day is downloaded when Total Ticket is greater than 0.
+Each saved workbook replaces that form’s utility day. Steam on these sheets is not the production-report steam total.
+
+Operational Boiler Daily Report Taihu 15 TPH
+2877806f-02dc-4332-8a18-1d515c531001
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-09   tickets 73   UTILITY_2877806f_2026-11-09.xlsx
+
+Operational Boiler Taihu 15 t/h Daily Report (Local)
+f9db0b0c-6518-4ca7-80dc-f5763521857f
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-09   tickets 27824   UTILITY_f9db0b0c_2026-11-09.xlsx
+
+Operational Boiler Daily Report Wuxi 15 TPH
+3538d238-442b-4add-9f9d-ce14aae06ba8
+Downloaded 0 days, skipped 1 day, failed 0 days
+  Skipped: 2026-11-09
+
+Form Pemakaian Bahan bakar Priscolin Taihu 15t/h Boiler
+0a1b0c28-1780-43d9-8c79-46b9ce2a82b1
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-09   tickets 6   UTILITY_0a1b0c28_2026-11-09.xlsx
+
+Logbook Pemakaian Chemical Boiler
+232ca732-aae1-49e9-937e-80d3d0f156bd
+Downloaded 0 days, skipped 7 days, failed 0 days
+  Skipped: 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-09
+
+Monitoring Display Meter Listrik
+cc2e0682-4681-4ef9-a13d-3a51dd786c86
+Downloaded 0 days, skipped 1 day, failed 0 days
+  Skipped: 2026-11-09
+
+Logsheet Batu Bara
+1d5bb87a-74f1-41a5-b692-ad210107a0d6
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-09   tickets 1   UTILITY_1d5bb87a_2026-11-09.xlsx
+
+Logsheet Operational Wheel loader Preventive Maintenance Daily Checklist
+8faf8a0f-7938-405b-8caf-c6cb3763c247
+Downloaded 0 days, skipped 11 days, failed 0 days
+  Skipped: 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-09
+
+Operational Wheel Loader Fuel Level & Loader Hour Meter
+f49949cb-4e6d-4958-a7df-9c40e89b90fd
+Downloaded 0 days, skipped 11 days, failed 0 days
+  Skipped: 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-09
+
+Laporan Analisa Air Boiler
+834ce78e-3eed-4f3b-bef4-af84dc50728e
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-09   tickets 21   UTILITY_834ce78e_2026-11-09.xlsx
+
+Laporan Analisa Air WTP & WWTP
+767e5297-f861-4a65-ab27-cbb0d07f8253
+Downloaded 0 days, skipped 11 days, failed 0 days
+  Skipped: 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-09
+
+Realization & Verification Cleaning RO
+305c8641-93d0-4c55-9d71-28ee9d7eeee3
+Downloaded 0 days, skipped 14 days, failed 0 days
+  Skipped: 2026-10-27, 2026-10-28, 2026-10-29, 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-09
+
+WWTP Operational
+0826ff96-b12d-42db-ad59-93bea313e4da
+Downloaded 0 days, skipped 11 days, failed 0 days
+  Skipped: 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-09
+
+---
+Utility Log Sheet reports
+Status: OK
+Ran at: 2026-11-10 16:03:07 WIB
+Range: the job stopped before a date range was chosen
+
+The sync finished. Days with tickets were saved and written to utility days.
+
+Result
+- Reports: 13
+- Downloaded: 8 days
+- Skipped (no tickets): 70 days
+- Failed: 0 days
+- Utility days written: 8
+- Readings: 501
+- Material uses: 3
+- Loader runs: 0
+- Checks: 0
+- Jobs: 0
+
+A day is downloaded when Total Ticket is greater than 0.
+Each saved workbook replaces that form’s utility day. Steam on these sheets is not the production-report steam total.
+
+Operational Boiler Daily Report Taihu 15 TPH
+2877806f-02dc-4332-8a18-1d515c531001
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-10   tickets 81   UTILITY_2877806f_2026-11-10.xlsx
+
+Operational Boiler Taihu 15 t/h Daily Report (Local)
+f9db0b0c-6518-4ca7-80dc-f5763521857f
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-10   tickets 28223   UTILITY_f9db0b0c_2026-11-10.xlsx
+
+Operational Boiler Daily Report Wuxi 15 TPH
+3538d238-442b-4add-9f9d-ce14aae06ba8
+Downloaded 0 days, skipped 1 day, failed 0 days
+  Skipped: 2026-11-10
+
+Form Pemakaian Bahan bakar Priscolin Taihu 15t/h Boiler
+0a1b0c28-1780-43d9-8c79-46b9ce2a82b1
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-10   tickets 6   UTILITY_0a1b0c28_2026-11-10.xlsx
+
+Logbook Pemakaian Chemical Boiler
+232ca732-aae1-49e9-937e-80d3d0f156bd
+Downloaded 1 day, skipped 7 days, failed 0 days
+  2026-11-10   tickets 3   UTILITY_232ca732_2026-11-10.xlsx
+  Skipped: 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-09
+
+Monitoring Display Meter Listrik
+cc2e0682-4681-4ef9-a13d-3a51dd786c86
+Downloaded 0 days, skipped 1 day, failed 0 days
+  Skipped: 2026-11-10
+
+Logsheet Batu Bara
+1d5bb87a-74f1-41a5-b692-ad210107a0d6
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-10   tickets 1   UTILITY_1d5bb87a_2026-11-10.xlsx
+
+Logsheet Operational Wheel loader Preventive Maintenance Daily Checklist
+8faf8a0f-7938-405b-8caf-c6cb3763c247
+Downloaded 0 days, skipped 12 days, failed 0 days
+  Skipped: 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-09, 2026-11-10
+
+Operational Wheel Loader Fuel Level & Loader Hour Meter
+f49949cb-4e6d-4958-a7df-9c40e89b90fd
+Downloaded 0 days, skipped 12 days, failed 0 days
+  Skipped: 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-09, 2026-11-10
+
+Laporan Analisa Air Boiler
+834ce78e-3eed-4f3b-bef4-af84dc50728e
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-10   tickets 20   UTILITY_834ce78e_2026-11-10.xlsx
+
+Laporan Analisa Air WTP & WWTP
+767e5297-f861-4a65-ab27-cbb0d07f8253
+Downloaded 1 day, skipped 11 days, failed 0 days
+  2026-11-10   tickets 6   UTILITY_767e5297_2026-11-10.xlsx
+  Skipped: 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-09
+
+Realization & Verification Cleaning RO
+305c8641-93d0-4c55-9d71-28ee9d7eeee3
+Downloaded 0 days, skipped 15 days, failed 0 days
+  Skipped: 2026-10-27, 2026-10-28, 2026-10-29, 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-09, 2026-11-10
+
+WWTP Operational
+0826ff96-b12d-42db-ad59-93bea313e4da
+Downloaded 1 day, skipped 11 days, failed 0 days
+  2026-11-10   tickets 17   UTILITY_0826ff96_2026-11-10.xlsx
+  Skipped: 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-09
+
+---
+Utility Log Sheet reports
+Status: OK
+Ran at: 2026-11-11 16:02:39 WIB
+Range: the job stopped before a date range was chosen
+
+The sync finished. Days with tickets were saved and written to utility days.
+
+Result
+- Reports: 13
+- Downloaded: 7 days
+- Skipped (no tickets): 45 days
+- Failed: 0 days
+- Utility days written: 7
+- Readings: 445
+- Material uses: 0
+- Loader runs: 0
+- Checks: 0
+- Jobs: 0
+
+A day is downloaded when Total Ticket is greater than 0.
+Each saved workbook replaces that form’s utility day. Steam on these sheets is not the production-report steam total.
+
+Operational Boiler Daily Report Taihu 15 TPH
+2877806f-02dc-4332-8a18-1d515c531001
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-11   tickets 63   UTILITY_2877806f_2026-11-11.xlsx
+
+Operational Boiler Taihu 15 t/h Daily Report (Local)
+f9db0b0c-6518-4ca7-80dc-f5763521857f
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-11   tickets 28544   UTILITY_f9db0b0c_2026-11-11.xlsx
+
+Operational Boiler Daily Report Wuxi 15 TPH
+3538d238-442b-4add-9f9d-ce14aae06ba8
+Downloaded 0 days, skipped 1 day, failed 0 days
+  Skipped: 2026-11-11
+
+Form Pemakaian Bahan bakar Priscolin Taihu 15t/h Boiler
+0a1b0c28-1780-43d9-8c79-46b9ce2a82b1
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-11   tickets 8   UTILITY_0a1b0c28_2026-11-11.xlsx
+
+Logbook Pemakaian Chemical Boiler
+232ca732-aae1-49e9-937e-80d3d0f156bd
+Downloaded 0 days, skipped 1 day, failed 0 days
+  Skipped: 2026-11-11
+
+Monitoring Display Meter Listrik
+cc2e0682-4681-4ef9-a13d-3a51dd786c86
+Downloaded 0 days, skipped 1 day, failed 0 days
+  Skipped: 2026-11-11
+
+Logsheet Batu Bara
+1d5bb87a-74f1-41a5-b692-ad210107a0d6
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-11   tickets 1   UTILITY_1d5bb87a_2026-11-11.xlsx
+
+Logsheet Operational Wheel loader Preventive Maintenance Daily Checklist
+8faf8a0f-7938-405b-8caf-c6cb3763c247
+Downloaded 0 days, skipped 13 days, failed 0 days
+  Skipped: 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-09, 2026-11-10, 2026-11-11
+
+Operational Wheel Loader Fuel Level & Loader Hour Meter
+f49949cb-4e6d-4958-a7df-9c40e89b90fd
+Downloaded 0 days, skipped 13 days, failed 0 days
+  Skipped: 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-09, 2026-11-10, 2026-11-11
+
+Laporan Analisa Air Boiler
+834ce78e-3eed-4f3b-bef4-af84dc50728e
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-11   tickets 20   UTILITY_834ce78e_2026-11-11.xlsx
+
+Laporan Analisa Air WTP & WWTP
+767e5297-f861-4a65-ab27-cbb0d07f8253
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-11   tickets 12   UTILITY_767e5297_2026-11-11.xlsx
+
+Realization & Verification Cleaning RO
+305c8641-93d0-4c55-9d71-28ee9d7eeee3
+Downloaded 0 days, skipped 16 days, failed 0 days
+  Skipped: 2026-10-27, 2026-10-28, 2026-10-29, 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-09, 2026-11-10, 2026-11-11
+
+WWTP Operational
+0826ff96-b12d-42db-ad59-93bea313e4da
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-11   tickets 13   UTILITY_0826ff96_2026-11-11.xlsx
+
+---
+Utility Log Sheet reports
+Status: OK
+Ran at: 2026-11-12 16:03:00 WIB
+Range: the job stopped before a date range was chosen
+
+The sync finished. Days with tickets were saved and written to utility days.
+
+Result
+- Reports: 13
+- Downloaded: 7 days
+- Skipped (no tickets): 49 days
+- Failed: 0 days
+- Utility days written: 7
+- Readings: 712
+- Material uses: 0
+- Loader runs: 0
+- Checks: 0
+- Jobs: 0
+
+A day is downloaded when Total Ticket is greater than 0.
+Each saved workbook replaces that form’s utility day. Steam on these sheets is not the production-report steam total.
+
+Operational Boiler Daily Report Taihu 15 TPH
+2877806f-02dc-4332-8a18-1d515c531001
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-12   tickets 231   UTILITY_2877806f_2026-11-12.xlsx
+
+Operational Boiler Taihu 15 t/h Daily Report (Local)
+f9db0b0c-6518-4ca7-80dc-f5763521857f
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-12   tickets 28955   UTILITY_f9db0b0c_2026-11-12.xlsx
+
+Operational Boiler Daily Report Wuxi 15 TPH
+3538d238-442b-4add-9f9d-ce14aae06ba8
+Downloaded 0 days, skipped 1 day, failed 0 days
+  Skipped: 2026-11-12
+
+Form Pemakaian Bahan bakar Priscolin Taihu 15t/h Boiler
+0a1b0c28-1780-43d9-8c79-46b9ce2a82b1
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-12   tickets 13   UTILITY_0a1b0c28_2026-11-12.xlsx
+
+Logbook Pemakaian Chemical Boiler
+232ca732-aae1-49e9-937e-80d3d0f156bd
+Downloaded 0 days, skipped 2 days, failed 0 days
+  Skipped: 2026-11-11, 2026-11-12
+
+Monitoring Display Meter Listrik
+cc2e0682-4681-4ef9-a13d-3a51dd786c86
+Downloaded 0 days, skipped 1 day, failed 0 days
+  Skipped: 2026-11-12
+
+Logsheet Batu Bara
+1d5bb87a-74f1-41a5-b692-ad210107a0d6
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-12   tickets 1   UTILITY_1d5bb87a_2026-11-12.xlsx
+
+Logsheet Operational Wheel loader Preventive Maintenance Daily Checklist
+8faf8a0f-7938-405b-8caf-c6cb3763c247
+Downloaded 0 days, skipped 14 days, failed 0 days
+  Skipped: 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-09, 2026-11-10, 2026-11-11, 2026-11-12
+
+Operational Wheel Loader Fuel Level & Loader Hour Meter
+f49949cb-4e6d-4958-a7df-9c40e89b90fd
+Downloaded 0 days, skipped 14 days, failed 0 days
+  Skipped: 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-09, 2026-11-10, 2026-11-11, 2026-11-12
+
+Laporan Analisa Air Boiler
+834ce78e-3eed-4f3b-bef4-af84dc50728e
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-12   tickets 20   UTILITY_834ce78e_2026-11-12.xlsx
+
+Laporan Analisa Air WTP & WWTP
+767e5297-f861-4a65-ab27-cbb0d07f8253
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-12   tickets 12   UTILITY_767e5297_2026-11-12.xlsx
+
+Realization & Verification Cleaning RO
+305c8641-93d0-4c55-9d71-28ee9d7eeee3
+Downloaded 0 days, skipped 17 days, failed 0 days
+  Skipped: 2026-10-27, 2026-10-28, 2026-10-29, 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-09, 2026-11-10, 2026-11-11, 2026-11-12
+
+WWTP Operational
+0826ff96-b12d-42db-ad59-93bea313e4da
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-12   tickets 23   UTILITY_0826ff96_2026-11-12.xlsx
+
+---
+Utility Log Sheet reports
+Status: OK
+Ran at: 2026-11-13 16:03:14 WIB
+Range: the job stopped before a date range was chosen
+
+The sync finished. Days with tickets were saved and written to utility days.
+
+Result
+- Reports: 13
+- Downloaded: 7 days
+- Skipped (no tickets): 53 days
+- Failed: 0 days
+- Utility days written: 7
+- Readings: 733
+- Material uses: 0
+- Loader runs: 0
+- Checks: 0
+- Jobs: 0
+
+A day is downloaded when Total Ticket is greater than 0.
+Each saved workbook replaces that form’s utility day. Steam on these sheets is not the production-report steam total.
+
+Operational Boiler Daily Report Taihu 15 TPH
+2877806f-02dc-4332-8a18-1d515c531001
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-13   tickets 207   UTILITY_2877806f_2026-11-13.xlsx
+
+Operational Boiler Taihu 15 t/h Daily Report (Local)
+f9db0b0c-6518-4ca7-80dc-f5763521857f
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-13   tickets 29530   UTILITY_f9db0b0c_2026-11-13.xlsx
+
+Operational Boiler Daily Report Wuxi 15 TPH
+3538d238-442b-4add-9f9d-ce14aae06ba8
+Downloaded 0 days, skipped 1 day, failed 0 days
+  Skipped: 2026-11-13
+
+Form Pemakaian Bahan bakar Priscolin Taihu 15t/h Boiler
+0a1b0c28-1780-43d9-8c79-46b9ce2a82b1
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-13   tickets 13   UTILITY_0a1b0c28_2026-11-13.xlsx
+
+Logbook Pemakaian Chemical Boiler
+232ca732-aae1-49e9-937e-80d3d0f156bd
+Downloaded 0 days, skipped 3 days, failed 0 days
+  Skipped: 2026-11-11, 2026-11-12, 2026-11-13
+
+Monitoring Display Meter Listrik
+cc2e0682-4681-4ef9-a13d-3a51dd786c86
+Downloaded 0 days, skipped 1 day, failed 0 days
+  Skipped: 2026-11-13
+
+Logsheet Batu Bara
+1d5bb87a-74f1-41a5-b692-ad210107a0d6
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-13   tickets 1   UTILITY_1d5bb87a_2026-11-13.xlsx
+
+Logsheet Operational Wheel loader Preventive Maintenance Daily Checklist
+8faf8a0f-7938-405b-8caf-c6cb3763c247
+Downloaded 0 days, skipped 15 days, failed 0 days
+  Skipped: 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-09, 2026-11-10, 2026-11-11, 2026-11-12, 2026-11-13
+
+Operational Wheel Loader Fuel Level & Loader Hour Meter
+f49949cb-4e6d-4958-a7df-9c40e89b90fd
+Downloaded 0 days, skipped 15 days, failed 0 days
+  Skipped: 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-09, 2026-11-10, 2026-11-11, 2026-11-12, 2026-11-13
+
+Laporan Analisa Air Boiler
+834ce78e-3eed-4f3b-bef4-af84dc50728e
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-13   tickets 20   UTILITY_834ce78e_2026-11-13.xlsx
+
+Laporan Analisa Air WTP & WWTP
+767e5297-f861-4a65-ab27-cbb0d07f8253
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-13   tickets 12   UTILITY_767e5297_2026-11-13.xlsx
+
+Realization & Verification Cleaning RO
+305c8641-93d0-4c55-9d71-28ee9d7eeee3
+Downloaded 0 days, skipped 18 days, failed 0 days
+  Skipped: 2026-10-27, 2026-10-28, 2026-10-29, 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-09, 2026-11-10, 2026-11-11, 2026-11-12, 2026-11-13
+
+WWTP Operational
+0826ff96-b12d-42db-ad59-93bea313e4da
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-13   tickets 13   UTILITY_0826ff96_2026-11-13.xlsx
+
+---
+Utility Log Sheet reports
+Status: OK
+Ran at: 2026-11-16 08:55:03 WIB
+Range: the job stopped before a date range was chosen
+
+The sync finished. Days with tickets were saved and written to utility days.
+
+Result
+- Reports: 13
+- Downloaded: 22 days
+- Skipped (no tickets): 64 days
+- Failed: 0 days
+- Utility days written: 22
+- Readings: 2592
+- Material uses: 5
+- Loader runs: 0
+- Checks: 0
+- Jobs: 1
+
+A day is downloaded when Total Ticket is greater than 0.
+Each saved workbook replaces that form’s utility day. Steam on these sheets is not the production-report steam total.
+
+Operational Boiler Daily Report Taihu 15 TPH
+2877806f-02dc-4332-8a18-1d515c531001
+Downloaded 3 days, skipped 0 days, failed 0 days
+  2026-11-14   tickets 181   UTILITY_2877806f_2026-11-14.xlsx
+  2026-11-15   tickets 226   UTILITY_2877806f_2026-11-15.xlsx
+  2026-11-16   tickets 201   UTILITY_2877806f_2026-11-16.xlsx
+
+Operational Boiler Taihu 15 t/h Daily Report (Local)
+f9db0b0c-6518-4ca7-80dc-f5763521857f
+Downloaded 3 days, skipped 0 days, failed 0 days
+  2026-11-14   tickets 30945   UTILITY_f9db0b0c_2026-11-14.xlsx
+  2026-11-15   tickets 30945   UTILITY_f9db0b0c_2026-11-15.xlsx
+  2026-11-16   tickets 30945   UTILITY_f9db0b0c_2026-11-16.xlsx
+
+Operational Boiler Daily Report Wuxi 15 TPH
+3538d238-442b-4add-9f9d-ce14aae06ba8
+Downloaded 0 days, skipped 1 day, failed 0 days
+  Skipped: 2026-11-16
+
+Form Pemakaian Bahan bakar Priscolin Taihu 15t/h Boiler
+0a1b0c28-1780-43d9-8c79-46b9ce2a82b1
+Downloaded 3 days, skipped 0 days, failed 0 days
+  2026-11-14   tickets 18   UTILITY_0a1b0c28_2026-11-14.xlsx
+  2026-11-15   tickets 15   UTILITY_0a1b0c28_2026-11-15.xlsx
+  2026-11-16   tickets 8   UTILITY_0a1b0c28_2026-11-16.xlsx
+
+Logbook Pemakaian Chemical Boiler
+232ca732-aae1-49e9-937e-80d3d0f156bd
+Downloaded 1 day, skipped 5 days, failed 0 days
+  2026-11-14   tickets 5   UTILITY_232ca732_2026-11-14.xlsx
+  Skipped: 2026-11-11, 2026-11-12, 2026-11-13, 2026-11-15, 2026-11-16
+
+Monitoring Display Meter Listrik
+cc2e0682-4681-4ef9-a13d-3a51dd786c86
+Downloaded 0 days, skipped 1 day, failed 0 days
+  Skipped: 2026-11-16
+
+Logsheet Batu Bara
+1d5bb87a-74f1-41a5-b692-ad210107a0d6
+Downloaded 3 days, skipped 0 days, failed 0 days
+  2026-11-14   tickets 2   UTILITY_1d5bb87a_2026-11-14.xlsx
+  2026-11-15   tickets 2   UTILITY_1d5bb87a_2026-11-15.xlsx
+  2026-11-16   tickets 1   UTILITY_1d5bb87a_2026-11-16.xlsx
+
+Logsheet Operational Wheel loader Preventive Maintenance Daily Checklist
+8faf8a0f-7938-405b-8caf-c6cb3763c247
+Downloaded 0 days, skipped 18 days, failed 0 days
+  Skipped: 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-09, 2026-11-10, 2026-11-11, 2026-11-12, 2026-11-13, 2026-11-14, 2026-11-15, 2026-11-16
+
+Operational Wheel Loader Fuel Level & Loader Hour Meter
+f49949cb-4e6d-4958-a7df-9c40e89b90fd
+Downloaded 0 days, skipped 18 days, failed 0 days
+  Skipped: 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-09, 2026-11-10, 2026-11-11, 2026-11-12, 2026-11-13, 2026-11-14, 2026-11-15, 2026-11-16
+
+Laporan Analisa Air Boiler
+834ce78e-3eed-4f3b-bef4-af84dc50728e
+Downloaded 3 days, skipped 0 days, failed 0 days
+  2026-11-14   tickets 10   UTILITY_834ce78e_2026-11-14.xlsx
+  2026-11-15   tickets 20   UTILITY_834ce78e_2026-11-15.xlsx
+  2026-11-16   tickets 10   UTILITY_834ce78e_2026-11-16.xlsx
+
+Laporan Analisa Air WTP & WWTP
+767e5297-f861-4a65-ab27-cbb0d07f8253
+Downloaded 3 days, skipped 0 days, failed 0 days
+  2026-11-14   tickets 7   UTILITY_767e5297_2026-11-14.xlsx
+  2026-11-15   tickets 18   UTILITY_767e5297_2026-11-15.xlsx
+  2026-11-16   tickets 6   UTILITY_767e5297_2026-11-16.xlsx
+
+Realization & Verification Cleaning RO
+305c8641-93d0-4c55-9d71-28ee9d7eeee3
+Downloaded 1 day, skipped 20 days, failed 0 days
+  2026-11-15   tickets 1   UTILITY_305c8641_2026-11-15.xlsx
+  Skipped: 2026-10-27, 2026-10-28, 2026-10-29, 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-09, 2026-11-10, 2026-11-11, 2026-11-12, 2026-11-13, 2026-11-14, 2026-11-16
+
+WWTP Operational
+0826ff96-b12d-42db-ad59-93bea313e4da
+Downloaded 2 days, skipped 1 day, failed 0 days
+  2026-11-14   tickets 19   UTILITY_0826ff96_2026-11-14.xlsx
+  2026-11-15   tickets 32   UTILITY_0826ff96_2026-11-15.xlsx
+  Skipped: 2026-11-16
+
+---
+Utility Log Sheet reports
+Status: OK
+Ran at: 2026-11-16 16:03:09 WIB
+Range: the job stopped before a date range was chosen
+
+The sync finished. Days with tickets were saved and written to utility days.
+
+Result
+- Reports: 13
+- Downloaded: 7 days
+- Skipped (no tickets): 41 days
+- Failed: 0 days
+- Utility days written: 7
+- Readings: 831
+- Material uses: 0
+- Loader runs: 0
+- Checks: 0
+- Jobs: 0
+
+A day is downloaded when Total Ticket is greater than 0.
+Each saved workbook replaces that form’s utility day. Steam on these sheets is not the production-report steam total.
+
+Operational Boiler Daily Report Taihu 15 TPH
+2877806f-02dc-4332-8a18-1d515c531001
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-16   tickets 264   UTILITY_2877806f_2026-11-16.xlsx
+
+Operational Boiler Taihu 15 t/h Daily Report (Local)
+f9db0b0c-6518-4ca7-80dc-f5763521857f
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-16   tickets 31067   UTILITY_f9db0b0c_2026-11-16.xlsx
+
+Operational Boiler Daily Report Wuxi 15 TPH
+3538d238-442b-4add-9f9d-ce14aae06ba8
+Downloaded 0 days, skipped 1 day, failed 0 days
+  Skipped: 2026-11-16
+
+Form Pemakaian Bahan bakar Priscolin Taihu 15t/h Boiler
+0a1b0c28-1780-43d9-8c79-46b9ce2a82b1
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-16   tickets 13   UTILITY_0a1b0c28_2026-11-16.xlsx
+
+Logbook Pemakaian Chemical Boiler
+232ca732-aae1-49e9-937e-80d3d0f156bd
+Downloaded 0 days, skipped 2 days, failed 0 days
+  Skipped: 2026-11-15, 2026-11-16
+
+Monitoring Display Meter Listrik
+cc2e0682-4681-4ef9-a13d-3a51dd786c86
+Downloaded 0 days, skipped 1 day, failed 0 days
+  Skipped: 2026-11-16
+
+Logsheet Batu Bara
+1d5bb87a-74f1-41a5-b692-ad210107a0d6
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-16   tickets 3   UTILITY_1d5bb87a_2026-11-16.xlsx
+
+Logsheet Operational Wheel loader Preventive Maintenance Daily Checklist
+8faf8a0f-7938-405b-8caf-c6cb3763c247
+Downloaded 0 days, skipped 18 days, failed 0 days
+  Skipped: 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-09, 2026-11-10, 2026-11-11, 2026-11-12, 2026-11-13, 2026-11-14, 2026-11-15, 2026-11-16
+
+Operational Wheel Loader Fuel Level & Loader Hour Meter
+f49949cb-4e6d-4958-a7df-9c40e89b90fd
+Downloaded 0 days, skipped 18 days, failed 0 days
+  Skipped: 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-09, 2026-11-10, 2026-11-11, 2026-11-12, 2026-11-13, 2026-11-14, 2026-11-15, 2026-11-16
+
+Laporan Analisa Air Boiler
+834ce78e-3eed-4f3b-bef4-af84dc50728e
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-16   tickets 21   UTILITY_834ce78e_2026-11-16.xlsx
+
+Laporan Analisa Air WTP & WWTP
+767e5297-f861-4a65-ab27-cbb0d07f8253
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-16   tickets 12   UTILITY_767e5297_2026-11-16.xlsx
+
+Realization & Verification Cleaning RO
+305c8641-93d0-4c55-9d71-28ee9d7eeee3
+Downloaded 0 days, skipped 1 day, failed 0 days
+  Skipped: 2026-11-16
+
+WWTP Operational
+0826ff96-b12d-42db-ad59-93bea313e4da
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-16   tickets 19   UTILITY_0826ff96_2026-11-16.xlsx
+
+---
+Utility Log Sheet reports
+Status: OK
+Ran at: 2026-11-17 16:03:12 WIB
+Range: the job stopped before a date range was chosen
+
+The sync finished. Days with tickets were saved and written to utility days.
+
+Result
+- Reports: 13
+- Downloaded: 7 days
+- Skipped (no tickets): 45 days
+- Failed: 0 days
+- Utility days written: 7
+- Readings: 742
+- Material uses: 0
+- Loader runs: 0
+- Checks: 0
+- Jobs: 0
+
+A day is downloaded when Total Ticket is greater than 0.
+Each saved workbook replaces that form’s utility day. Steam on these sheets is not the production-report steam total.
+
+Operational Boiler Daily Report Taihu 15 TPH
+2877806f-02dc-4332-8a18-1d515c531001
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-17   tickets 217   UTILITY_2877806f_2026-11-17.xlsx
+
+Operational Boiler Taihu 15 t/h Daily Report (Local)
+f9db0b0c-6518-4ca7-80dc-f5763521857f
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-17   tickets 31536   UTILITY_f9db0b0c_2026-11-17.xlsx
+
+Operational Boiler Daily Report Wuxi 15 TPH
+3538d238-442b-4add-9f9d-ce14aae06ba8
+Downloaded 0 days, skipped 1 day, failed 0 days
+  Skipped: 2026-11-17
+
+Form Pemakaian Bahan bakar Priscolin Taihu 15t/h Boiler
+0a1b0c28-1780-43d9-8c79-46b9ce2a82b1
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-17   tickets 13   UTILITY_0a1b0c28_2026-11-17.xlsx
+
+Logbook Pemakaian Chemical Boiler
+232ca732-aae1-49e9-937e-80d3d0f156bd
+Downloaded 0 days, skipped 3 days, failed 0 days
+  Skipped: 2026-11-15, 2026-11-16, 2026-11-17
+
+Monitoring Display Meter Listrik
+cc2e0682-4681-4ef9-a13d-3a51dd786c86
+Downloaded 0 days, skipped 1 day, failed 0 days
+  Skipped: 2026-11-17
+
+Logsheet Batu Bara
+1d5bb87a-74f1-41a5-b692-ad210107a0d6
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-17   tickets 2   UTILITY_1d5bb87a_2026-11-17.xlsx
+
+Logsheet Operational Wheel loader Preventive Maintenance Daily Checklist
+8faf8a0f-7938-405b-8caf-c6cb3763c247
+Downloaded 0 days, skipped 19 days, failed 0 days
+  Skipped: 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-09, 2026-11-10, 2026-11-11, 2026-11-12, 2026-11-13, 2026-11-14, 2026-11-15, 2026-11-16, 2026-11-17
+
+Operational Wheel Loader Fuel Level & Loader Hour Meter
+f49949cb-4e6d-4958-a7df-9c40e89b90fd
+Downloaded 0 days, skipped 19 days, failed 0 days
+  Skipped: 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-09, 2026-11-10, 2026-11-11, 2026-11-12, 2026-11-13, 2026-11-14, 2026-11-15, 2026-11-16, 2026-11-17
+
+Laporan Analisa Air Boiler
+834ce78e-3eed-4f3b-bef4-af84dc50728e
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-17   tickets 20   UTILITY_834ce78e_2026-11-17.xlsx
+
+Laporan Analisa Air WTP & WWTP
+767e5297-f861-4a65-ab27-cbb0d07f8253
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-17   tickets 12   UTILITY_767e5297_2026-11-17.xlsx
+
+Realization & Verification Cleaning RO
+305c8641-93d0-4c55-9d71-28ee9d7eeee3
+Downloaded 0 days, skipped 2 days, failed 0 days
+  Skipped: 2026-11-16, 2026-11-17
+
+WWTP Operational
+0826ff96-b12d-42db-ad59-93bea313e4da
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-17   tickets 34   UTILITY_0826ff96_2026-11-17.xlsx
+
+---
+Utility Log Sheet reports
+Status: OK
+Ran at: 2026-11-18 16:03:11 WIB
+Range: the job stopped before a date range was chosen
+
+The sync finished. Days with tickets were saved and written to utility days.
+
+Result
+- Reports: 13
+- Downloaded: 8 days
+- Skipped (no tickets): 48 days
+- Failed: 0 days
+- Utility days written: 8
+- Readings: 785
+- Material uses: 3
+- Loader runs: 0
+- Checks: 0
+- Jobs: 0
+
+A day is downloaded when Total Ticket is greater than 0.
+Each saved workbook replaces that form’s utility day. Steam on these sheets is not the production-report steam total.
+
+Operational Boiler Daily Report Taihu 15 TPH
+2877806f-02dc-4332-8a18-1d515c531001
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-18   tickets 255   UTILITY_2877806f_2026-11-18.xlsx
+
+Operational Boiler Taihu 15 t/h Daily Report (Local)
+f9db0b0c-6518-4ca7-80dc-f5763521857f
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-18   tickets 31937   UTILITY_f9db0b0c_2026-11-18.xlsx
+
+Operational Boiler Daily Report Wuxi 15 TPH
+3538d238-442b-4add-9f9d-ce14aae06ba8
+Downloaded 0 days, skipped 1 day, failed 0 days
+  Skipped: 2026-11-18
+
+Form Pemakaian Bahan bakar Priscolin Taihu 15t/h Boiler
+0a1b0c28-1780-43d9-8c79-46b9ce2a82b1
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-18   tickets 13   UTILITY_0a1b0c28_2026-11-18.xlsx
+
+Logbook Pemakaian Chemical Boiler
+232ca732-aae1-49e9-937e-80d3d0f156bd
+Downloaded 1 day, skipped 3 days, failed 0 days
+  2026-11-18   tickets 3   UTILITY_232ca732_2026-11-18.xlsx
+  Skipped: 2026-11-15, 2026-11-16, 2026-11-17
+
+Monitoring Display Meter Listrik
+cc2e0682-4681-4ef9-a13d-3a51dd786c86
+Downloaded 0 days, skipped 1 day, failed 0 days
+  Skipped: 2026-11-18
+
+Logsheet Batu Bara
+1d5bb87a-74f1-41a5-b692-ad210107a0d6
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-18   tickets 3   UTILITY_1d5bb87a_2026-11-18.xlsx
+
+Logsheet Operational Wheel loader Preventive Maintenance Daily Checklist
+8faf8a0f-7938-405b-8caf-c6cb3763c247
+Downloaded 0 days, skipped 20 days, failed 0 days
+  Skipped: 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-09, 2026-11-10, 2026-11-11, 2026-11-12, 2026-11-13, 2026-11-14, 2026-11-15, 2026-11-16, 2026-11-17, 2026-11-18
+
+Operational Wheel Loader Fuel Level & Loader Hour Meter
+f49949cb-4e6d-4958-a7df-9c40e89b90fd
+Downloaded 0 days, skipped 20 days, failed 0 days
+  Skipped: 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-09, 2026-11-10, 2026-11-11, 2026-11-12, 2026-11-13, 2026-11-14, 2026-11-15, 2026-11-16, 2026-11-17, 2026-11-18
+
+Laporan Analisa Air Boiler
+834ce78e-3eed-4f3b-bef4-af84dc50728e
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-18   tickets 30   UTILITY_834ce78e_2026-11-18.xlsx
+
+Laporan Analisa Air WTP & WWTP
+767e5297-f861-4a65-ab27-cbb0d07f8253
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-18   tickets 12   UTILITY_767e5297_2026-11-18.xlsx
+
+Realization & Verification Cleaning RO
+305c8641-93d0-4c55-9d71-28ee9d7eeee3
+Downloaded 0 days, skipped 3 days, failed 0 days
+  Skipped: 2026-11-16, 2026-11-17, 2026-11-18
+
+WWTP Operational
+0826ff96-b12d-42db-ad59-93bea313e4da
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-18   tickets 34   UTILITY_0826ff96_2026-11-18.xlsx
+
+---
+Utility Log Sheet reports
+Status: OK
+Ran at: 2026-11-20 16:03:43 WIB
+Range: the job stopped before a date range was chosen
+
+The sync finished. Days with tickets were saved and written to utility days.
+
+Result
+- Reports: 13
+- Downloaded: 15 days
+- Skipped (no tickets): 52 days
+- Failed: 0 days
+- Utility days written: 15
+- Readings: 1768
+- Material uses: 5
+- Loader runs: 0
+- Checks: 0
+- Jobs: 0
+
+A day is downloaded when Total Ticket is greater than 0.
+Each saved workbook replaces that form’s utility day. Steam on these sheets is not the production-report steam total.
+
+Operational Boiler Daily Report Taihu 15 TPH
+2877806f-02dc-4332-8a18-1d515c531001
+Downloaded 2 days, skipped 0 days, failed 0 days
+  2026-11-19   tickets 285   UTILITY_2877806f_2026-11-19.xlsx
+  2026-11-20   tickets 232   UTILITY_2877806f_2026-11-20.xlsx
+
+Operational Boiler Taihu 15 t/h Daily Report (Local)
+f9db0b0c-6518-4ca7-80dc-f5763521857f
+Downloaded 2 days, skipped 0 days, failed 0 days
+  2026-11-19   tickets 32901   UTILITY_f9db0b0c_2026-11-19.xlsx
+  2026-11-20   tickets 32901   UTILITY_f9db0b0c_2026-11-20.xlsx
+
+Operational Boiler Daily Report Wuxi 15 TPH
+3538d238-442b-4add-9f9d-ce14aae06ba8
+Downloaded 0 days, skipped 1 day, failed 0 days
+  Skipped: 2026-11-20
+
+Form Pemakaian Bahan bakar Priscolin Taihu 15t/h Boiler
+0a1b0c28-1780-43d9-8c79-46b9ce2a82b1
+Downloaded 2 days, skipped 0 days, failed 0 days
+  2026-11-19   tickets 21   UTILITY_0a1b0c28_2026-11-19.xlsx
+  2026-11-20   tickets 14   UTILITY_0a1b0c28_2026-11-20.xlsx
+
+Logbook Pemakaian Chemical Boiler
+232ca732-aae1-49e9-937e-80d3d0f156bd
+Downloaded 1 day, skipped 1 day, failed 0 days
+  2026-11-20   tickets 5   UTILITY_232ca732_2026-11-20.xlsx
+  Skipped: 2026-11-19
+
+Monitoring Display Meter Listrik
+cc2e0682-4681-4ef9-a13d-3a51dd786c86
+Downloaded 0 days, skipped 1 day, failed 0 days
+  Skipped: 2026-11-20
+
+Logsheet Batu Bara
+1d5bb87a-74f1-41a5-b692-ad210107a0d6
+Downloaded 2 days, skipped 0 days, failed 0 days
+  2026-11-19   tickets 3   UTILITY_1d5bb87a_2026-11-19.xlsx
+  2026-11-20   tickets 2   UTILITY_1d5bb87a_2026-11-20.xlsx
+
+Logsheet Operational Wheel loader Preventive Maintenance Daily Checklist
+8faf8a0f-7938-405b-8caf-c6cb3763c247
+Downloaded 0 days, skipped 22 days, failed 0 days
+  Skipped: 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-09, 2026-11-10, 2026-11-11, 2026-11-12, 2026-11-13, 2026-11-14, 2026-11-15, 2026-11-16, 2026-11-17, 2026-11-18, 2026-11-19, 2026-11-20
+
+Operational Wheel Loader Fuel Level & Loader Hour Meter
+f49949cb-4e6d-4958-a7df-9c40e89b90fd
+Downloaded 0 days, skipped 22 days, failed 0 days
+  Skipped: 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-09, 2026-11-10, 2026-11-11, 2026-11-12, 2026-11-13, 2026-11-14, 2026-11-15, 2026-11-16, 2026-11-17, 2026-11-18, 2026-11-19, 2026-11-20
+
+Laporan Analisa Air Boiler
+834ce78e-3eed-4f3b-bef4-af84dc50728e
+Downloaded 2 days, skipped 0 days, failed 0 days
+  2026-11-19   tickets 30   UTILITY_834ce78e_2026-11-19.xlsx
+  2026-11-20   tickets 10   UTILITY_834ce78e_2026-11-20.xlsx
+
+Laporan Analisa Air WTP & WWTP
+767e5297-f861-4a65-ab27-cbb0d07f8253
+Downloaded 2 days, skipped 0 days, failed 0 days
+  2026-11-19   tickets 18   UTILITY_767e5297_2026-11-19.xlsx
+  2026-11-20   tickets 6   UTILITY_767e5297_2026-11-20.xlsx
+
+Realization & Verification Cleaning RO
+305c8641-93d0-4c55-9d71-28ee9d7eeee3
+Downloaded 0 days, skipped 5 days, failed 0 days
+  Skipped: 2026-11-16, 2026-11-17, 2026-11-18, 2026-11-19, 2026-11-20
+
+WWTP Operational
+0826ff96-b12d-42db-ad59-93bea313e4da
+Downloaded 2 days, skipped 0 days, failed 0 days
+  2026-11-19   tickets 37   UTILITY_0826ff96_2026-11-19.xlsx
+  2026-11-20   tickets 13   UTILITY_0826ff96_2026-11-20.xlsx
+
+---
+Utility Log Sheet reports
+Status: OK
+Ran at: 2026-11-23 09:41:44 WIB
+Range: the job stopped before a date range was chosen
+
+The sync finished. Days with tickets were saved and written to utility days.
+
+Result
+- Reports: 13
+- Downloaded: 20 days
+- Skipped (no tickets): 64 days
+- Failed: 0 days
+- Utility days written: 20
+- Readings: 2425
+- Material uses: 0
+- Loader runs: 0
+- Checks: 0
+- Jobs: 0
+
+A day is downloaded when Total Ticket is greater than 0.
+Each saved workbook replaces that form’s utility day. Steam on these sheets is not the production-report steam total.
+
+Operational Boiler Daily Report Taihu 15 TPH
+2877806f-02dc-4332-8a18-1d515c531001
+Downloaded 3 days, skipped 0 days, failed 0 days
+  2026-11-21   tickets 359   UTILITY_2877806f_2026-11-21.xlsx
+  2026-11-22   tickets 306   UTILITY_2877806f_2026-11-22.xlsx
+  2026-11-23   tickets 81   UTILITY_2877806f_2026-11-23.xlsx
+
+Operational Boiler Taihu 15 t/h Daily Report (Local)
+f9db0b0c-6518-4ca7-80dc-f5763521857f
+Downloaded 3 days, skipped 0 days, failed 0 days
+  2026-11-21   tickets 34383   UTILITY_f9db0b0c_2026-11-21.xlsx
+  2026-11-22   tickets 34383   UTILITY_f9db0b0c_2026-11-22.xlsx
+  2026-11-23   tickets 34383   UTILITY_f9db0b0c_2026-11-23.xlsx
+
+Operational Boiler Daily Report Wuxi 15 TPH
+3538d238-442b-4add-9f9d-ce14aae06ba8
+Downloaded 0 days, skipped 1 day, failed 0 days
+  Skipped: 2026-11-23
+
+Form Pemakaian Bahan bakar Priscolin Taihu 15t/h Boiler
+0a1b0c28-1780-43d9-8c79-46b9ce2a82b1
+Downloaded 3 days, skipped 0 days, failed 0 days
+  2026-11-21   tickets 17   UTILITY_0a1b0c28_2026-11-21.xlsx
+  2026-11-22   tickets 17   UTILITY_0a1b0c28_2026-11-22.xlsx
+  2026-11-23   tickets 6   UTILITY_0a1b0c28_2026-11-23.xlsx
+
+Logbook Pemakaian Chemical Boiler
+232ca732-aae1-49e9-937e-80d3d0f156bd
+Downloaded 0 days, skipped 3 days, failed 0 days
+  Skipped: 2026-11-21, 2026-11-22, 2026-11-23
+
+Monitoring Display Meter Listrik
+cc2e0682-4681-4ef9-a13d-3a51dd786c86
+Downloaded 0 days, skipped 1 day, failed 0 days
+  Skipped: 2026-11-23
+
+Logsheet Batu Bara
+1d5bb87a-74f1-41a5-b692-ad210107a0d6
+Downloaded 3 days, skipped 0 days, failed 0 days
+  2026-11-21   tickets 2   UTILITY_1d5bb87a_2026-11-21.xlsx
+  2026-11-22   tickets 2   UTILITY_1d5bb87a_2026-11-22.xlsx
+  2026-11-23   tickets 1   UTILITY_1d5bb87a_2026-11-23.xlsx
+
+Logsheet Operational Wheel loader Preventive Maintenance Daily Checklist
+8faf8a0f-7938-405b-8caf-c6cb3763c247
+Downloaded 0 days, skipped 25 days, failed 0 days
+  Skipped: 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-09, 2026-11-10, 2026-11-11, 2026-11-12, 2026-11-13, 2026-11-14, 2026-11-15, 2026-11-16, 2026-11-17, 2026-11-18, 2026-11-19, 2026-11-20, 2026-11-21, 2026-11-22, 2026-11-23
+
+Operational Wheel Loader Fuel Level & Loader Hour Meter
+f49949cb-4e6d-4958-a7df-9c40e89b90fd
+Downloaded 0 days, skipped 25 days, failed 0 days
+  Skipped: 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-09, 2026-11-10, 2026-11-11, 2026-11-12, 2026-11-13, 2026-11-14, 2026-11-15, 2026-11-16, 2026-11-17, 2026-11-18, 2026-11-19, 2026-11-20, 2026-11-21, 2026-11-22, 2026-11-23
+
+Laporan Analisa Air Boiler
+834ce78e-3eed-4f3b-bef4-af84dc50728e
+Downloaded 3 days, skipped 0 days, failed 0 days
+  2026-11-21   tickets 20   UTILITY_834ce78e_2026-11-21.xlsx
+  2026-11-22   tickets 17   UTILITY_834ce78e_2026-11-22.xlsx
+  2026-11-23   tickets 10   UTILITY_834ce78e_2026-11-23.xlsx
+
+Laporan Analisa Air WTP & WWTP
+767e5297-f861-4a65-ab27-cbb0d07f8253
+Downloaded 3 days, skipped 0 days, failed 0 days
+  2026-11-21   tickets 12   UTILITY_767e5297_2026-11-21.xlsx
+  2026-11-22   tickets 16   UTILITY_767e5297_2026-11-22.xlsx
+  2026-11-23   tickets 7   UTILITY_767e5297_2026-11-23.xlsx
+
+Realization & Verification Cleaning RO
+305c8641-93d0-4c55-9d71-28ee9d7eeee3
+Downloaded 0 days, skipped 8 days, failed 0 days
+  Skipped: 2026-11-16, 2026-11-17, 2026-11-18, 2026-11-19, 2026-11-20, 2026-11-21, 2026-11-22, 2026-11-23
+
+WWTP Operational
+0826ff96-b12d-42db-ad59-93bea313e4da
+Downloaded 2 days, skipped 1 day, failed 0 days
+  2026-11-21   tickets 31   UTILITY_0826ff96_2026-11-21.xlsx
+  2026-11-23   tickets 19   UTILITY_0826ff96_2026-11-23.xlsx
+  Skipped: 2026-11-22
+
+---
+Utility Log Sheet reports
+Status: OK
+Ran at: 2026-11-23 16:06:25 WIB
+Range: the job stopped before a date range was chosen
+
+The sync finished. Days with tickets were saved and written to utility days.
+
+Result
+- Reports: 13
+- Downloaded: 7 days
+- Skipped (no tickets): 63 days
+- Failed: 0 days
+- Utility days written: 7
+- Readings: 740
+- Material uses: 0
+- Loader runs: 0
+- Checks: 0
+- Jobs: 0
+
+A day is downloaded when Total Ticket is greater than 0.
+Each saved workbook replaces that form’s utility day. Steam on these sheets is not the production-report steam total.
+
+Operational Boiler Daily Report Taihu 15 TPH
+2877806f-02dc-4332-8a18-1d515c531001
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-23   tickets 126   UTILITY_2877806f_2026-11-23.xlsx
+
+Operational Boiler Taihu 15 t/h Daily Report (Local)
+f9db0b0c-6518-4ca7-80dc-f5763521857f
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-23   tickets 34478   UTILITY_f9db0b0c_2026-11-23.xlsx
+
+Operational Boiler Daily Report Wuxi 15 TPH
+3538d238-442b-4add-9f9d-ce14aae06ba8
+Downloaded 0 days, skipped 1 day, failed 0 days
+  Skipped: 2026-11-23
+
+Form Pemakaian Bahan bakar Priscolin Taihu 15t/h Boiler
+0a1b0c28-1780-43d9-8c79-46b9ce2a82b1
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-23   tickets 9   UTILITY_0a1b0c28_2026-11-23.xlsx
+
+Logbook Pemakaian Chemical Boiler
+232ca732-aae1-49e9-937e-80d3d0f156bd
+Downloaded 0 days, skipped 3 days, failed 0 days
+  Skipped: 2026-11-21, 2026-11-22, 2026-11-23
+
+Monitoring Display Meter Listrik
+cc2e0682-4681-4ef9-a13d-3a51dd786c86
+Downloaded 0 days, skipped 1 day, failed 0 days
+  Skipped: 2026-11-23
+
+Logsheet Batu Bara
+1d5bb87a-74f1-41a5-b692-ad210107a0d6
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-23   tickets 2   UTILITY_1d5bb87a_2026-11-23.xlsx
+
+Logsheet Operational Wheel loader Preventive Maintenance Daily Checklist
+8faf8a0f-7938-405b-8caf-c6cb3763c247
+Downloaded 0 days, skipped 25 days, failed 0 days
+  Skipped: 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-09, 2026-11-10, 2026-11-11, 2026-11-12, 2026-11-13, 2026-11-14, 2026-11-15, 2026-11-16, 2026-11-17, 2026-11-18, 2026-11-19, 2026-11-20, 2026-11-21, 2026-11-22, 2026-11-23
+
+Operational Wheel Loader Fuel Level & Loader Hour Meter
+f49949cb-4e6d-4958-a7df-9c40e89b90fd
+Downloaded 0 days, skipped 25 days, failed 0 days
+  Skipped: 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-09, 2026-11-10, 2026-11-11, 2026-11-12, 2026-11-13, 2026-11-14, 2026-11-15, 2026-11-16, 2026-11-17, 2026-11-18, 2026-11-19, 2026-11-20, 2026-11-21, 2026-11-22, 2026-11-23
+
+Laporan Analisa Air Boiler
+834ce78e-3eed-4f3b-bef4-af84dc50728e
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-23   tickets 20   UTILITY_834ce78e_2026-11-23.xlsx
+
+Laporan Analisa Air WTP & WWTP
+767e5297-f861-4a65-ab27-cbb0d07f8253
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-23   tickets 13   UTILITY_767e5297_2026-11-23.xlsx
+
+Realization & Verification Cleaning RO
+305c8641-93d0-4c55-9d71-28ee9d7eeee3
+Downloaded 0 days, skipped 8 days, failed 0 days
+  Skipped: 2026-11-16, 2026-11-17, 2026-11-18, 2026-11-19, 2026-11-20, 2026-11-21, 2026-11-22, 2026-11-23
+
+WWTP Operational
+0826ff96-b12d-42db-ad59-93bea313e4da
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-23   tickets 19   UTILITY_0826ff96_2026-11-23.xlsx
+
+---
+Utility Log Sheet reports
+Status: OK
+Ran at: 2026-11-24 16:03:39 WIB
+Range: the job stopped before a date range was chosen
+
+The sync finished. Days with tickets were saved and written to utility days.
+
+Result
+- Reports: 13
+- Downloaded: 8 days
+- Skipped (no tickets): 66 days
+- Failed: 0 days
+- Utility days written: 8
+- Readings: 661
+- Material uses: 3
+- Loader runs: 0
+- Checks: 0
+- Jobs: 0
+
+A day is downloaded when Total Ticket is greater than 0.
+Each saved workbook replaces that form’s utility day. Steam on these sheets is not the production-report steam total.
+
+Operational Boiler Daily Report Taihu 15 TPH
+2877806f-02dc-4332-8a18-1d515c531001
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-24   tickets 109   UTILITY_2877806f_2026-11-24.xlsx
+
+Operational Boiler Taihu 15 t/h Daily Report (Local)
+f9db0b0c-6518-4ca7-80dc-f5763521857f
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-24   tickets 35014   UTILITY_f9db0b0c_2026-11-24.xlsx
+
+Operational Boiler Daily Report Wuxi 15 TPH
+3538d238-442b-4add-9f9d-ce14aae06ba8
+Downloaded 0 days, skipped 1 day, failed 0 days
+  Skipped: 2026-11-24
+
+Form Pemakaian Bahan bakar Priscolin Taihu 15t/h Boiler
+0a1b0c28-1780-43d9-8c79-46b9ce2a82b1
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-24   tickets 10   UTILITY_0a1b0c28_2026-11-24.xlsx
+
+Logbook Pemakaian Chemical Boiler
+232ca732-aae1-49e9-937e-80d3d0f156bd
+Downloaded 1 day, skipped 3 days, failed 0 days
+  2026-11-24   tickets 3   UTILITY_232ca732_2026-11-24.xlsx
+  Skipped: 2026-11-21, 2026-11-22, 2026-11-23
+
+Monitoring Display Meter Listrik
+cc2e0682-4681-4ef9-a13d-3a51dd786c86
+Downloaded 0 days, skipped 1 day, failed 0 days
+  Skipped: 2026-11-24
+
+Logsheet Batu Bara
+1d5bb87a-74f1-41a5-b692-ad210107a0d6
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-24   tickets 1   UTILITY_1d5bb87a_2026-11-24.xlsx
+
+Logsheet Operational Wheel loader Preventive Maintenance Daily Checklist
+8faf8a0f-7938-405b-8caf-c6cb3763c247
+Downloaded 0 days, skipped 26 days, failed 0 days
+  Skipped: 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-09, 2026-11-10, 2026-11-11, 2026-11-12, 2026-11-13, 2026-11-14, 2026-11-15, 2026-11-16, 2026-11-17, 2026-11-18, 2026-11-19, 2026-11-20, 2026-11-21, 2026-11-22, 2026-11-23, 2026-11-24
+
+Operational Wheel Loader Fuel Level & Loader Hour Meter
+f49949cb-4e6d-4958-a7df-9c40e89b90fd
+Downloaded 0 days, skipped 26 days, failed 0 days
+  Skipped: 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-09, 2026-11-10, 2026-11-11, 2026-11-12, 2026-11-13, 2026-11-14, 2026-11-15, 2026-11-16, 2026-11-17, 2026-11-18, 2026-11-19, 2026-11-20, 2026-11-21, 2026-11-22, 2026-11-23, 2026-11-24
+
+Laporan Analisa Air Boiler
+834ce78e-3eed-4f3b-bef4-af84dc50728e
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-24   tickets 10   UTILITY_834ce78e_2026-11-24.xlsx
+
+Laporan Analisa Air WTP & WWTP
+767e5297-f861-4a65-ab27-cbb0d07f8253
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-24   tickets 6   UTILITY_767e5297_2026-11-24.xlsx
+
+Realization & Verification Cleaning RO
+305c8641-93d0-4c55-9d71-28ee9d7eeee3
+Downloaded 0 days, skipped 9 days, failed 0 days
+  Skipped: 2026-11-16, 2026-11-17, 2026-11-18, 2026-11-19, 2026-11-20, 2026-11-21, 2026-11-22, 2026-11-23, 2026-11-24
+
+WWTP Operational
+0826ff96-b12d-42db-ad59-93bea313e4da
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-24   tickets 19   UTILITY_0826ff96_2026-11-24.xlsx
+
+---
+Utility Log Sheet reports
+Status: OK
+Ran at: 2026-11-25 16:03:34 WIB
+Range: the job stopped before a date range was chosen
+
+The sync finished. Days with tickets were saved and written to utility days.
+
+Result
+- Reports: 13
+- Downloaded: 7 days
+- Skipped (no tickets): 67 days
+- Failed: 0 days
+- Utility days written: 7
+- Readings: 690
+- Material uses: 0
+- Loader runs: 0
+- Checks: 0
+- Jobs: 0
+
+A day is downloaded when Total Ticket is greater than 0.
+Each saved workbook replaces that form’s utility day. Steam on these sheets is not the production-report steam total.
+
+Operational Boiler Daily Report Taihu 15 TPH
+2877806f-02dc-4332-8a18-1d515c531001
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-25   tickets 118   UTILITY_2877806f_2026-11-25.xlsx
+
+Operational Boiler Taihu 15 t/h Daily Report (Local)
+f9db0b0c-6518-4ca7-80dc-f5763521857f
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-25   tickets 35244   UTILITY_f9db0b0c_2026-11-25.xlsx
+
+Operational Boiler Daily Report Wuxi 15 TPH
+3538d238-442b-4add-9f9d-ce14aae06ba8
+Downloaded 0 days, skipped 1 day, failed 0 days
+  Skipped: 2026-11-25
+
+Form Pemakaian Bahan bakar Priscolin Taihu 15t/h Boiler
+0a1b0c28-1780-43d9-8c79-46b9ce2a82b1
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-25   tickets 10   UTILITY_0a1b0c28_2026-11-25.xlsx
+
+Logbook Pemakaian Chemical Boiler
+232ca732-aae1-49e9-937e-80d3d0f156bd
+Downloaded 0 days, skipped 1 day, failed 0 days
+  Skipped: 2026-11-25
+
+Monitoring Display Meter Listrik
+cc2e0682-4681-4ef9-a13d-3a51dd786c86
+Downloaded 0 days, skipped 1 day, failed 0 days
+  Skipped: 2026-11-25
+
+Logsheet Batu Bara
+1d5bb87a-74f1-41a5-b692-ad210107a0d6
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-25   tickets 1   UTILITY_1d5bb87a_2026-11-25.xlsx
+
+Logsheet Operational Wheel loader Preventive Maintenance Daily Checklist
+8faf8a0f-7938-405b-8caf-c6cb3763c247
+Downloaded 0 days, skipped 27 days, failed 0 days
+  Skipped: 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-09, 2026-11-10, 2026-11-11, 2026-11-12, 2026-11-13, 2026-11-14, 2026-11-15, 2026-11-16, 2026-11-17, 2026-11-18, 2026-11-19, 2026-11-20, 2026-11-21, 2026-11-22, 2026-11-23, 2026-11-24, 2026-11-25
+
+Operational Wheel Loader Fuel Level & Loader Hour Meter
+f49949cb-4e6d-4958-a7df-9c40e89b90fd
+Downloaded 0 days, skipped 27 days, failed 0 days
+  Skipped: 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-09, 2026-11-10, 2026-11-11, 2026-11-12, 2026-11-13, 2026-11-14, 2026-11-15, 2026-11-16, 2026-11-17, 2026-11-18, 2026-11-19, 2026-11-20, 2026-11-21, 2026-11-22, 2026-11-23, 2026-11-24, 2026-11-25
+
+Laporan Analisa Air Boiler
+834ce78e-3eed-4f3b-bef4-af84dc50728e
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-25   tickets 20   UTILITY_834ce78e_2026-11-25.xlsx
+
+Laporan Analisa Air WTP & WWTP
+767e5297-f861-4a65-ab27-cbb0d07f8253
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-25   tickets 12   UTILITY_767e5297_2026-11-25.xlsx
+
+Realization & Verification Cleaning RO
+305c8641-93d0-4c55-9d71-28ee9d7eeee3
+Downloaded 0 days, skipped 10 days, failed 0 days
+  Skipped: 2026-11-16, 2026-11-17, 2026-11-18, 2026-11-19, 2026-11-20, 2026-11-21, 2026-11-22, 2026-11-23, 2026-11-24, 2026-11-25
+
+WWTP Operational
+0826ff96-b12d-42db-ad59-93bea313e4da
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-25   tickets 18   UTILITY_0826ff96_2026-11-25.xlsx
+
+---
+Utility Log Sheet reports
+Status: OK
+Ran at: 2026-11-26 16:09:27 WIB
+Range: the job stopped before a date range was chosen
+
+The sync finished. Days with tickets were saved and written to utility days.
+
+Result
+- Reports: 13
+- Downloaded: 8 days
+- Skipped (no tickets): 70 days
+- Failed: 0 days
+- Utility days written: 8
+- Readings: 750
+- Material uses: 2
+- Loader runs: 0
+- Checks: 0
+- Jobs: 0
+
+A day is downloaded when Total Ticket is greater than 0.
+Each saved workbook replaces that form’s utility day. Steam on these sheets is not the production-report steam total.
+
+Operational Boiler Daily Report Taihu 15 TPH
+2877806f-02dc-4332-8a18-1d515c531001
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-26   tickets 240   UTILITY_2877806f_2026-11-26.xlsx
+
+Operational Boiler Taihu 15 t/h Daily Report (Local)
+f9db0b0c-6518-4ca7-80dc-f5763521857f
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-26   tickets 35800   UTILITY_f9db0b0c_2026-11-26.xlsx
+
+Operational Boiler Daily Report Wuxi 15 TPH
+3538d238-442b-4add-9f9d-ce14aae06ba8
+Downloaded 0 days, skipped 1 day, failed 0 days
+  Skipped: 2026-11-26
+
+Form Pemakaian Bahan bakar Priscolin Taihu 15t/h Boiler
+0a1b0c28-1780-43d9-8c79-46b9ce2a82b1
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-26   tickets 8   UTILITY_0a1b0c28_2026-11-26.xlsx
+
+Logbook Pemakaian Chemical Boiler
+232ca732-aae1-49e9-937e-80d3d0f156bd
+Downloaded 1 day, skipped 1 day, failed 0 days
+  2026-11-26   tickets 2   UTILITY_232ca732_2026-11-26.xlsx
+  Skipped: 2026-11-25
+
+Monitoring Display Meter Listrik
+cc2e0682-4681-4ef9-a13d-3a51dd786c86
+Downloaded 0 days, skipped 1 day, failed 0 days
+  Skipped: 2026-11-26
+
+Logsheet Batu Bara
+1d5bb87a-74f1-41a5-b692-ad210107a0d6
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-26   tickets 2   UTILITY_1d5bb87a_2026-11-26.xlsx
+
+Logsheet Operational Wheel loader Preventive Maintenance Daily Checklist
+8faf8a0f-7938-405b-8caf-c6cb3763c247
+Downloaded 0 days, skipped 28 days, failed 0 days
+  Skipped: 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-09, 2026-11-10, 2026-11-11, 2026-11-12, 2026-11-13, 2026-11-14, 2026-11-15, 2026-11-16, 2026-11-17, 2026-11-18, 2026-11-19, 2026-11-20, 2026-11-21, 2026-11-22, 2026-11-23, 2026-11-24, 2026-11-25, 2026-11-26
+
+Operational Wheel Loader Fuel Level & Loader Hour Meter
+f49949cb-4e6d-4958-a7df-9c40e89b90fd
+Downloaded 0 days, skipped 28 days, failed 0 days
+  Skipped: 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-09, 2026-11-10, 2026-11-11, 2026-11-12, 2026-11-13, 2026-11-14, 2026-11-15, 2026-11-16, 2026-11-17, 2026-11-18, 2026-11-19, 2026-11-20, 2026-11-21, 2026-11-22, 2026-11-23, 2026-11-24, 2026-11-25, 2026-11-26
+
+Laporan Analisa Air Boiler
+834ce78e-3eed-4f3b-bef4-af84dc50728e
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-26   tickets 20   UTILITY_834ce78e_2026-11-26.xlsx
+
+Laporan Analisa Air WTP & WWTP
+767e5297-f861-4a65-ab27-cbb0d07f8253
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-26   tickets 6   UTILITY_767e5297_2026-11-26.xlsx
+
+Realization & Verification Cleaning RO
+305c8641-93d0-4c55-9d71-28ee9d7eeee3
+Downloaded 0 days, skipped 11 days, failed 0 days
+  Skipped: 2026-11-16, 2026-11-17, 2026-11-18, 2026-11-19, 2026-11-20, 2026-11-21, 2026-11-22, 2026-11-23, 2026-11-24, 2026-11-25, 2026-11-26
+
+WWTP Operational
+0826ff96-b12d-42db-ad59-93bea313e4da
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-26   tickets 18   UTILITY_0826ff96_2026-11-26.xlsx
+
+---
+Utility Log Sheet reports
+Status: OK
+Ran at: 2026-11-27 16:03:54 WIB
+Range: the job stopped before a date range was chosen
+
+The sync finished. Days with tickets were saved and written to utility days.
+
+Result
+- Reports: 13
+- Downloaded: 7 days
+- Skipped (no tickets): 73 days
+- Failed: 0 days
+- Utility days written: 7
+- Readings: 733
+- Material uses: 0
+- Loader runs: 0
+- Checks: 0
+- Jobs: 0
+
+A day is downloaded when Total Ticket is greater than 0.
+Each saved workbook replaces that form’s utility day. Steam on these sheets is not the production-report steam total.
+
+Operational Boiler Daily Report Taihu 15 TPH
+2877806f-02dc-4332-8a18-1d515c531001
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-27   tickets 126   UTILITY_2877806f_2026-11-27.xlsx
+
+Operational Boiler Taihu 15 t/h Daily Report (Local)
+f9db0b0c-6518-4ca7-80dc-f5763521857f
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-27   tickets 36354   UTILITY_f9db0b0c_2026-11-27.xlsx
+
+Operational Boiler Daily Report Wuxi 15 TPH
+3538d238-442b-4add-9f9d-ce14aae06ba8
+Downloaded 0 days, skipped 1 day, failed 0 days
+  Skipped: 2026-11-27
+
+Form Pemakaian Bahan bakar Priscolin Taihu 15t/h Boiler
+0a1b0c28-1780-43d9-8c79-46b9ce2a82b1
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-27   tickets 12   UTILITY_0a1b0c28_2026-11-27.xlsx
+
+Logbook Pemakaian Chemical Boiler
+232ca732-aae1-49e9-937e-80d3d0f156bd
+Downloaded 0 days, skipped 1 day, failed 0 days
+  Skipped: 2026-11-27
+
+Monitoring Display Meter Listrik
+cc2e0682-4681-4ef9-a13d-3a51dd786c86
+Downloaded 0 days, skipped 1 day, failed 0 days
+  Skipped: 2026-11-27
+
+Logsheet Batu Bara
+1d5bb87a-74f1-41a5-b692-ad210107a0d6
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-27   tickets 1   UTILITY_1d5bb87a_2026-11-27.xlsx
+
+Logsheet Operational Wheel loader Preventive Maintenance Daily Checklist
+8faf8a0f-7938-405b-8caf-c6cb3763c247
+Downloaded 0 days, skipped 29 days, failed 0 days
+  Skipped: 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-09, 2026-11-10, 2026-11-11, 2026-11-12, 2026-11-13, 2026-11-14, 2026-11-15, 2026-11-16, 2026-11-17, 2026-11-18, 2026-11-19, 2026-11-20, 2026-11-21, 2026-11-22, 2026-11-23, 2026-11-24, 2026-11-25, 2026-11-26, 2026-11-27
+
+Operational Wheel Loader Fuel Level & Loader Hour Meter
+f49949cb-4e6d-4958-a7df-9c40e89b90fd
+Downloaded 0 days, skipped 29 days, failed 0 days
+  Skipped: 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-09, 2026-11-10, 2026-11-11, 2026-11-12, 2026-11-13, 2026-11-14, 2026-11-15, 2026-11-16, 2026-11-17, 2026-11-18, 2026-11-19, 2026-11-20, 2026-11-21, 2026-11-22, 2026-11-23, 2026-11-24, 2026-11-25, 2026-11-26, 2026-11-27
+
+Laporan Analisa Air Boiler
+834ce78e-3eed-4f3b-bef4-af84dc50728e
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-27   tickets 20   UTILITY_834ce78e_2026-11-27.xlsx
+
+Laporan Analisa Air WTP & WWTP
+767e5297-f861-4a65-ab27-cbb0d07f8253
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-27   tickets 6   UTILITY_767e5297_2026-11-27.xlsx
+
+Realization & Verification Cleaning RO
+305c8641-93d0-4c55-9d71-28ee9d7eeee3
+Downloaded 0 days, skipped 12 days, failed 0 days
+  Skipped: 2026-11-16, 2026-11-17, 2026-11-18, 2026-11-19, 2026-11-20, 2026-11-21, 2026-11-22, 2026-11-23, 2026-11-24, 2026-11-25, 2026-11-26, 2026-11-27
+
+WWTP Operational
+0826ff96-b12d-42db-ad59-93bea313e4da
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-27   tickets 18   UTILITY_0826ff96_2026-11-27.xlsx
+
+---
+Utility Log Sheet reports
+Status: OK
+Ran at: 2026-11-30 08:34:18 WIB
+Range: the job stopped before a date range was chosen
+
+The sync finished. Days with tickets were saved and written to utility days.
+
+Result
+- Reports: 13
+- Downloaded: 19 days
+- Skipped (no tickets): 87 days
+- Failed: 0 days
+- Utility days written: 19
+- Readings: 2548
+- Material uses: 0
+- Loader runs: 0
+- Checks: 0
+- Jobs: 0
+
+A day is downloaded when Total Ticket is greater than 0.
+Each saved workbook replaces that form’s utility day. Steam on these sheets is not the production-report steam total.
+
+Operational Boiler Daily Report Taihu 15 TPH
+2877806f-02dc-4332-8a18-1d515c531001
+Downloaded 3 days, skipped 0 days, failed 0 days
+  2026-11-28   tickets 473   UTILITY_2877806f_2026-11-28.xlsx
+  2026-11-29   tickets 290   UTILITY_2877806f_2026-11-29.xlsx
+  2026-11-30   tickets 73   UTILITY_2877806f_2026-11-30.xlsx
+
+Operational Boiler Taihu 15 t/h Daily Report (Local)
+f9db0b0c-6518-4ca7-80dc-f5763521857f
+Downloaded 3 days, skipped 0 days, failed 0 days
+  2026-11-28   tickets 37866   UTILITY_f9db0b0c_2026-11-28.xlsx
+  2026-11-29   tickets 37866   UTILITY_f9db0b0c_2026-11-29.xlsx
+  2026-11-30   tickets 37866   UTILITY_f9db0b0c_2026-11-30.xlsx
+
+Operational Boiler Daily Report Wuxi 15 TPH
+3538d238-442b-4add-9f9d-ce14aae06ba8
+Downloaded 0 days, skipped 1 day, failed 0 days
+  Skipped: 2026-11-30
+
+Form Pemakaian Bahan bakar Priscolin Taihu 15t/h Boiler
+0a1b0c28-1780-43d9-8c79-46b9ce2a82b1
+Downloaded 3 days, skipped 0 days, failed 0 days
+  2026-11-28   tickets 17   UTILITY_0a1b0c28_2026-11-28.xlsx
+  2026-11-29   tickets 16   UTILITY_0a1b0c28_2026-11-29.xlsx
+  2026-11-30   tickets 5   UTILITY_0a1b0c28_2026-11-30.xlsx
+
+Logbook Pemakaian Chemical Boiler
+232ca732-aae1-49e9-937e-80d3d0f156bd
+Downloaded 0 days, skipped 4 days, failed 0 days
+  Skipped: 2026-11-27, 2026-11-28, 2026-11-29, 2026-11-30
+
+Monitoring Display Meter Listrik
+cc2e0682-4681-4ef9-a13d-3a51dd786c86
+Downloaded 0 days, skipped 1 day, failed 0 days
+  Skipped: 2026-11-30
+
+Logsheet Batu Bara
+1d5bb87a-74f1-41a5-b692-ad210107a0d6
+Downloaded 3 days, skipped 0 days, failed 0 days
+  2026-11-28   tickets 2   UTILITY_1d5bb87a_2026-11-28.xlsx
+  2026-11-29   tickets 2   UTILITY_1d5bb87a_2026-11-29.xlsx
+  2026-11-30   tickets 1   UTILITY_1d5bb87a_2026-11-30.xlsx
+
+Logsheet Operational Wheel loader Preventive Maintenance Daily Checklist
+8faf8a0f-7938-405b-8caf-c6cb3763c247
+Downloaded 0 days, skipped 32 days, failed 0 days
+  Skipped: 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-09, 2026-11-10, 2026-11-11, 2026-11-12, 2026-11-13, 2026-11-14, 2026-11-15, 2026-11-16, 2026-11-17, 2026-11-18, 2026-11-19, 2026-11-20, 2026-11-21, 2026-11-22, 2026-11-23, 2026-11-24, 2026-11-25, 2026-11-26, 2026-11-27, 2026-11-28, 2026-11-29, 2026-11-30
+
+Operational Wheel Loader Fuel Level & Loader Hour Meter
+f49949cb-4e6d-4958-a7df-9c40e89b90fd
+Downloaded 0 days, skipped 32 days, failed 0 days
+  Skipped: 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-09, 2026-11-10, 2026-11-11, 2026-11-12, 2026-11-13, 2026-11-14, 2026-11-15, 2026-11-16, 2026-11-17, 2026-11-18, 2026-11-19, 2026-11-20, 2026-11-21, 2026-11-22, 2026-11-23, 2026-11-24, 2026-11-25, 2026-11-26, 2026-11-27, 2026-11-28, 2026-11-29, 2026-11-30
+
+Laporan Analisa Air Boiler
+834ce78e-3eed-4f3b-bef4-af84dc50728e
+Downloaded 3 days, skipped 0 days, failed 0 days
+  2026-11-28   tickets 30   UTILITY_834ce78e_2026-11-28.xlsx
+  2026-11-29   tickets 10   UTILITY_834ce78e_2026-11-29.xlsx
+  2026-11-30   tickets 11   UTILITY_834ce78e_2026-11-30.xlsx
+
+Laporan Analisa Air WTP & WWTP
+767e5297-f861-4a65-ab27-cbb0d07f8253
+Downloaded 2 days, skipped 1 day, failed 0 days
+  2026-11-28   tickets 12   UTILITY_767e5297_2026-11-28.xlsx
+  2026-11-29   tickets 6   UTILITY_767e5297_2026-11-29.xlsx
+  Skipped: 2026-11-30
+
+Realization & Verification Cleaning RO
+305c8641-93d0-4c55-9d71-28ee9d7eeee3
+Downloaded 0 days, skipped 15 days, failed 0 days
+  Skipped: 2026-11-16, 2026-11-17, 2026-11-18, 2026-11-19, 2026-11-20, 2026-11-21, 2026-11-22, 2026-11-23, 2026-11-24, 2026-11-25, 2026-11-26, 2026-11-27, 2026-11-28, 2026-11-29, 2026-11-30
+
+WWTP Operational
+0826ff96-b12d-42db-ad59-93bea313e4da
+Downloaded 2 days, skipped 1 day, failed 0 days
+  2026-11-28   tickets 34   UTILITY_0826ff96_2026-11-28.xlsx
+  2026-11-29   tickets 16   UTILITY_0826ff96_2026-11-29.xlsx
+  Skipped: 2026-11-30
+
+---
+Utility Log Sheet reports
+Status: OK
+Ran at: 2026-11-30 16:04:05 WIB
+Range: the job stopped before a date range was chosen
+
+The sync finished. Days with tickets were saved and written to utility days.
+
+Result
+- Reports: 13
+- Downloaded: 7 days
+- Skipped (no tickets): 85 days
+- Failed: 0 days
+- Utility days written: 7
+- Readings: 750
+- Material uses: 0
+- Loader runs: 0
+- Checks: 0
+- Jobs: 0
+
+A day is downloaded when Total Ticket is greater than 0.
+Each saved workbook replaces that form’s utility day. Steam on these sheets is not the production-report steam total.
+
+Operational Boiler Daily Report Taihu 15 TPH
+2877806f-02dc-4332-8a18-1d515c531001
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-30   tickets 220   UTILITY_2877806f_2026-11-30.xlsx
+
+Operational Boiler Taihu 15 t/h Daily Report (Local)
+f9db0b0c-6518-4ca7-80dc-f5763521857f
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-30   tickets 38083   UTILITY_f9db0b0c_2026-11-30.xlsx
+
+Operational Boiler Daily Report Wuxi 15 TPH
+3538d238-442b-4add-9f9d-ce14aae06ba8
+Downloaded 0 days, skipped 1 day, failed 0 days
+  Skipped: 2026-11-30
+
+Form Pemakaian Bahan bakar Priscolin Taihu 15t/h Boiler
+0a1b0c28-1780-43d9-8c79-46b9ce2a82b1
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-30   tickets 12   UTILITY_0a1b0c28_2026-11-30.xlsx
+
+Logbook Pemakaian Chemical Boiler
+232ca732-aae1-49e9-937e-80d3d0f156bd
+Downloaded 0 days, skipped 4 days, failed 0 days
+  Skipped: 2026-11-27, 2026-11-28, 2026-11-29, 2026-11-30
+
+Monitoring Display Meter Listrik
+cc2e0682-4681-4ef9-a13d-3a51dd786c86
+Downloaded 0 days, skipped 1 day, failed 0 days
+  Skipped: 2026-11-30
+
+Logsheet Batu Bara
+1d5bb87a-74f1-41a5-b692-ad210107a0d6
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-30   tickets 1   UTILITY_1d5bb87a_2026-11-30.xlsx
+
+Logsheet Operational Wheel loader Preventive Maintenance Daily Checklist
+8faf8a0f-7938-405b-8caf-c6cb3763c247
+Downloaded 0 days, skipped 32 days, failed 0 days
+  Skipped: 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-09, 2026-11-10, 2026-11-11, 2026-11-12, 2026-11-13, 2026-11-14, 2026-11-15, 2026-11-16, 2026-11-17, 2026-11-18, 2026-11-19, 2026-11-20, 2026-11-21, 2026-11-22, 2026-11-23, 2026-11-24, 2026-11-25, 2026-11-26, 2026-11-27, 2026-11-28, 2026-11-29, 2026-11-30
+
+Operational Wheel Loader Fuel Level & Loader Hour Meter
+f49949cb-4e6d-4958-a7df-9c40e89b90fd
+Downloaded 0 days, skipped 32 days, failed 0 days
+  Skipped: 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-09, 2026-11-10, 2026-11-11, 2026-11-12, 2026-11-13, 2026-11-14, 2026-11-15, 2026-11-16, 2026-11-17, 2026-11-18, 2026-11-19, 2026-11-20, 2026-11-21, 2026-11-22, 2026-11-23, 2026-11-24, 2026-11-25, 2026-11-26, 2026-11-27, 2026-11-28, 2026-11-29, 2026-11-30
+
+Laporan Analisa Air Boiler
+834ce78e-3eed-4f3b-bef4-af84dc50728e
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-30   tickets 21   UTILITY_834ce78e_2026-11-30.xlsx
+
+Laporan Analisa Air WTP & WWTP
+767e5297-f861-4a65-ab27-cbb0d07f8253
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-30   tickets 6   UTILITY_767e5297_2026-11-30.xlsx
+
+Realization & Verification Cleaning RO
+305c8641-93d0-4c55-9d71-28ee9d7eeee3
+Downloaded 0 days, skipped 15 days, failed 0 days
+  Skipped: 2026-11-16, 2026-11-17, 2026-11-18, 2026-11-19, 2026-11-20, 2026-11-21, 2026-11-22, 2026-11-23, 2026-11-24, 2026-11-25, 2026-11-26, 2026-11-27, 2026-11-28, 2026-11-29, 2026-11-30
+
+WWTP Operational
+0826ff96-b12d-42db-ad59-93bea313e4da
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-11-30   tickets 15   UTILITY_0826ff96_2026-11-30.xlsx
+
+---
+Utility Log Sheet reports
+Status: OK
+Ran at: 2026-12-01 16:04:15 WIB
+Range: the job stopped before a date range was chosen
+
+The sync finished. Days with tickets were saved and written to utility days.
+
+Result
+- Reports: 13
+- Downloaded: 8 days
+- Skipped (no tickets): 88 days
+- Failed: 0 days
+- Utility days written: 8
+- Readings: 582
+- Material uses: 3
+- Loader runs: 0
+- Checks: 0
+- Jobs: 0
+
+A day is downloaded when Total Ticket is greater than 0.
+Each saved workbook replaces that form’s utility day. Steam on these sheets is not the production-report steam total.
+
+Operational Boiler Daily Report Taihu 15 TPH
+2877806f-02dc-4332-8a18-1d515c531001
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-12-01   tickets 191   UTILITY_2877806f_2026-12-01.xlsx
+
+Operational Boiler Taihu 15 t/h Daily Report (Local)
+f9db0b0c-6518-4ca7-80dc-f5763521857f
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-12-01   tickets 38368   UTILITY_f9db0b0c_2026-12-01.xlsx
+
+Operational Boiler Daily Report Wuxi 15 TPH
+3538d238-442b-4add-9f9d-ce14aae06ba8
+Downloaded 0 days, skipped 1 day, failed 0 days
+  Skipped: 2026-12-01
+
+Form Pemakaian Bahan bakar Priscolin Taihu 15t/h Boiler
+0a1b0c28-1780-43d9-8c79-46b9ce2a82b1
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-12-01   tickets 13   UTILITY_0a1b0c28_2026-12-01.xlsx
+
+Logbook Pemakaian Chemical Boiler
+232ca732-aae1-49e9-937e-80d3d0f156bd
+Downloaded 1 day, skipped 4 days, failed 0 days
+  2026-11-30   tickets 3   UTILITY_232ca732_2026-11-30.xlsx
+  Skipped: 2026-11-27, 2026-11-28, 2026-11-29, 2026-12-01
+
+Monitoring Display Meter Listrik
+cc2e0682-4681-4ef9-a13d-3a51dd786c86
+Downloaded 0 days, skipped 1 day, failed 0 days
+  Skipped: 2026-12-01
+
+Logsheet Batu Bara
+1d5bb87a-74f1-41a5-b692-ad210107a0d6
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-12-01   tickets 1   UTILITY_1d5bb87a_2026-12-01.xlsx
+
+Logsheet Operational Wheel loader Preventive Maintenance Daily Checklist
+8faf8a0f-7938-405b-8caf-c6cb3763c247
+Downloaded 0 days, skipped 33 days, failed 0 days
+  Skipped: 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-09, 2026-11-10, 2026-11-11, 2026-11-12, 2026-11-13, 2026-11-14, 2026-11-15, 2026-11-16, 2026-11-17, 2026-11-18, 2026-11-19, 2026-11-20, 2026-11-21, 2026-11-22, 2026-11-23, 2026-11-24, 2026-11-25, 2026-11-26, 2026-11-27, 2026-11-28, 2026-11-29, 2026-11-30, 2026-12-01
+
+Operational Wheel Loader Fuel Level & Loader Hour Meter
+f49949cb-4e6d-4958-a7df-9c40e89b90fd
+Downloaded 0 days, skipped 33 days, failed 0 days
+  Skipped: 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-09, 2026-11-10, 2026-11-11, 2026-11-12, 2026-11-13, 2026-11-14, 2026-11-15, 2026-11-16, 2026-11-17, 2026-11-18, 2026-11-19, 2026-11-20, 2026-11-21, 2026-11-22, 2026-11-23, 2026-11-24, 2026-11-25, 2026-11-26, 2026-11-27, 2026-11-28, 2026-11-29, 2026-11-30, 2026-12-01
+
+Laporan Analisa Air Boiler
+834ce78e-3eed-4f3b-bef4-af84dc50728e
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-12-01   tickets 20   UTILITY_834ce78e_2026-12-01.xlsx
+
+Laporan Analisa Air WTP & WWTP
+767e5297-f861-4a65-ab27-cbb0d07f8253
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-12-01   tickets 12   UTILITY_767e5297_2026-12-01.xlsx
+
+Realization & Verification Cleaning RO
+305c8641-93d0-4c55-9d71-28ee9d7eeee3
+Downloaded 0 days, skipped 16 days, failed 0 days
+  Skipped: 2026-11-16, 2026-11-17, 2026-11-18, 2026-11-19, 2026-11-20, 2026-11-21, 2026-11-22, 2026-11-23, 2026-11-24, 2026-11-25, 2026-11-26, 2026-11-27, 2026-11-28, 2026-11-29, 2026-11-30, 2026-12-01
+
+WWTP Operational
+0826ff96-b12d-42db-ad59-93bea313e4da
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-12-01   tickets 14   UTILITY_0826ff96_2026-12-01.xlsx
+
+---
+Utility Log Sheet reports
+Status: OK
+Ran at: 2026-12-02 16:22:45 WIB
+Range: the job stopped before a date range was chosen
+
+The sync finished. Days with tickets were saved and written to utility days.
+
+Result
+- Reports: 13
+- Downloaded: 7 days
+- Skipped (no tickets): 89 days
+- Failed: 0 days
+- Utility days written: 7
+- Readings: 400
+- Material uses: 0
+- Loader runs: 0
+- Checks: 0
+- Jobs: 0
+
+A day is downloaded when Total Ticket is greater than 0.
+Each saved workbook replaces that form’s utility day. Steam on these sheets is not the production-report steam total.
+
+Operational Boiler Daily Report Taihu 15 TPH
+2877806f-02dc-4332-8a18-1d515c531001
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-12-02   tickets 182   UTILITY_2877806f_2026-12-02.xlsx
+
+Operational Boiler Taihu 15 t/h Daily Report (Local)
+f9db0b0c-6518-4ca7-80dc-f5763521857f
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-12-02   tickets 38575   UTILITY_f9db0b0c_2026-12-02.xlsx
+
+Operational Boiler Daily Report Wuxi 15 TPH
+3538d238-442b-4add-9f9d-ce14aae06ba8
+Downloaded 0 days, skipped 1 day, failed 0 days
+  Skipped: 2026-12-02
+
+Form Pemakaian Bahan bakar Priscolin Taihu 15t/h Boiler
+0a1b0c28-1780-43d9-8c79-46b9ce2a82b1
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-12-02   tickets 12   UTILITY_0a1b0c28_2026-12-02.xlsx
+
+Logbook Pemakaian Chemical Boiler
+232ca732-aae1-49e9-937e-80d3d0f156bd
+Downloaded 0 days, skipped 2 days, failed 0 days
+  Skipped: 2026-12-01, 2026-12-02
+
+Monitoring Display Meter Listrik
+cc2e0682-4681-4ef9-a13d-3a51dd786c86
+Downloaded 0 days, skipped 1 day, failed 0 days
+  Skipped: 2026-12-02
+
+Logsheet Batu Bara
+1d5bb87a-74f1-41a5-b692-ad210107a0d6
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-12-02   tickets 2   UTILITY_1d5bb87a_2026-12-02.xlsx
+
+Logsheet Operational Wheel loader Preventive Maintenance Daily Checklist
+8faf8a0f-7938-405b-8caf-c6cb3763c247
+Downloaded 0 days, skipped 34 days, failed 0 days
+  Skipped: 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-09, 2026-11-10, 2026-11-11, 2026-11-12, 2026-11-13, 2026-11-14, 2026-11-15, 2026-11-16, 2026-11-17, 2026-11-18, 2026-11-19, 2026-11-20, 2026-11-21, 2026-11-22, 2026-11-23, 2026-11-24, 2026-11-25, 2026-11-26, 2026-11-27, 2026-11-28, 2026-11-29, 2026-11-30, 2026-12-01, 2026-12-02
+
+Operational Wheel Loader Fuel Level & Loader Hour Meter
+f49949cb-4e6d-4958-a7df-9c40e89b90fd
+Downloaded 0 days, skipped 34 days, failed 0 days
+  Skipped: 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-09, 2026-11-10, 2026-11-11, 2026-11-12, 2026-11-13, 2026-11-14, 2026-11-15, 2026-11-16, 2026-11-17, 2026-11-18, 2026-11-19, 2026-11-20, 2026-11-21, 2026-11-22, 2026-11-23, 2026-11-24, 2026-11-25, 2026-11-26, 2026-11-27, 2026-11-28, 2026-11-29, 2026-11-30, 2026-12-01, 2026-12-02
+
+Laporan Analisa Air Boiler
+834ce78e-3eed-4f3b-bef4-af84dc50728e
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-12-02   tickets 10   UTILITY_834ce78e_2026-12-02.xlsx
+
+Laporan Analisa Air WTP & WWTP
+767e5297-f861-4a65-ab27-cbb0d07f8253
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-12-02   tickets 6   UTILITY_767e5297_2026-12-02.xlsx
+
+Realization & Verification Cleaning RO
+305c8641-93d0-4c55-9d71-28ee9d7eeee3
+Downloaded 0 days, skipped 17 days, failed 0 days
+  Skipped: 2026-11-16, 2026-11-17, 2026-11-18, 2026-11-19, 2026-11-20, 2026-11-21, 2026-11-22, 2026-11-23, 2026-11-24, 2026-11-25, 2026-11-26, 2026-11-27, 2026-11-28, 2026-11-29, 2026-11-30, 2026-12-01, 2026-12-02
+
+WWTP Operational
+0826ff96-b12d-42db-ad59-93bea313e4da
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-12-02   tickets 17   UTILITY_0826ff96_2026-12-02.xlsx
+
+---
+Utility Log Sheet reports
+Status: OK
+Ran at: 2026-12-03 16:04:29 WIB
+Range: the job stopped before a date range was chosen
+
+The sync finished. Days with tickets were saved and written to utility days.
+
+Result
+- Reports: 13
+- Downloaded: 8 days
+- Skipped (no tickets): 92 days
+- Failed: 0 days
+- Utility days written: 8
+- Readings: 728
+- Material uses: 2
+- Loader runs: 0
+- Checks: 0
+- Jobs: 0
+
+A day is downloaded when Total Ticket is greater than 0.
+Each saved workbook replaces that form’s utility day. Steam on these sheets is not the production-report steam total.
+
+Operational Boiler Daily Report Taihu 15 TPH
+2877806f-02dc-4332-8a18-1d515c531001
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-12-03   tickets 244   UTILITY_2877806f_2026-12-03.xlsx
+
+Operational Boiler Taihu 15 t/h Daily Report (Local)
+f9db0b0c-6518-4ca7-80dc-f5763521857f
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-12-03   tickets 39003   UTILITY_f9db0b0c_2026-12-03.xlsx
+
+Operational Boiler Daily Report Wuxi 15 TPH
+3538d238-442b-4add-9f9d-ce14aae06ba8
+Downloaded 0 days, skipped 1 day, failed 0 days
+  Skipped: 2026-12-03
+
+Form Pemakaian Bahan bakar Priscolin Taihu 15t/h Boiler
+0a1b0c28-1780-43d9-8c79-46b9ce2a82b1
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-12-03   tickets 13   UTILITY_0a1b0c28_2026-12-03.xlsx
+
+Logbook Pemakaian Chemical Boiler
+232ca732-aae1-49e9-937e-80d3d0f156bd
+Downloaded 1 day, skipped 2 days, failed 0 days
+  2026-12-02   tickets 2   UTILITY_232ca732_2026-12-02.xlsx
+  Skipped: 2026-12-01, 2026-12-03
+
+Monitoring Display Meter Listrik
+cc2e0682-4681-4ef9-a13d-3a51dd786c86
+Downloaded 0 days, skipped 1 day, failed 0 days
+  Skipped: 2026-12-03
+
+Logsheet Batu Bara
+1d5bb87a-74f1-41a5-b692-ad210107a0d6
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-12-03   tickets 1   UTILITY_1d5bb87a_2026-12-03.xlsx
+
+Logsheet Operational Wheel loader Preventive Maintenance Daily Checklist
+8faf8a0f-7938-405b-8caf-c6cb3763c247
+Downloaded 0 days, skipped 35 days, failed 0 days
+  Skipped: 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-09, 2026-11-10, 2026-11-11, 2026-11-12, 2026-11-13, 2026-11-14, 2026-11-15, 2026-11-16, 2026-11-17, 2026-11-18, 2026-11-19, 2026-11-20, 2026-11-21, 2026-11-22, 2026-11-23, 2026-11-24, 2026-11-25, 2026-11-26, 2026-11-27, 2026-11-28, 2026-11-29, 2026-11-30, 2026-12-01, 2026-12-02, 2026-12-03
+
+Operational Wheel Loader Fuel Level & Loader Hour Meter
+f49949cb-4e6d-4958-a7df-9c40e89b90fd
+Downloaded 0 days, skipped 35 days, failed 0 days
+  Skipped: 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-09, 2026-11-10, 2026-11-11, 2026-11-12, 2026-11-13, 2026-11-14, 2026-11-15, 2026-11-16, 2026-11-17, 2026-11-18, 2026-11-19, 2026-11-20, 2026-11-21, 2026-11-22, 2026-11-23, 2026-11-24, 2026-11-25, 2026-11-26, 2026-11-27, 2026-11-28, 2026-11-29, 2026-11-30, 2026-12-01, 2026-12-02, 2026-12-03
+
+Laporan Analisa Air Boiler
+834ce78e-3eed-4f3b-bef4-af84dc50728e
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-12-03   tickets 20   UTILITY_834ce78e_2026-12-03.xlsx
+
+Laporan Analisa Air WTP & WWTP
+767e5297-f861-4a65-ab27-cbb0d07f8253
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-12-03   tickets 12   UTILITY_767e5297_2026-12-03.xlsx
+
+Realization & Verification Cleaning RO
+305c8641-93d0-4c55-9d71-28ee9d7eeee3
+Downloaded 0 days, skipped 18 days, failed 0 days
+  Skipped: 2026-11-16, 2026-11-17, 2026-11-18, 2026-11-19, 2026-11-20, 2026-11-21, 2026-11-22, 2026-11-23, 2026-11-24, 2026-11-25, 2026-11-26, 2026-11-27, 2026-11-28, 2026-11-29, 2026-11-30, 2026-12-01, 2026-12-02, 2026-12-03
+
+WWTP Operational
+0826ff96-b12d-42db-ad59-93bea313e4da
+Downloaded 1 day, skipped 0 days, failed 0 days
+  2026-12-03   tickets 15   UTILITY_0826ff96_2026-12-03.xlsx
+
+---
+Utility Log Sheet reports
+Status: FAILED
+Ran at: 2026-12-04 16:07:47 WIB
+Range: the job stopped before a date range was chosen
+
+The sync did not finish cleanly. The failed reports below were not fully stored.
+
+Result
+- Reports: 13
+- Downloaded: 0 days
+- Skipped (no tickets): 0 days
+- Failed: 1 day
+- Utility days written: 0
+- Readings: 0
+- Material uses: 0
+- Loader runs: 0
+- Checks: 0
+- Jobs: 0
+
+A day is downloaded when Total Ticket is greater than 0.
+Each saved workbook replaces that form’s utility day. Steam on these sheets is not the production-report steam total.
+
+Failed -   fetch failed
+
+---
+Utility Log Sheet reports
+Status: OK
+Ran at: 2026-12-07 08:38:18 WIB
+Range: the job stopped before a date range was chosen
+
+The sync finished. Days with tickets were saved and written to utility days.
+
+Result
+- Reports: 13
+- Downloaded: 28 days
+- Skipped (no tickets): 107 days
+- Failed: 0 days
+- Utility days written: 28
+- Readings: 3683
+- Material uses: 9
+- Loader runs: 0
+- Checks: 0
+- Jobs: 0
+
+A day is downloaded when Total Ticket is greater than 0.
+Each saved workbook replaces that form’s utility day. Steam on these sheets is not the production-report steam total.
+
+Operational Boiler Daily Report Taihu 15 TPH
+2877806f-02dc-4332-8a18-1d515c531001
+Downloaded 4 days, skipped 0 days, failed 0 days
+  2026-12-04   tickets 375   UTILITY_2877806f_2026-12-04.xlsx
+  2026-12-05   tickets 396   UTILITY_2877806f_2026-12-05.xlsx
+  2026-12-06   tickets 215   UTILITY_2877806f_2026-12-06.xlsx
+  2026-12-07   tickets 72   UTILITY_2877806f_2026-12-07.xlsx
+
+Operational Boiler Taihu 15 t/h Daily Report (Local)
+f9db0b0c-6518-4ca7-80dc-f5763521857f
+Downloaded 4 days, skipped 0 days, failed 0 days
+  2026-12-04   tickets 40990   UTILITY_f9db0b0c_2026-12-04.xlsx
+  2026-12-05   tickets 40990   UTILITY_f9db0b0c_2026-12-05.xlsx
+  2026-12-06   tickets 40990   UTILITY_f9db0b0c_2026-12-06.xlsx
+  2026-12-07   tickets 40990   UTILITY_f9db0b0c_2026-12-07.xlsx
+
+Operational Boiler Daily Report Wuxi 15 TPH
+3538d238-442b-4add-9f9d-ce14aae06ba8
+Downloaded 0 days, skipped 1 day, failed 0 days
+  Skipped: 2026-12-07
+
+Form Pemakaian Bahan bakar Priscolin Taihu 15t/h Boiler
+0a1b0c28-1780-43d9-8c79-46b9ce2a82b1
+Downloaded 4 days, skipped 0 days, failed 0 days
+  2026-12-04   tickets 19   UTILITY_0a1b0c28_2026-12-04.xlsx
+  2026-12-05   tickets 15   UTILITY_0a1b0c28_2026-12-05.xlsx
+  2026-12-06   tickets 20   UTILITY_0a1b0c28_2026-12-06.xlsx
+  2026-12-07   tickets 7   UTILITY_0a1b0c28_2026-12-07.xlsx
+
+Logbook Pemakaian Chemical Boiler
+232ca732-aae1-49e9-937e-80d3d0f156bd
+Downloaded 2 days, skipped 3 days, failed 0 days
+  2026-12-03   tickets 3   UTILITY_232ca732_2026-12-03.xlsx
+  2026-12-07   tickets 6   UTILITY_232ca732_2026-12-07.xlsx
+  Skipped: 2026-12-04, 2026-12-05, 2026-12-06
+
+Monitoring Display Meter Listrik
+cc2e0682-4681-4ef9-a13d-3a51dd786c86
+Downloaded 0 days, skipped 1 day, failed 0 days
+  Skipped: 2026-12-07
+
+Logsheet Batu Bara
+1d5bb87a-74f1-41a5-b692-ad210107a0d6
+Downloaded 4 days, skipped 0 days, failed 0 days
+  2026-12-04   tickets 2   UTILITY_1d5bb87a_2026-12-04.xlsx
+  2026-12-05   tickets 2   UTILITY_1d5bb87a_2026-12-05.xlsx
+  2026-12-06   tickets 2   UTILITY_1d5bb87a_2026-12-06.xlsx
+  2026-12-07   tickets 1   UTILITY_1d5bb87a_2026-12-07.xlsx
+
+Logsheet Operational Wheel loader Preventive Maintenance Daily Checklist
+8faf8a0f-7938-405b-8caf-c6cb3763c247
+Downloaded 0 days, skipped 39 days, failed 0 days
+  Skipped: 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-09, 2026-11-10, 2026-11-11, 2026-11-12, 2026-11-13, 2026-11-14, 2026-11-15, 2026-11-16, 2026-11-17, 2026-11-18, 2026-11-19, 2026-11-20, 2026-11-21, 2026-11-22, 2026-11-23, 2026-11-24, 2026-11-25, 2026-11-26, 2026-11-27, 2026-11-28, 2026-11-29, 2026-11-30, 2026-12-01, 2026-12-02, 2026-12-03, 2026-12-04, 2026-12-05, 2026-12-06, 2026-12-07
+
+Operational Wheel Loader Fuel Level & Loader Hour Meter
+f49949cb-4e6d-4958-a7df-9c40e89b90fd
+Downloaded 0 days, skipped 39 days, failed 0 days
+  Skipped: 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-09, 2026-11-10, 2026-11-11, 2026-11-12, 2026-11-13, 2026-11-14, 2026-11-15, 2026-11-16, 2026-11-17, 2026-11-18, 2026-11-19, 2026-11-20, 2026-11-21, 2026-11-22, 2026-11-23, 2026-11-24, 2026-11-25, 2026-11-26, 2026-11-27, 2026-11-28, 2026-11-29, 2026-11-30, 2026-12-01, 2026-12-02, 2026-12-03, 2026-12-04, 2026-12-05, 2026-12-06, 2026-12-07
+
+Laporan Analisa Air Boiler
+834ce78e-3eed-4f3b-bef4-af84dc50728e
+Downloaded 4 days, skipped 0 days, failed 0 days
+  2026-12-04   tickets 20   UTILITY_834ce78e_2026-12-04.xlsx
+  2026-12-05   tickets 20   UTILITY_834ce78e_2026-12-05.xlsx
+  2026-12-06   tickets 20   UTILITY_834ce78e_2026-12-06.xlsx
+  2026-12-07   tickets 10   UTILITY_834ce78e_2026-12-07.xlsx
+
+Laporan Analisa Air WTP & WWTP
+767e5297-f861-4a65-ab27-cbb0d07f8253
+Downloaded 3 days, skipped 1 day, failed 0 days
+  2026-12-04   tickets 12   UTILITY_767e5297_2026-12-04.xlsx
+  2026-12-05   tickets 12   UTILITY_767e5297_2026-12-05.xlsx
+  2026-12-07   tickets 6   UTILITY_767e5297_2026-12-07.xlsx
+  Skipped: 2026-12-06
+
+Realization & Verification Cleaning RO
+305c8641-93d0-4c55-9d71-28ee9d7eeee3
+Downloaded 0 days, skipped 22 days, failed 0 days
+  Skipped: 2026-11-16, 2026-11-17, 2026-11-18, 2026-11-19, 2026-11-20, 2026-11-21, 2026-11-22, 2026-11-23, 2026-11-24, 2026-11-25, 2026-11-26, 2026-11-27, 2026-11-28, 2026-11-29, 2026-11-30, 2026-12-01, 2026-12-02, 2026-12-03, 2026-12-04, 2026-12-05, 2026-12-06, 2026-12-07
+
+WWTP Operational
+0826ff96-b12d-42db-ad59-93bea313e4da
+Downloaded 3 days, skipped 1 day, failed 0 days
+  2026-12-04   tickets 14   UTILITY_0826ff96_2026-12-04.xlsx
+  2026-12-05   tickets 36   UTILITY_0826ff96_2026-12-05.xlsx
+  2026-12-07   tickets 18   UTILITY_0826ff96_2026-12-07.xlsx
+  Skipped: 2026-12-06
+
+---

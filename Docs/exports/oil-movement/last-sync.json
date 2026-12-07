@@ -1,34 +1,37 @@
 {
-  "ranAt": "2026-10-23 08:59:46 WIB",
-  "from": "2026-10-21",
-  "to": "2026-10-23",
+  "ranAt": "2026-12-07 08:33:08 WIB",
+  "from": "2026-12-05",
+  "to": "2026-12-07",
   "downloaded": [
     {
-      "day": "2026-10-22",
-      "tickets": 1,
-      "bytes": 25528,
-      "file": "D:\\Cursor\\Plant Information Dashboard\\Docs\\exports\\oil-movement\\F-TNF-004_2026-10-22.xlsx",
-      "visits": 1
+      "day": "2026-12-05",
+      "tickets": 41,
+      "bytes": 28119,
+      "file": "D:\\Cursor\\Plant Information Dashboard\\Docs\\exports\\oil-movement\\F-TNF-004_2026-12-05.xlsx",
+      "visits": 41
     },
     {
-      "day": "2026-10-23",
-      "tickets": 4,
-      "bytes": 55288,
-      "file": "D:\\Cursor\\Plant Information Dashboard\\Docs\\exports\\oil-movement\\F-TNF-004_2026-10-23.xlsx",
-      "visits": 4
-    }
-  ],
-  "skipped": [
+      "day": "2026-12-06",
+      "tickets": 52,
+      "bytes": 28872,
+      "file": "D:\\Cursor\\Plant Information Dashboard\\Docs\\exports\\oil-movement\\F-TNF-004_2026-12-06.xlsx",
+      "visits": 52
+    },
     {
-      "day": "2026-10-21",
-      "tickets": 0
+      "day": "2026-12-07",
+      "tickets": 43,
+      "bytes": 57895,
+      "file": "D:\\Cursor\\Plant Information Dashboard\\Docs\\exports\\oil-movement\\F-TNF-004_2026-12-07.xlsx",
+      "visits": 43
     }
   ],
+  "skipped": [],
   "failed": [],
   "ingested": {
-    "downloaded": 2,
-    "skipped": 1,
-    "visits": 5
+    "downloaded": 3,
+    "skipped": 0,
+    "visits": 136,
+    "emptyDays": []
   },
   "status": "OK"
 }
