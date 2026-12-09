@@ -1,0 +1,15 @@
+{
+  "settleMinutes": 5,
+  "sources": [
+    {
+      "profile": "Backend/scripts/excel-profiles/palembang.json",
+      "plantId": "REPLACE-with-the-plant-id-of-the-rented-facility",
+      "folder": "\\\\fileserver\\share\\Palembang"
+    },
+    {
+      "profile": "Backend/scripts/excel-profiles/jambi.json",
+      "plantId": "REPLACE-with-the-plant-id-of-the-rented-facility",
+      "folder": "\\\\fileserver\\share\\Jambi"
+    }
+  ]
+}

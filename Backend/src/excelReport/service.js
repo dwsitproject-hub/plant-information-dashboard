@@ -1,12 +1,12 @@
 /**
- * One call for "here is a workbook, load it": read, parse, cross-check, load. Used by the upload route
- * and by the folder task, so both doors behave the same.
+ * One call for "here is a workbook, load it": parse (in an isolated process), cross-check, load.
+ * Used by the upload route. The PC folder task parses on the PC and sends payloads instead.
  */
 import { localDate } from '../tankgauging/rounds.js'
 import { ingestExcelReport } from './ingest.js'
-import { crossCheck, parseDailyReport, parseStockSheet, SheetMismatchError } from './parse.js'
+import { parseWorkbookIsolated } from './isolated.js'
 import { validateProfile } from './profile.js'
-import { readSheets, sha256, sheetsFor } from './readWorkbook.js'
+import { sha256 } from './sheetRows.js'
 
 /** A source row (report_sources) as a validated profile, with the plant from the row's own column. */
 export function profileOfSource(row) {
@@ -35,34 +35,15 @@ export async function loadWorkbook(pool, source, buffer, options) {
   const hash = sha256(buffer)
   const day = today ?? localDate(new Date(), profile.timezone)
 
-  const reject = async (message, problems = []) => {
-    if (apply) await recordRejected(pool, source.id, { fileName, hash, mode, userId, message, problems })
-    return { status: 'rejected', message, problems, sha256: hash }
+  const read = await parseWorkbookIsolated({ buffer, profile, today: day }, options.isolation)
+  if (!read.ok) {
+    if (apply) await recordRejected(pool, source.id, { fileName, hash, mode, userId, message: read.message, problems: read.problems ?? [] })
+    return { status: 'rejected', code: read.code, message: read.message, problems: read.problems ?? [], sha256: hash }
   }
-
-  let sheets
-  try {
-    ;({ sheets } = readSheets(buffer, sheetsFor(profile)))
-  } catch (error) {
-    return reject(error.code === 'not_xlsx' ? 'The file is not an .xlsx workbook.' : `The workbook could not be read: ${error.message}`)
-  }
-  const rows = sheets[profile.sheet]
-  if (!rows) return reject(`The workbook has no sheet named "${profile.sheet}".`)
-
-  let parsed
-  try {
-    parsed = parseStockSheet(rows, profile, { today: day })
-  } catch (error) {
-    if (error instanceof SheetMismatchError) return reject(error.message, error.problems)
-    throw error
-  }
-  const daily = profile.crossCheck.enabled ? parseDailyReport(sheets[profile.crossCheck.sheet] ?? []) : null
-  const check = crossCheck(parsed, daily, profile)
-  parsed.warnings.push(...check.warnings)
 
   const result = await ingestExcelReport(pool, {
-    profile, parsed, daily, mode, today: day, apply, allowRevisions, force, userId,
+    profile, parsed: read.parsed, daily: read.daily, mode, today: day, apply, allowRevisions, force, userId,
     file: { name: fileName, sha256: hash },
   })
-  return { ...result, sha256: hash, today: day, crossCheck: check.checked }
+  return { ...result, sha256: hash, today: day, crossCheck: read.check }
 }

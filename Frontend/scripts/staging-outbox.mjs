@@ -14,6 +14,7 @@ export const stagingScripts = [
   'upsert-qco-day.js',
   'upsert-refinery-quality.mjs',
   'ingest-utility-day.js',
+  'ingest-excel-report-payload.js',
 ]
 
 const fileName = /^\d{8}T\d{9}Z-[a-f0-9]{12}\.json$/

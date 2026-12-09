@@ -1,6 +1,6 @@
 # Excel report ingest: Palembang and Jambi (bulking sites on a 3rd-party plant)
 
-Status (2026-12-09): **Phase 1 and Phase 2 built and verified** (migration, parser, load, CLI, tests, upload API, screen). The folder task (Phase 3) is not built yet. Written after reading both workbooks and the existing sounding, tank-gauging and DataHub code.
+Status (2026-12-09): **Phases 1 to 3 built and verified** (migration, parser, load, CLI, tests, upload API, screen, folder task). What remains is onboarding and rollout. Written after reading both workbooks and the existing sounding, tank-gauging and DataHub code.
 
 ## Decisions
 
@@ -61,6 +61,29 @@ Third source type next to the two we have:
 | LogSheet | Bekasi and the other plants | PC task downloads logsheet days, outbox, staging inbox |
 | Tank gauge (ATG) | Bontang, Tanjung Pura | API poller writes rounds |
 | **Excel report (new)** | **Palembang, Jambi** | **Workbook upload or watched folder, parsed by a mapping profile** |
+
+## What is built (Phase 3)
+
+Setup and operation are in [EXCEL-REPORT-FOLDER-TASK.md](../Guide/EXCEL-REPORT-FOLDER-TASK.md).
+
+| Piece | File |
+| --- | --- |
+| Dependency-free reader core (the xlsx library is passed in, so the PC needs no Backend `node_modules`) | `Backend/src/excelReport/sheetRows.js` |
+| Pure helpers: pick the workbook (newest only, lock and settle wait), mapping fingerprint, payload build and validation | `Backend/src/excelReport/folder.js` |
+| PC task: folder to parsed payload to outbox, state, report | `Frontend/scripts/sync-excel-report.mjs`, wrapper `sync-excel-and-push.mjs`, `install-excel-report-task.ps1`, `excel-report-sources.example.json` |
+| Staging loader (allowlisted in the outbox and in `apply-staging-inbox.sh`) | `Backend/scripts/ingest-excel-report-payload.js`, `Backend/src/excelReport/payloadLoad.js` |
+| Mail report reuses the notifier with a title and report list | `Frontend/scripts/notify-run.mjs` |
+
+Decisions made in Phase 3:
+
+- **The PC parses, staging loads.** The workbook (13 MB) is not sent every day; the payload is about 8 to 15 KB for the loaded range.
+- **Never an older copy.** If the newest workbook is open in Excel or just saved, the run waits instead of reading an older one.
+- **One authority for the mapping at a time.** A payload whose mapping fingerprint differs from the stored mapping is refused with a clear reason.
+- **Unattended runs never overwrite old history.** A change to a value older than the revision window is parked as "needs review" on the screen, and a person confirms it there.
+
+Verified with the two real workbooks, two folders and a throwaway database: lock file and settle wait, an older decoy copy never chosen, payloads queued, unchanged file skipped on the next run, staging load (37 Palembang and 109 Jambi readings), the same payload again, a revised past value parked, a mapping mismatch refused, a damaged payload refused.
+
+Not verified here: the SSH push and the `docker exec` step of `apply-staging-inbox.sh` (they need the staging host), and the Windows task registration itself.
 
 ## What is built (Phase 2)
 

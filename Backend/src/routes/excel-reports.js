@@ -1,6 +1,7 @@
 import express, { Router } from 'express'
 import { pool } from '../db.js'
 import { requireAuth, requirePermission, requireSiteAccess } from '../access.js'
+import { ParseRefused } from '../excelReport/isolated.js'
 import { loadWorkbook } from '../excelReport/service.js'
 import { validateProfile } from '../excelReport/profile.js'
 import { looksLikeXlsx, MAX_WORKBOOK_BYTES } from '../excelReport/readWorkbook.js'
@@ -141,6 +142,8 @@ async function handleUpload(req, res, next, apply) {
     // A rejected workbook is the person's to fix (wrong file, shifted sheet): 422 with the reasons.
     res.status(result.status === 'rejected' ? 422 : 200).json(result)
   } catch (error) {
+    // Too many workbooks being read at once: the person retries, nothing is wrong with their file.
+    if (error instanceof ParseRefused) return res.status(429).json({ error: error.code, message: error.message })
     next(error)
   }
 }
