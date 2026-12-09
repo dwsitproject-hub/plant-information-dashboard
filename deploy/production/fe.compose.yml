@@ -7,19 +7,20 @@
 # this same address, so the domain changes no container.
 #
 # Run through deploy/production/dc.sh fe, which reads from /opt/pid:
-#   .env    PID_SUBNET (from preflight.sh fe), optional PID_WEB_BIND / PID_BACKEND_URL
+#   .env    PID_SUBNET (from preflight.sh fe), optional PID_WEB_BIND / PID_BACKEND_SERVERS
 # THIS HOST IS SHARED: fixed subnet (no default), private-address port, never 80/443.
 name: pid-prod
 
 services:
   pid-web:
     image: pid-web:production
-    container_name: pid-web
+    container_name: ${PID_WEB_CONTAINER:-pid-web}
     restart: unless-stopped
     environment:
       # Filled into the nginx template at start (only these names are substituted; nginx's own
       # $variables are left alone).
-      PID_BACKEND_URL: ${PID_BACKEND_URL:-http://172.28.80.51:3011}
+      # The backend node(s): one `server host:port;` each (guide: two nodes, one per zone).
+      PID_BACKEND_SERVERS: ${PID_BACKEND_SERVERS:-server 172.28.80.51:3011;}
       # Who may report the visitor's address in X-Forwarded-For: this network (the host nginx
       # arrives through its gateway) and the server's own address. Anyone else is the visitor.
       PID_SUBNET: ${PID_SUBNET:?set PID_SUBNET in /opt/pid/.env - run deploy/production/preflight.sh fe}

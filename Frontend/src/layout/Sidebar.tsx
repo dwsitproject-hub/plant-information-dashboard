@@ -1,4 +1,4 @@
-import { ChartColumn, ArrowLeftRight, FlaskConical, Ship, TestTube, Truck, Building2, ChevronLeft, ChevronRight, ClipboardList, Droplet, Droplets, Factory, Filter, Flame, Gauge, Layers, LayoutGrid, MapPin, Mountain, Package, Radio, Scale, Shield, Tractor, Warehouse, Waves } from 'lucide-react'
+import { FileSpreadsheet, ChartColumn, ArrowLeftRight, FlaskConical, Ship, TestTube, Truck, Building2, ChevronLeft, ChevronRight, ClipboardList, Droplet, Droplets, Factory, Filter, Flame, Gauge, Layers, LayoutGrid, MapPin, Mountain, Package, Radio, Scale, Shield, Tractor, Warehouse, Waves } from 'lucide-react'
 import { NavLink } from 'react-router-dom'
 import { useActiveSite } from '../data/ActiveSiteContext.tsx'
 import { useAuth } from '../data/AuthContext.tsx'
@@ -159,6 +159,12 @@ export function Sidebar({
             </NavLink>
           </div>
             </>
+          ) : null}
+          {hasSites && can('excel-reports', 'view') ? (
+            <NavLink to="/data-load/excel-reports" title={t.excelReports} className={({ isActive }) => (isActive ? 'active' : undefined)}>
+              <FileSpreadsheet className="sidebar-nav__icon" size={16} aria-hidden="true" />
+              <span className="sidebar-nav__label">{t.excelReports}</span>
+            </NavLink>
           ) : null}
           {hasSites && can('master-companies', 'view') ? (
             <>

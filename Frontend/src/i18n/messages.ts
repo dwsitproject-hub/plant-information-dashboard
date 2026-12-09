@@ -506,6 +506,7 @@ export interface Messages {
   signingIn: string
   administration: string
   adminMenuTitle: string
+  excelReports: string
   adminIntro: string
   userManagement: string
   userManagementBlurb: string
@@ -1388,6 +1389,7 @@ export const MESSAGES: Record<Locale, Messages> = {
     signingIn: 'Signing in…',
     administration: 'Administration',
     adminMenuTitle: 'Administration',
+    excelReports: 'Excel report load',
     adminIntro: 'Manage who can sign in, which sites they see, and what each role may do.',
     userManagement: 'User Management',
     userManagementBlurb: 'Create users, assign roles, and assign sites.',
@@ -2268,6 +2270,7 @@ export const MESSAGES: Record<Locale, Messages> = {
     signingIn: 'Masuk…',
     administration: 'Administrasi',
     adminMenuTitle: 'Administrasi',
+    excelReports: 'Muat laporan Excel',
     adminIntro: 'Kelola siapa yang dapat masuk, site yang mereka lihat, dan apa yang boleh dilakukan setiap peran.',
     userManagement: 'Manajemen Pengguna',
     userManagementBlurb: 'Buat pengguna, tetapkan peran, dan tetapkan site.',

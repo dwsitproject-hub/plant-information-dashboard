@@ -82,7 +82,7 @@ function pushText(push) {
   return `${lines.join('\n')}\n`
 }
 
-function messageBody(download, push) {
+function messageBody(download, push, reports) {
   return [
     'Download',
     reportText(download).trimEnd(),
@@ -91,8 +91,7 @@ function messageBody(download, push) {
     pushText(push).trimEnd(),
     '',
     'Reports on this PC',
-    'Docs/exports/logsheet-sync/sync-report.txt',
-    'Docs/exports/staging-outbox/push-report.txt',
+    ...reports,
     '',
   ].join('\n')
 }
@@ -103,7 +102,9 @@ function remember(line) {
   console.log(line)
 }
 
-export async function notifyRun(download, push) {
+export async function notifyRun(download, push, options = {}) {
+  const title = options.title ?? 'Plant logsheet sync'
+  const reports = options.reports ?? ['Docs/exports/logsheet-sync/sync-report.txt', 'Docs/exports/staging-outbox/push-report.txt']
   const settings = mailSettings()
   const overall = download.status === 'OK' && push.status === 'OK' ? 'OK' : 'FAILED'
   if (!settings.host || !settings.from || settings.to.length === 0) {
@@ -122,8 +123,8 @@ export async function notifyRun(download, push) {
     await transport.sendMail({
       from: settings.from,
       to: settings.to,
-      subject: `Plant logsheet sync ${overall}`,
-      text: messageBody(download, push),
+      subject: `${title} ${overall}`,
+      text: messageBody(download, push, reports),
     })
   } catch (error) {
     const reason = error instanceof Error ? error.message : String(error)

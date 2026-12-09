@@ -22,6 +22,7 @@ scripts=(
   upsert-qco-day.js
   upsert-refinery-quality.mjs
   ingest-utility-day.js
+  ingest-excel-report-payload.js
 )
 
 shopt -s nullglob

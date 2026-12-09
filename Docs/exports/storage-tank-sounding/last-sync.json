@@ -1,37 +1,36 @@
 {
-  "ranAt": "2026-10-23 08:59:42 WIB",
-  "from": "2026-10-21",
-  "to": "2026-10-23",
+  "ranAt": "2026-12-07 08:33:00 WIB",
+  "from": "2026-12-05",
+  "to": "2026-12-07",
   "downloaded": [
     {
-      "day": "2026-10-21",
+      "day": "2026-12-05",
       "tickets": 27,
-      "bytes": 55898,
-      "file": "D:\\Cursor\\Plant Information Dashboard\\Docs\\exports\\storage-tank-sounding\\F-TNF-003_2026-10-21.xlsx",
+      "bytes": 55888,
+      "file": "D:\\Cursor\\Plant Information Dashboard\\Docs\\exports\\storage-tank-sounding\\F-TNF-003_2026-12-05.xlsx",
       "tanks": 27
     },
     {
-      "day": "2026-10-22",
+      "day": "2026-12-06",
       "tickets": 27,
-      "bytes": 55868,
-      "file": "D:\\Cursor\\Plant Information Dashboard\\Docs\\exports\\storage-tank-sounding\\F-TNF-003_2026-10-22.xlsx",
-      "tanks": 27
-    },
-    {
-      "day": "2026-10-23",
-      "tickets": 27,
-      "bytes": 55855,
-      "file": "D:\\Cursor\\Plant Information Dashboard\\Docs\\exports\\storage-tank-sounding\\F-TNF-003_2026-10-23.xlsx",
+      "bytes": 55894,
+      "file": "D:\\Cursor\\Plant Information Dashboard\\Docs\\exports\\storage-tank-sounding\\F-TNF-003_2026-12-06.xlsx",
       "tanks": 27
     }
   ],
-  "skipped": [],
+  "skipped": [
+    {
+      "day": "2026-12-07",
+      "tickets": 0
+    }
+  ],
   "failed": [],
   "ingested": {
-    "downloaded": 3,
-    "skipped": 0,
-    "soundings": 81,
-    "unknownTanks": []
+    "downloaded": 2,
+    "skipped": 1,
+    "soundings": 54,
+    "unknownTanks": [],
+    "duplicateRows": []
   },
   "status": "OK"
 }

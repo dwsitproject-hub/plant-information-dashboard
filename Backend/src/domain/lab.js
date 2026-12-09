@@ -6,6 +6,9 @@
 export const LAB_LABEL = {
   'lab.ffa': ['FFA', 'FFA', '%'],
   'lab.moisture': ['MI', 'M&I', '%'],
+  // Moisture and impurities as one figure, reported by bulking sites that read a workbook.
+  // The screens' M&I column reads the code MI, so this shows there. A site reports one or the other.
+  'lab.mi': ['MI', 'M&I', '%'],
   'lab.color_r': ['COLOR_R', 'R', ''],
   'lab.color_y': ['COLOR_Y', 'Y', ''],
   'lab.iv': ['IV', 'IV', ''],

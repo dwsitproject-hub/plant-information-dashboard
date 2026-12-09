@@ -1,6 +1,19 @@
 # PID web container, PRODUCTION (fe.compose.yml mounts this as /etc/nginx/templates/default.conf.template;
-# the nginx image fills ${PID_BACKEND_URL}, ${PID_SUBNET} and ${PID_FE_HOST_IP} at start).
-# Serves the built pages and proxies /api and /auth to the API on the backend server.
+# the nginx image fills in the PID_BACKEND_SERVERS, PID_SUBNET and PID_FE_HOST_IP variables at start).
+# Serves the built pages and proxies /api and /auth to the API on the backend server(s).
+
+# One `server host:port;` entry per backend node, e.g. in /opt/pid/.env
+#   PID_BACKEND_SERVERS=server 172.28.80.51:3011; server 172.28.96.51:3011;
+# or the internal ALB listener's two zone addresses. nginx spreads requests over them and, when one does not
+# answer (connection error, timeout, 502/503), sends the request to the other. Only requests that are safe to
+# repeat are retried: a POST that already reached a node is not sent again (nginx's default).
+upstream pid_backend {
+    ${PID_BACKEND_SERVERS}
+    # Idle connections to the backend are closed after 10 s, before the ALB's 75 s idle timeout, so a request
+    # is never written to a connection the other side has already closed.
+    keepalive 16;
+    keepalive_timeout 10s;
+}
 
 server {
     listen 80;
@@ -38,8 +51,16 @@ server {
     }
 
     location /api/ {
-        proxy_pass ${PID_BACKEND_URL};
+        # A site workbook is posted as the request body (Excel report ingest). The API keeps its own 100 kb limit for JSON.
+        client_max_body_size 64m;
+        proxy_pass http://pid_backend;
         proxy_http_version 1.1;
+        proxy_set_header Connection "";
+        # A stopped node does not refuse the connection, it just never answers: without this cap nginx waits
+        # 60 s on it before trying the other node. 2 s, then the other node takes the request.
+        proxy_connect_timeout 2s;
+        proxy_next_upstream error timeout http_502 http_503;
+        proxy_next_upstream_tries 2;
         proxy_set_header Host $host;
         proxy_set_header X-Real-IP $remote_addr;
         # One value: the visitor (after the real-IP rule above). The API trusts only this server.
@@ -49,8 +70,14 @@ server {
     }
 
     location /auth/ {
-        proxy_pass ${PID_BACKEND_URL};
+        proxy_pass http://pid_backend;
         proxy_http_version 1.1;
+        proxy_set_header Connection "";
+        # A stopped node does not refuse the connection, it just never answers: without this cap nginx waits
+        # 60 s on it before trying the other node. 2 s, then the other node takes the request.
+        proxy_connect_timeout 2s;
+        proxy_next_upstream error timeout http_502 http_503;
+        proxy_next_upstream_tries 2;
         proxy_set_header Host $host;
         proxy_set_header X-Real-IP $remote_addr;
         proxy_set_header X-Forwarded-For $remote_addr;

@@ -22,6 +22,7 @@ export const PAGE_KEYS = [
   'admin-users',
   'admin-roles',
   'admin-datahub',
+  'excel-reports',
 ]
 
 /** The modules a site can switch on. Master data and Administration are not site modules. */

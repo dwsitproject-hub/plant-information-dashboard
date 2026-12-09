@@ -13,6 +13,7 @@
  */
 import dotenv from 'dotenv'
 import pg from 'pg'
+import { pgPoolConfig } from '../src/pgConfig.js'
 
 dotenv.config()
 
@@ -55,7 +56,7 @@ async function findOrphans(db) {
   return bad
 }
 
-const pool = new pg.Pool({ connectionString: process.env.DATABASE_URL })
+const pool = new pg.Pool(pgPoolConfig())
 const client = await pool.connect()
 
 try {

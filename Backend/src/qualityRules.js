@@ -10,6 +10,7 @@
 export const SPEC_PARAMETERS = [
   { code: 'lab.ffa', lab: 'FFA', field: 'ffa', label: 'FFA', unit: '%' },
   { code: 'lab.moisture', lab: 'MI', field: 'moisture', label: 'M&I', unit: '%' },
+  { code: 'lab.mi', lab: 'MNI', field: 'moistureImpurities', label: 'Moisture & impurities', unit: '%' },
   { code: 'lab.color_r', lab: 'COLOR_R', field: 'colorR', label: 'Colour R (Lovibond)', unit: '' },
   { code: 'lab.color_y', lab: 'COLOR_Y', field: 'colorY', label: 'Colour Y (Lovibond)', unit: '' },
   { code: 'lab.iv', lab: 'IV', field: 'iv', label: 'IV', unit: '' },

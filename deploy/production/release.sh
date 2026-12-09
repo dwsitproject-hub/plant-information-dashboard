@@ -51,7 +51,7 @@ echo "Releasing $TAG ($SHA: $(git -C "$SRC" log -1 --format=%s | cut -c1-70))"
 
 # ── build, keeping the running image for a rollback ──
 if [ "$ROLE" = be ]; then
-  IMAGE=pid-api; CONTAINER=pid-api
+  IMAGE=pid-api; CONTAINER=$(grep -sE '^PID_API_CONTAINER=' "$RUN/.env" | cut -d= -f2); CONTAINER="${CONTAINER:-pid-api}"
   docker image inspect "$IMAGE:production" >/dev/null 2>&1 && docker tag "$IMAGE:production" "$IMAGE:prev"
   docker build -t "$IMAGE:production" "$SRC/Backend"
   if [ "$MIGRATE" = 1 ]; then
@@ -61,7 +61,7 @@ if [ "$ROLE" = be ]; then
     $DC run --rm --no-deps pid-api npm run migrate
   fi
 else
-  IMAGE=pid-web; CONTAINER=pid-web
+  IMAGE=pid-web; CONTAINER=$(grep -sE '^PID_WEB_CONTAINER=' "$RUN/.env" | cut -d= -f2); CONTAINER="${CONTAINER:-pid-web}"
   docker image inspect "$IMAGE:production" >/dev/null 2>&1 && docker tag "$IMAGE:production" "$IMAGE:prev"
   docker build --build-arg VITE_DATA_SOURCE=api --build-arg VITE_API_URL=/api/v1 --build-arg "VITE_GIT_SHA=$SHA" \
     -t "$IMAGE:production" "$SRC/Frontend"

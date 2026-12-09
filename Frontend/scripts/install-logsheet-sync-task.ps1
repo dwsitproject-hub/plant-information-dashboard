@@ -7,7 +7,8 @@ $ErrorActionPreference = 'Stop'
 $frontend = Split-Path -Parent $PSScriptRoot
 $script = Join-Path $PSScriptRoot 'sync-and-push-staging.mjs'
 $node = (Get-Command node -ErrorAction Stop).Source
-$at = if ($args.Count -gt 0) { $args[0] } else { '16:00' }
+# Pass one or more times, e.g. .install-logsheet-sync-task.ps1 12:00 16:00
+$times = if ($args.Count -gt 0) { $args } else { @('16:00') }
 
 $replaced = @(
   'Plant Dashboard utility sync',
@@ -26,7 +27,7 @@ foreach ($name in $replaced) {
 }
 
 $action = New-ScheduledTaskAction -Execute $node -Argument "`"$script`"" -WorkingDirectory $frontend
-$trigger = New-ScheduledTaskTrigger -Daily -At $at
+$triggers = foreach ($t in $times) { New-ScheduledTaskTrigger -Daily -At $t }
 $settings = New-ScheduledTaskSettingsSet `
   -StartWhenAvailable `
   -DontStopOnIdleEnd `
@@ -36,10 +37,10 @@ Register-ScheduledTask `
   -TaskName 'Plant Dashboard logsheet sync' `
   -Description 'Download every logsheet form through today, store it locally, then send the new days to staging.' `
   -Action $action `
-  -Trigger $trigger `
+  -Trigger $triggers `
   -Settings $settings `
   -Force | Out-Null
 
-Write-Output "Registered 'Plant Dashboard logsheet sync' daily at $at"
+Write-Output "Registered 'Plant Dashboard logsheet sync' daily at $($times -join ', ')"
 Write-Output "Node: $node"
 Write-Output "Script: $script"

@@ -85,10 +85,10 @@ Sign in as an Administrator.
 
 ```bash
 cd Backend
-node scripts/export-gauge-data.js --sites=bontang,tanjung-pura --out=backups/gauge-data-bontang-tj-pura.json
+node scripts/export-gauge-data.js --sites=bontang,tanjung-pura --also-sites=bekasi --out=backups/gauge-data-bontang-tj-pura.json
 ```
 
-It prints the row counts (about 105 tanks, 150 samples). The file holds no passwords and no user ids, and it is ignored by git. Send it to the API host:
+It prints the row counts (about 105 tanks, 150 samples, 2 companies and 3 sites). The file also carries the **companies and sites** with their DataHub codes, so a staging that only has Bekasi gets Bontang and Tanjung Pura created, and Bekasi gets its DataHub code and name. A site that already has a DataHub code is left alone. The file holds no passwords and no user ids, and it is ignored by git. Send it to the API host:
 
 ```bash
 scp Backend/backups/gauge-data-bontang-tj-pura.json root@172.28.92.57:/opt/plant-information-dashboard/Backend/backups/
@@ -99,6 +99,7 @@ scp Backend/backups/gauge-data-bontang-tj-pura.json root@172.28.92.57:/opt/plant
 ```bash
 cd /opt/plant-information-dashboard
 mkdir -p Backend/backups
+docker compose --env-file Backend/.env -f docker-compose.backend-api-only.yml exec -T pid-api mkdir -p /app/backups
 docker compose --env-file Backend/.env -f docker-compose.backend-api-only.yml cp Backend/backups/gauge-data-bontang-tj-pura.json pid-api:/app/backups/gauge-data-bontang-tj-pura.json
 docker compose --env-file Backend/.env -f docker-compose.backend-api-only.yml exec -T pid-api   node scripts/import-gauge-data.js backups/gauge-data-bontang-tj-pura.json
 ```

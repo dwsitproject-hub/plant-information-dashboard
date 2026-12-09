@@ -30,6 +30,7 @@ const CommoditiesPage = page(() => import('./features/master/masterPages.tsx'), 
 const TankFarmPage = page(() => import('./features/master/masterPages.tsx'), 'TankFarmPage')
 const CompaniesPage = page(() => import('./features/master/OrgPages.tsx'), 'CompaniesPage')
 const SitesPage = page(() => import('./features/master/OrgPages.tsx'), 'SitesPage')
+const ExcelReportsPage = page(() => import('./features/excel-reports/ExcelReportsPage.tsx'), 'ExcelReportsPage')
 const TankGaugingPage = page(() => import('./features/master/TankGaugingPage.tsx'), 'TankGaugingPage')
 const MasterMenuPage = page(() => import('./features/master/MasterMenuPage.tsx'), 'MasterMenuPage')
 const CommoditiesCalibrationPage = page(() => import('./features/master/CommoditiesCalibrationPage.tsx'), 'CommoditiesCalibrationPage')
@@ -133,6 +134,9 @@ export default function App() {
                           <Route path="master/tank-gauging" element={<TankGaugingPage />} />
                           <Route path="master/tank-farm/:tankId" element={<TankCalibrationPage />} />
                         </Route>
+                      </Route>
+                      <Route element={<PageGate page="excel-reports" />}>
+                        <Route path="data-load/excel-reports" element={<ExcelReportsPage />} />
                       </Route>
                       <Route path="admin" element={<AdminMenuPage />} />
                       <Route element={<PageGate page="admin-users" />}>

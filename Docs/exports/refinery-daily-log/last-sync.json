@@ -1,26 +1,26 @@
 {
-  "ranAt": "2026-10-23 08:59:51 WIB",
-  "from": "2026-10-21",
-  "to": "2026-10-23",
+  "ranAt": "2026-12-07 08:33:15 WIB",
+  "from": "2026-12-05",
+  "to": "2026-12-07",
   "downloaded": [
     {
-      "day": "2026-10-21",
-      "tickets": 1,
-      "bytes": 27614,
-      "file": "D:\\Cursor\\Plant Information Dashboard\\Docs\\exports\\refinery-daily-log\\F-RFA-004A_2026-10-21.xlsx",
+      "day": "2026-12-05",
+      "tickets": 9,
+      "bytes": 29044,
+      "file": "D:\\Cursor\\Plant Information Dashboard\\Docs\\exports\\refinery-daily-log\\F-RFA-004A_2026-12-05.xlsx",
       "processUnit": "refinery150"
     },
     {
-      "day": "2026-10-22",
-      "tickets": 2,
-      "bytes": 27722,
-      "file": "D:\\Cursor\\Plant Information Dashboard\\Docs\\exports\\refinery-daily-log\\F-RFA-004A_2026-10-22.xlsx",
+      "day": "2026-12-06",
+      "tickets": 23,
+      "bytes": 29993,
+      "file": "D:\\Cursor\\Plant Information Dashboard\\Docs\\exports\\refinery-daily-log\\F-RFA-004A_2026-12-06.xlsx",
       "processUnit": "refinery150"
     }
   ],
   "skipped": [
     {
-      "day": "2026-10-23",
+      "day": "2026-12-07",
       "tickets": 0
     }
   ],
@@ -30,10 +30,10 @@
     "downloaded": 2,
     "skipped": 1,
     "days": 2,
-    "flows": 8,
-    "materials": 4,
-    "utilities": 4,
-    "remarks": 0,
+    "flows": 49,
+    "materials": 20,
+    "utilities": 30,
+    "remarks": 10,
     "unknownUnits": []
   },
   "status": "OK"

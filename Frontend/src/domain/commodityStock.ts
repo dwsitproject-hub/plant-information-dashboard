@@ -91,7 +91,8 @@ function isGauged(tank: Pick<TankLive, 'readingKind'>): boolean {
 
 export function stockGroupFor(tank: Pick<TankLive, 'tankId' | 'productName' | 'readingKind' | 'stockGroup'>): StockGroup | null {
   if (isGauged(tank)) return tank.stockGroup ?? null
-  return REPORT_TANKS[tank.tankId] ?? stockGroupOf(tank.productName)
+  // A tank reported by workbook carries its own group, so a tank code that is also on the Bontang report list cannot cross over.
+  return tank.stockGroup ?? REPORT_TANKS[tank.tankId] ?? stockGroupOf(tank.productName)
 }
 
 /**

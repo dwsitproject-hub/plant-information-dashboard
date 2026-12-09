@@ -72,3 +72,1167 @@ Skipped because Total Ticket was 0
 2026-10-23   tickets 0
 
 ---
+Fractionation daily log (F/RFA-004(B))
+Status: OK
+Ran at: 2026-10-23 16:31:33 WIB
+Range: 2026-10-23 through 2026-10-23 (1 day)
+Source: https://logsheet-builder.gamasap.com/report/index/476fba4b-8ee8-4e3b-8fb1-627da45a47d3
+
+The sync finished. No sheet in this range had tickets, so nothing was saved.
+
+Result
+- Downloaded: 0 days
+- Skipped (no tickets): 1 day
+- Failed: 0 days
+- Production days written: 0
+- Flows: 0
+- Materials: 0
+- Utilities: 0
+- Remarks: 0
+
+A day is downloaded when Total Ticket is greater than 0.
+Each downloaded day replaces that process unit’s production day. This job does not rewrite the local dashboard JSON.
+
+Skipped because Total Ticket was 0
+2026-10-23   tickets 0
+
+---
+Fractionation daily log (F/RFA-004(B))
+Status: OK
+Ran at: 2026-10-26 08:24:17 WIB
+Range: 2026-10-26 through 2026-10-26 (1 day)
+Source: https://logsheet-builder.gamasap.com/report/index/476fba4b-8ee8-4e3b-8fb1-627da45a47d3
+
+The sync finished. No sheet in this range had tickets, so nothing was saved.
+
+Result
+- Downloaded: 0 days
+- Skipped (no tickets): 1 day
+- Failed: 0 days
+- Production days written: 0
+- Flows: 0
+- Materials: 0
+- Utilities: 0
+- Remarks: 0
+
+A day is downloaded when Total Ticket is greater than 0.
+Each downloaded day replaces that process unit’s production day. This job does not rewrite the local dashboard JSON.
+
+Skipped because Total Ticket was 0
+2026-10-26   tickets 0
+
+---
+Fractionation daily log (F/RFA-004(B))
+Status: OK
+Ran at: 2026-10-26 16:00:38 WIB
+Range: 2026-10-26 through 2026-10-26 (1 day)
+Source: https://logsheet-builder.gamasap.com/report/index/476fba4b-8ee8-4e3b-8fb1-627da45a47d3
+
+The sync finished. Days with tickets were saved and written to production days.
+
+Result
+- Downloaded: 1 day
+- Skipped (no tickets): 0 days
+- Failed: 0 days
+- Production days written: 1
+- Flows: 1
+- Materials: 0
+- Utilities: 0
+- Remarks: 1
+
+A day is downloaded when Total Ticket is greater than 0.
+Each downloaded day replaces that process unit’s production day. This job does not rewrite the local dashboard JSON.
+
+Downloaded
+Date         Tickets  Unit          Workbook
+2026-10-26   1        fractionation500  F-RFA-004B_2026-10-26.xlsx
+
+---
+Fractionation daily log (F/RFA-004(B))
+Status: OK
+Ran at: 2026-10-27 12:37:10 WIB
+Range: 2026-10-27 through 2026-10-27 (1 day)
+Source: https://logsheet-builder.gamasap.com/report/index/476fba4b-8ee8-4e3b-8fb1-627da45a47d3
+
+The sync finished. No sheet in this range had tickets, so nothing was saved.
+
+Result
+- Downloaded: 0 days
+- Skipped (no tickets): 1 day
+- Failed: 0 days
+- Production days written: 0
+- Flows: 0
+- Materials: 0
+- Utilities: 0
+- Remarks: 0
+
+A day is downloaded when Total Ticket is greater than 0.
+Each downloaded day replaces that process unit’s production day. This job does not rewrite the local dashboard JSON.
+
+Skipped because Total Ticket was 0
+2026-10-27   tickets 0
+
+---
+Fractionation daily log (F/RFA-004(B))
+Status: OK
+Ran at: 2026-10-27 16:10:29 WIB
+Range: 2026-10-27 through 2026-10-27 (1 day)
+Source: https://logsheet-builder.gamasap.com/report/index/476fba4b-8ee8-4e3b-8fb1-627da45a47d3
+
+The sync finished. No sheet in this range had tickets, so nothing was saved.
+
+Result
+- Downloaded: 0 days
+- Skipped (no tickets): 1 day
+- Failed: 0 days
+- Production days written: 0
+- Flows: 0
+- Materials: 0
+- Utilities: 0
+- Remarks: 0
+
+A day is downloaded when Total Ticket is greater than 0.
+Each downloaded day replaces that process unit’s production day. This job does not rewrite the local dashboard JSON.
+
+Skipped because Total Ticket was 0
+2026-10-27   tickets 0
+
+---
+Fractionation daily log (F/RFA-004(B))
+Status: OK
+Ran at: 2026-10-28 16:17:14 WIB
+Range: 2026-10-27 through 2026-10-28 (2 days)
+Source: https://logsheet-builder.gamasap.com/report/index/476fba4b-8ee8-4e3b-8fb1-627da45a47d3
+
+The sync finished. No sheet in this range had tickets, so nothing was saved.
+
+Result
+- Downloaded: 0 days
+- Skipped (no tickets): 2 days
+- Failed: 0 days
+- Production days written: 0
+- Flows: 0
+- Materials: 0
+- Utilities: 0
+- Remarks: 0
+
+A day is downloaded when Total Ticket is greater than 0.
+Each downloaded day replaces that process unit’s production day. This job does not rewrite the local dashboard JSON.
+
+Skipped because Total Ticket was 0
+2026-10-27   tickets 0
+2026-10-28   tickets 0
+
+---
+Fractionation daily log (F/RFA-004(B))
+Status: OK
+Ran at: 2026-10-29 10:26:07 WIB
+Range: 2026-10-27 through 2026-10-29 (3 days)
+Source: https://logsheet-builder.gamasap.com/report/index/476fba4b-8ee8-4e3b-8fb1-627da45a47d3
+
+The sync finished. No sheet in this range had tickets, so nothing was saved.
+
+Result
+- Downloaded: 0 days
+- Skipped (no tickets): 3 days
+- Failed: 0 days
+- Production days written: 0
+- Flows: 0
+- Materials: 0
+- Utilities: 0
+- Remarks: 0
+
+A day is downloaded when Total Ticket is greater than 0.
+Each downloaded day replaces that process unit’s production day. This job does not rewrite the local dashboard JSON.
+
+Skipped because Total Ticket was 0
+2026-10-27   tickets 0
+2026-10-28   tickets 0
+2026-10-29   tickets 0
+
+---
+Fractionation daily log (F/RFA-004(B))
+Status: OK
+Ran at: 2026-10-29 10:47:48 WIB
+Range: 2026-10-27 through 2026-10-29 (3 days)
+Source: https://logsheet-builder.gamasap.com/report/index/476fba4b-8ee8-4e3b-8fb1-627da45a47d3
+
+The sync finished. No sheet in this range had tickets, so nothing was saved.
+
+Result
+- Downloaded: 0 days
+- Skipped (no tickets): 3 days
+- Failed: 0 days
+- Production days written: 0
+- Flows: 0
+- Materials: 0
+- Utilities: 0
+- Remarks: 0
+
+A day is downloaded when Total Ticket is greater than 0.
+Each downloaded day replaces that process unit’s production day. This job does not rewrite the local dashboard JSON.
+
+Skipped because Total Ticket was 0
+2026-10-27   tickets 0
+2026-10-28   tickets 0
+2026-10-29   tickets 0
+
+---
+Fractionation daily log (F/RFA-004(B))
+Status: OK
+Ran at: 2026-10-29 16:33:49 WIB
+Range: 2026-10-27 through 2026-10-29 (3 days)
+Source: https://logsheet-builder.gamasap.com/report/index/476fba4b-8ee8-4e3b-8fb1-627da45a47d3
+
+The sync finished. No sheet in this range had tickets, so nothing was saved.
+
+Result
+- Downloaded: 0 days
+- Skipped (no tickets): 3 days
+- Failed: 0 days
+- Production days written: 0
+- Flows: 0
+- Materials: 0
+- Utilities: 0
+- Remarks: 0
+
+A day is downloaded when Total Ticket is greater than 0.
+Each downloaded day replaces that process unit’s production day. This job does not rewrite the local dashboard JSON.
+
+Skipped because Total Ticket was 0
+2026-10-27   tickets 0
+2026-10-28   tickets 0
+2026-10-29   tickets 0
+
+---
+Fractionation daily log (F/RFA-004(B))
+Status: OK
+Ran at: 2026-10-30 16:00:44 WIB
+Range: 2026-10-27 through 2026-10-30 (4 days)
+Source: https://logsheet-builder.gamasap.com/report/index/476fba4b-8ee8-4e3b-8fb1-627da45a47d3
+
+The sync finished. No sheet in this range had tickets, so nothing was saved.
+
+Result
+- Downloaded: 0 days
+- Skipped (no tickets): 4 days
+- Failed: 0 days
+- Production days written: 0
+- Flows: 0
+- Materials: 0
+- Utilities: 0
+- Remarks: 0
+
+A day is downloaded when Total Ticket is greater than 0.
+Each downloaded day replaces that process unit’s production day. This job does not rewrite the local dashboard JSON.
+
+Skipped because Total Ticket was 0
+2026-10-27   tickets 0
+2026-10-28   tickets 0
+2026-10-29   tickets 0
+2026-10-30   tickets 0
+
+---
+Fractionation daily log (F/RFA-004(B))
+Status: OK
+Ran at: 2026-11-02 16:00:32 WIB
+Range: 2026-10-27 through 2026-11-02 (7 days)
+Source: https://logsheet-builder.gamasap.com/report/index/476fba4b-8ee8-4e3b-8fb1-627da45a47d3
+
+The sync finished. Days with tickets were saved and written to production days.
+
+Result
+- Downloaded: 1 day
+- Skipped (no tickets): 6 days
+- Failed: 0 days
+- Production days written: 1
+- Flows: 2
+- Materials: 0
+- Utilities: 0
+- Remarks: 1
+
+A day is downloaded when Total Ticket is greater than 0.
+Each downloaded day replaces that process unit’s production day. This job does not rewrite the local dashboard JSON.
+
+Downloaded
+Date         Tickets  Unit          Workbook
+2026-10-31   1        fractionation400  F-RFA-004B_2026-10-31.xlsx
+
+Skipped because Total Ticket was 0
+2026-10-27   tickets 0
+2026-10-28   tickets 0
+2026-10-29   tickets 0
+2026-10-30   tickets 0
+2026-11-01   tickets 0
+2026-11-02   tickets 0
+
+---
+Fractionation daily log (F/RFA-004(B))
+Status: OK
+Ran at: 2026-11-03 16:47:33 WIB
+Range: 2026-11-01 through 2026-11-03 (3 days)
+Source: https://logsheet-builder.gamasap.com/report/index/476fba4b-8ee8-4e3b-8fb1-627da45a47d3
+
+The sync finished. No sheet in this range had tickets, so nothing was saved.
+
+Result
+- Downloaded: 0 days
+- Skipped (no tickets): 3 days
+- Failed: 0 days
+- Production days written: 0
+- Flows: 0
+- Materials: 0
+- Utilities: 0
+- Remarks: 0
+
+A day is downloaded when Total Ticket is greater than 0.
+Each downloaded day replaces that process unit’s production day. This job does not rewrite the local dashboard JSON.
+
+Skipped because Total Ticket was 0
+2026-11-01   tickets 0
+2026-11-02   tickets 0
+2026-11-03   tickets 0
+
+---
+Fractionation daily log (F/RFA-004(B))
+Status: OK
+Ran at: 2026-11-04 16:00:54 WIB
+Range: 2026-11-01 through 2026-11-04 (4 days)
+Source: https://logsheet-builder.gamasap.com/report/index/476fba4b-8ee8-4e3b-8fb1-627da45a47d3
+
+The sync finished. No sheet in this range had tickets, so nothing was saved.
+
+Result
+- Downloaded: 0 days
+- Skipped (no tickets): 4 days
+- Failed: 0 days
+- Production days written: 0
+- Flows: 0
+- Materials: 0
+- Utilities: 0
+- Remarks: 0
+
+A day is downloaded when Total Ticket is greater than 0.
+Each downloaded day replaces that process unit’s production day. This job does not rewrite the local dashboard JSON.
+
+Skipped because Total Ticket was 0
+2026-11-01   tickets 0
+2026-11-02   tickets 0
+2026-11-03   tickets 0
+2026-11-04   tickets 0
+
+---
+Fractionation daily log (F/RFA-004(B))
+Status: OK
+Ran at: 2026-11-05 16:00:42 WIB
+Range: 2026-11-01 through 2026-11-05 (5 days)
+Source: https://logsheet-builder.gamasap.com/report/index/476fba4b-8ee8-4e3b-8fb1-627da45a47d3
+
+The sync finished. No sheet in this range had tickets, so nothing was saved.
+
+Result
+- Downloaded: 0 days
+- Skipped (no tickets): 5 days
+- Failed: 0 days
+- Production days written: 0
+- Flows: 0
+- Materials: 0
+- Utilities: 0
+- Remarks: 0
+
+A day is downloaded when Total Ticket is greater than 0.
+Each downloaded day replaces that process unit’s production day. This job does not rewrite the local dashboard JSON.
+
+Skipped because Total Ticket was 0
+2026-11-01   tickets 0
+2026-11-02   tickets 0
+2026-11-03   tickets 0
+2026-11-04   tickets 0
+2026-11-05   tickets 0
+
+---
+Fractionation daily log (F/RFA-004(B))
+Status: FAILED
+Ran at: 2026-11-06 16:01:01 WIB
+Range: the job stopped before a date range was chosen
+Source: https://logsheet-builder.gamasap.com/report/index/476fba4b-8ee8-4e3b-8fb1-627da45a47d3
+
+The sync did not finish cleanly. The failed days below were not stored.
+
+Result
+- Downloaded: 0 days
+- Skipped (no tickets): 0 days
+- Failed: 1 day
+- Production days written: 0
+- Flows: 0
+- Materials: 0
+- Utilities: 0
+- Remarks: 0
+
+A day is downloaded when Total Ticket is greater than 0.
+Each downloaded day replaces that process unit’s production day. This job does not rewrite the local dashboard JSON.
+
+Failed
+-   fetch failed
+
+---
+Fractionation daily log (F/RFA-004(B))
+Status: OK
+Ran at: 2026-11-09 08:21:47 WIB
+Range: 2026-11-01 through 2026-11-09 (9 days)
+Source: https://logsheet-builder.gamasap.com/report/index/476fba4b-8ee8-4e3b-8fb1-627da45a47d3
+
+The sync finished. No sheet in this range had tickets, so nothing was saved.
+
+Result
+- Downloaded: 0 days
+- Skipped (no tickets): 9 days
+- Failed: 0 days
+- Production days written: 0
+- Flows: 0
+- Materials: 0
+- Utilities: 0
+- Remarks: 0
+
+A day is downloaded when Total Ticket is greater than 0.
+Each downloaded day replaces that process unit’s production day. This job does not rewrite the local dashboard JSON.
+
+Skipped because Total Ticket was 0
+2026-11-01   tickets 0
+2026-11-02   tickets 0
+2026-11-03   tickets 0
+2026-11-04   tickets 0
+2026-11-05   tickets 0
+2026-11-06   tickets 0
+2026-11-07   tickets 0
+2026-11-08   tickets 0
+2026-11-09   tickets 0
+
+---
+Fractionation daily log (F/RFA-004(B))
+Status: OK
+Ran at: 2026-11-09 16:00:36 WIB
+Range: 2026-11-01 through 2026-11-09 (9 days)
+Source: https://logsheet-builder.gamasap.com/report/index/476fba4b-8ee8-4e3b-8fb1-627da45a47d3
+
+The sync finished. No sheet in this range had tickets, so nothing was saved.
+
+Result
+- Downloaded: 0 days
+- Skipped (no tickets): 9 days
+- Failed: 0 days
+- Production days written: 0
+- Flows: 0
+- Materials: 0
+- Utilities: 0
+- Remarks: 0
+
+A day is downloaded when Total Ticket is greater than 0.
+Each downloaded day replaces that process unit’s production day. This job does not rewrite the local dashboard JSON.
+
+Skipped because Total Ticket was 0
+2026-11-01   tickets 0
+2026-11-02   tickets 0
+2026-11-03   tickets 0
+2026-11-04   tickets 0
+2026-11-05   tickets 0
+2026-11-06   tickets 0
+2026-11-07   tickets 0
+2026-11-08   tickets 0
+2026-11-09   tickets 0
+
+---
+Fractionation daily log (F/RFA-004(B))
+Status: OK
+Ran at: 2026-11-10 16:00:45 WIB
+Range: 2026-11-01 through 2026-11-10 (10 days)
+Source: https://logsheet-builder.gamasap.com/report/index/476fba4b-8ee8-4e3b-8fb1-627da45a47d3
+
+The sync finished. No sheet in this range had tickets, so nothing was saved.
+
+Result
+- Downloaded: 0 days
+- Skipped (no tickets): 10 days
+- Failed: 0 days
+- Production days written: 0
+- Flows: 0
+- Materials: 0
+- Utilities: 0
+- Remarks: 0
+
+A day is downloaded when Total Ticket is greater than 0.
+Each downloaded day replaces that process unit’s production day. This job does not rewrite the local dashboard JSON.
+
+Skipped because Total Ticket was 0
+2026-11-01   tickets 0
+2026-11-02   tickets 0
+2026-11-03   tickets 0
+2026-11-04   tickets 0
+2026-11-05   tickets 0
+2026-11-06   tickets 0
+2026-11-07   tickets 0
+2026-11-08   tickets 0
+2026-11-09   tickets 0
+2026-11-10   tickets 0
+
+---
+Fractionation daily log (F/RFA-004(B))
+Status: OK
+Ran at: 2026-11-11 16:00:29 WIB
+Range: 2026-11-01 through 2026-11-11 (11 days)
+Source: https://logsheet-builder.gamasap.com/report/index/476fba4b-8ee8-4e3b-8fb1-627da45a47d3
+
+The sync finished. No sheet in this range had tickets, so nothing was saved.
+
+Result
+- Downloaded: 0 days
+- Skipped (no tickets): 11 days
+- Failed: 0 days
+- Production days written: 0
+- Flows: 0
+- Materials: 0
+- Utilities: 0
+- Remarks: 0
+
+A day is downloaded when Total Ticket is greater than 0.
+Each downloaded day replaces that process unit’s production day. This job does not rewrite the local dashboard JSON.
+
+Skipped because Total Ticket was 0
+2026-11-01   tickets 0
+2026-11-02   tickets 0
+2026-11-03   tickets 0
+2026-11-04   tickets 0
+2026-11-05   tickets 0
+2026-11-06   tickets 0
+2026-11-07   tickets 0
+2026-11-08   tickets 0
+2026-11-09   tickets 0
+2026-11-10   tickets 0
+2026-11-11   tickets 0
+
+---
+Fractionation daily log (F/RFA-004(B))
+Status: OK
+Ran at: 2026-11-12 16:00:32 WIB
+Range: 2026-11-01 through 2026-11-12 (12 days)
+Source: https://logsheet-builder.gamasap.com/report/index/476fba4b-8ee8-4e3b-8fb1-627da45a47d3
+
+The sync finished. No sheet in this range had tickets, so nothing was saved.
+
+Result
+- Downloaded: 0 days
+- Skipped (no tickets): 12 days
+- Failed: 0 days
+- Production days written: 0
+- Flows: 0
+- Materials: 0
+- Utilities: 0
+- Remarks: 0
+
+A day is downloaded when Total Ticket is greater than 0.
+Each downloaded day replaces that process unit’s production day. This job does not rewrite the local dashboard JSON.
+
+Skipped because Total Ticket was 0
+2026-11-01   tickets 0
+2026-11-02   tickets 0
+2026-11-03   tickets 0
+2026-11-04   tickets 0
+2026-11-05   tickets 0
+2026-11-06   tickets 0
+2026-11-07   tickets 0
+2026-11-08   tickets 0
+2026-11-09   tickets 0
+2026-11-10   tickets 0
+2026-11-11   tickets 0
+2026-11-12   tickets 0
+
+---
+Fractionation daily log (F/RFA-004(B))
+Status: OK
+Ran at: 2026-11-13 16:00:33 WIB
+Range: 2026-11-01 through 2026-11-13 (13 days)
+Source: https://logsheet-builder.gamasap.com/report/index/476fba4b-8ee8-4e3b-8fb1-627da45a47d3
+
+The sync finished. No sheet in this range had tickets, so nothing was saved.
+
+Result
+- Downloaded: 0 days
+- Skipped (no tickets): 13 days
+- Failed: 0 days
+- Production days written: 0
+- Flows: 0
+- Materials: 0
+- Utilities: 0
+- Remarks: 0
+
+A day is downloaded when Total Ticket is greater than 0.
+Each downloaded day replaces that process unit’s production day. This job does not rewrite the local dashboard JSON.
+
+Skipped because Total Ticket was 0
+2026-11-01   tickets 0
+2026-11-02   tickets 0
+2026-11-03   tickets 0
+2026-11-04   tickets 0
+2026-11-05   tickets 0
+2026-11-06   tickets 0
+2026-11-07   tickets 0
+2026-11-08   tickets 0
+2026-11-09   tickets 0
+2026-11-10   tickets 0
+2026-11-11   tickets 0
+2026-11-12   tickets 0
+2026-11-13   tickets 0
+
+---
+Fractionation daily log (F/RFA-004(B))
+Status: OK
+Ran at: 2026-11-16 08:51:48 WIB
+Range: 2026-11-01 through 2026-11-16 (16 days)
+Source: https://logsheet-builder.gamasap.com/report/index/476fba4b-8ee8-4e3b-8fb1-627da45a47d3
+
+The sync finished. No sheet in this range had tickets, so nothing was saved.
+
+Result
+- Downloaded: 0 days
+- Skipped (no tickets): 16 days
+- Failed: 0 days
+- Production days written: 0
+- Flows: 0
+- Materials: 0
+- Utilities: 0
+- Remarks: 0
+
+A day is downloaded when Total Ticket is greater than 0.
+Each downloaded day replaces that process unit’s production day. This job does not rewrite the local dashboard JSON.
+
+Skipped because Total Ticket was 0
+2026-11-01   tickets 0
+2026-11-02   tickets 0
+2026-11-03   tickets 0
+2026-11-04   tickets 0
+2026-11-05   tickets 0
+2026-11-06   tickets 0
+2026-11-07   tickets 0
+2026-11-08   tickets 0
+2026-11-09   tickets 0
+2026-11-10   tickets 0
+2026-11-11   tickets 0
+2026-11-12   tickets 0
+2026-11-13   tickets 0
+2026-11-14   tickets 0
+2026-11-15   tickets 0
+2026-11-16   tickets 0
+
+---
+Fractionation daily log (F/RFA-004(B))
+Status: OK
+Ran at: 2026-11-16 16:00:33 WIB
+Range: 2026-11-01 through 2026-11-16 (16 days)
+Source: https://logsheet-builder.gamasap.com/report/index/476fba4b-8ee8-4e3b-8fb1-627da45a47d3
+
+The sync finished. No sheet in this range had tickets, so nothing was saved.
+
+Result
+- Downloaded: 0 days
+- Skipped (no tickets): 16 days
+- Failed: 0 days
+- Production days written: 0
+- Flows: 0
+- Materials: 0
+- Utilities: 0
+- Remarks: 0
+
+A day is downloaded when Total Ticket is greater than 0.
+Each downloaded day replaces that process unit’s production day. This job does not rewrite the local dashboard JSON.
+
+Skipped because Total Ticket was 0
+2026-11-01   tickets 0
+2026-11-02   tickets 0
+2026-11-03   tickets 0
+2026-11-04   tickets 0
+2026-11-05   tickets 0
+2026-11-06   tickets 0
+2026-11-07   tickets 0
+2026-11-08   tickets 0
+2026-11-09   tickets 0
+2026-11-10   tickets 0
+2026-11-11   tickets 0
+2026-11-12   tickets 0
+2026-11-13   tickets 0
+2026-11-14   tickets 0
+2026-11-15   tickets 0
+2026-11-16   tickets 0
+
+---
+Fractionation daily log (F/RFA-004(B))
+Status: OK
+Ran at: 2026-11-17 16:00:50 WIB
+Range: 2026-11-01 through 2026-11-17 (17 days)
+Source: https://logsheet-builder.gamasap.com/report/index/476fba4b-8ee8-4e3b-8fb1-627da45a47d3
+
+The sync finished. Days with tickets were saved and written to production days.
+
+Result
+- Downloaded: 1 day
+- Skipped (no tickets): 16 days
+- Failed: 0 days
+- Production days written: 1
+- Flows: 2
+- Materials: 0
+- Utilities: 1
+- Remarks: 1
+
+A day is downloaded when Total Ticket is greater than 0.
+Each downloaded day replaces that process unit’s production day. This job does not rewrite the local dashboard JSON.
+
+Downloaded
+Date         Tickets  Unit          Workbook
+2026-11-17   1        fractionation400  F-RFA-004B_2026-11-17.xlsx
+
+Skipped because Total Ticket was 0
+2026-11-01   tickets 0
+2026-11-02   tickets 0
+2026-11-03   tickets 0
+2026-11-04   tickets 0
+2026-11-05   tickets 0
+2026-11-06   tickets 0
+2026-11-07   tickets 0
+2026-11-08   tickets 0
+2026-11-09   tickets 0
+2026-11-10   tickets 0
+2026-11-11   tickets 0
+2026-11-12   tickets 0
+2026-11-13   tickets 0
+2026-11-14   tickets 0
+2026-11-15   tickets 0
+2026-11-16   tickets 0
+
+---
+Fractionation daily log (F/RFA-004(B))
+Status: OK
+Ran at: 2026-11-18 16:00:31 WIB
+Range: 2026-11-18 through 2026-11-18 (1 day)
+Source: https://logsheet-builder.gamasap.com/report/index/476fba4b-8ee8-4e3b-8fb1-627da45a47d3
+
+The sync finished. Days with tickets were saved and written to production days.
+
+Result
+- Downloaded: 1 day
+- Skipped (no tickets): 0 days
+- Failed: 0 days
+- Production days written: 1
+- Flows: 8
+- Materials: 0
+- Utilities: 1
+- Remarks: 1
+
+A day is downloaded when Total Ticket is greater than 0.
+Each downloaded day replaces that process unit’s production day. This job does not rewrite the local dashboard JSON.
+
+Downloaded
+Date         Tickets  Unit          Workbook
+2026-11-18   6        fractionation400  F-RFA-004B_2026-11-18.xlsx
+
+---
+Fractionation daily log (F/RFA-004(B))
+Status: OK
+Ran at: 2026-11-19 16:00:33 WIB
+Range: 2026-11-19 through 2026-11-19 (1 day)
+Source: https://logsheet-builder.gamasap.com/report/index/476fba4b-8ee8-4e3b-8fb1-627da45a47d3
+
+The sync finished. Days with tickets were saved and written to production days.
+
+Result
+- Downloaded: 1 day
+- Skipped (no tickets): 0 days
+- Failed: 0 days
+- Production days written: 1
+- Flows: 10
+- Materials: 0
+- Utilities: 4
+- Remarks: 1
+
+A day is downloaded when Total Ticket is greater than 0.
+Each downloaded day replaces that process unit’s production day. This job does not rewrite the local dashboard JSON.
+
+Downloaded
+Date         Tickets  Unit          Workbook
+2026-11-19   6        fractionation400  F-RFA-004B_2026-11-19.xlsx
+
+---
+Fractionation daily log (F/RFA-004(B))
+Status: OK
+Ran at: 2026-11-20 16:00:21 WIB
+Range: 2026-11-20 through 2026-11-20 (1 day)
+Source: https://logsheet-builder.gamasap.com/report/index/476fba4b-8ee8-4e3b-8fb1-627da45a47d3
+
+The sync finished. No sheet in this range had tickets, so nothing was saved.
+
+Result
+- Downloaded: 0 days
+- Skipped (no tickets): 1 day
+- Failed: 0 days
+- Production days written: 0
+- Flows: 0
+- Materials: 0
+- Utilities: 0
+- Remarks: 0
+
+A day is downloaded when Total Ticket is greater than 0.
+Each downloaded day replaces that process unit’s production day. This job does not rewrite the local dashboard JSON.
+
+Skipped because Total Ticket was 0
+2026-11-20   tickets 0
+
+---
+Fractionation daily log (F/RFA-004(B))
+Status: OK
+Ran at: 2026-11-23 09:38:09 WIB
+Range: 2026-11-20 through 2026-11-23 (4 days)
+Source: https://logsheet-builder.gamasap.com/report/index/476fba4b-8ee8-4e3b-8fb1-627da45a47d3
+
+The sync finished. Days with tickets were saved and written to production days.
+
+Result
+- Downloaded: 3 days
+- Skipped (no tickets): 1 day
+- Failed: 0 days
+- Production days written: 3
+- Flows: 40
+- Materials: 0
+- Utilities: 10
+- Remarks: 3
+
+A day is downloaded when Total Ticket is greater than 0.
+Each downloaded day replaces that process unit’s production day. This job does not rewrite the local dashboard JSON.
+
+Downloaded
+Date         Tickets  Unit          Workbook
+2026-11-21   12       fractionation400  F-RFA-004B_2026-11-21.xlsx
+2026-11-22   15       fractionation400  F-RFA-004B_2026-11-22.xlsx
+2026-11-23   5        fractionation400  F-RFA-004B_2026-11-23.xlsx
+
+Skipped because Total Ticket was 0
+2026-11-20   tickets 0
+
+---
+Fractionation daily log (F/RFA-004(B))
+Status: OK
+Ran at: 2026-11-23 16:03:20 WIB
+Range: 2026-11-23 through 2026-11-23 (1 day)
+Source: https://logsheet-builder.gamasap.com/report/index/476fba4b-8ee8-4e3b-8fb1-627da45a47d3
+
+The sync finished. Days with tickets were saved and written to production days.
+
+Result
+- Downloaded: 1 day
+- Skipped (no tickets): 0 days
+- Failed: 0 days
+- Production days written: 1
+- Flows: 15
+- Materials: 0
+- Utilities: 4
+- Remarks: 1
+
+A day is downloaded when Total Ticket is greater than 0.
+Each downloaded day replaces that process unit’s production day. This job does not rewrite the local dashboard JSON.
+
+Downloaded
+Date         Tickets  Unit          Workbook
+2026-11-23   11       fractionation400  F-RFA-004B_2026-11-23.xlsx
+
+---
+Fractionation daily log (F/RFA-004(B))
+Status: OK
+Ran at: 2026-11-24 16:00:28 WIB
+Range: 2026-11-24 through 2026-11-24 (1 day)
+Source: https://logsheet-builder.gamasap.com/report/index/476fba4b-8ee8-4e3b-8fb1-627da45a47d3
+
+The sync finished. Days with tickets were saved and written to production days.
+
+Result
+- Downloaded: 1 day
+- Skipped (no tickets): 0 days
+- Failed: 0 days
+- Production days written: 1
+- Flows: 4
+- Materials: 0
+- Utilities: 2
+- Remarks: 1
+
+A day is downloaded when Total Ticket is greater than 0.
+Each downloaded day replaces that process unit’s production day. This job does not rewrite the local dashboard JSON.
+
+Downloaded
+Date         Tickets  Unit          Workbook
+2026-11-24   3        fractionation400  F-RFA-004B_2026-11-24.xlsx
+
+---
+Fractionation daily log (F/RFA-004(B))
+Status: OK
+Ran at: 2026-11-25 16:00:26 WIB
+Range: 2026-11-25 through 2026-11-25 (1 day)
+Source: https://logsheet-builder.gamasap.com/report/index/476fba4b-8ee8-4e3b-8fb1-627da45a47d3
+
+The sync finished. Days with tickets were saved and written to production days.
+
+Result
+- Downloaded: 1 day
+- Skipped (no tickets): 0 days
+- Failed: 0 days
+- Production days written: 1
+- Flows: 1
+- Materials: 0
+- Utilities: 2
+- Remarks: 1
+
+A day is downloaded when Total Ticket is greater than 0.
+Each downloaded day replaces that process unit’s production day. This job does not rewrite the local dashboard JSON.
+
+Downloaded
+Date         Tickets  Unit          Workbook
+2026-11-25   1        fractionation500  F-RFA-004B_2026-11-25.xlsx
+
+---
+Fractionation daily log (F/RFA-004(B))
+Status: OK
+Ran at: 2026-11-26 16:06:35 WIB
+Range: 2026-11-26 through 2026-11-26 (1 day)
+Source: https://logsheet-builder.gamasap.com/report/index/476fba4b-8ee8-4e3b-8fb1-627da45a47d3
+
+The sync finished. Days with tickets were saved and written to production days.
+
+Result
+- Downloaded: 1 day
+- Skipped (no tickets): 0 days
+- Failed: 0 days
+- Production days written: 1
+- Flows: 12
+- Materials: 0
+- Utilities: 4
+- Remarks: 1
+
+A day is downloaded when Total Ticket is greater than 0.
+Each downloaded day replaces that process unit’s production day. This job does not rewrite the local dashboard JSON.
+
+Downloaded
+Date         Tickets  Unit          Workbook
+2026-11-26   8        fractionation400  F-RFA-004B_2026-11-26.xlsx
+
+---
+Fractionation daily log (F/RFA-004(B))
+Status: OK
+Ran at: 2026-11-27 16:00:23 WIB
+Range: 2026-11-27 through 2026-11-27 (1 day)
+Source: https://logsheet-builder.gamasap.com/report/index/476fba4b-8ee8-4e3b-8fb1-627da45a47d3
+
+The sync finished. Days with tickets were saved and written to production days.
+
+Result
+- Downloaded: 1 day
+- Skipped (no tickets): 0 days
+- Failed: 0 days
+- Production days written: 1
+- Flows: 9
+- Materials: 0
+- Utilities: 4
+- Remarks: 2
+
+A day is downloaded when Total Ticket is greater than 0.
+Each downloaded day replaces that process unit’s production day. This job does not rewrite the local dashboard JSON.
+
+Downloaded
+Date         Tickets  Unit          Workbook
+2026-11-27   5        fractionation400  F-RFA-004B_2026-11-27.xlsx
+
+---
+Fractionation daily log (F/RFA-004(B))
+Status: OK
+Ran at: 2026-11-30 08:29:56 WIB
+Range: 2026-11-28 through 2026-11-30 (3 days)
+Source: https://logsheet-builder.gamasap.com/report/index/476fba4b-8ee8-4e3b-8fb1-627da45a47d3
+
+The sync finished. Days with tickets were saved and written to production days.
+
+Result
+- Downloaded: 2 days
+- Skipped (no tickets): 1 day
+- Failed: 0 days
+- Production days written: 2
+- Flows: 43
+- Materials: 0
+- Utilities: 10
+- Remarks: 5
+
+A day is downloaded when Total Ticket is greater than 0.
+Each downloaded day replaces that process unit’s production day. This job does not rewrite the local dashboard JSON.
+
+Downloaded
+Date         Tickets  Unit          Workbook
+2026-11-28   15       fractionation400  F-RFA-004B_2026-11-28.xlsx
+2026-11-29   18       fractionation400  F-RFA-004B_2026-11-29.xlsx
+
+Skipped because Total Ticket was 0
+2026-11-30   tickets 0
+
+---
+Fractionation daily log (F/RFA-004(B))
+Status: OK
+Ran at: 2026-11-30 16:00:26 WIB
+Range: 2026-11-30 through 2026-11-30 (1 day)
+Source: https://logsheet-builder.gamasap.com/report/index/476fba4b-8ee8-4e3b-8fb1-627da45a47d3
+
+The sync finished. Days with tickets were saved and written to production days.
+
+Result
+- Downloaded: 1 day
+- Skipped (no tickets): 0 days
+- Failed: 0 days
+- Production days written: 1
+- Flows: 5
+- Materials: 0
+- Utilities: 2
+- Remarks: 1
+
+A day is downloaded when Total Ticket is greater than 0.
+Each downloaded day replaces that process unit’s production day. This job does not rewrite the local dashboard JSON.
+
+Downloaded
+Date         Tickets  Unit          Workbook
+2026-11-30   4        fractionation400  F-RFA-004B_2026-11-30.xlsx
+
+---
+Fractionation daily log (F/RFA-004(B))
+Status: OK
+Ran at: 2026-12-01 16:00:26 WIB
+Range: 2026-12-01 through 2026-12-01 (1 day)
+Source: https://logsheet-builder.gamasap.com/report/index/476fba4b-8ee8-4e3b-8fb1-627da45a47d3
+
+The sync finished. Days with tickets were saved and written to production days.
+
+Result
+- Downloaded: 1 day
+- Skipped (no tickets): 0 days
+- Failed: 0 days
+- Production days written: 1
+- Flows: 6
+- Materials: 0
+- Utilities: 4
+- Remarks: 2
+
+A day is downloaded when Total Ticket is greater than 0.
+Each downloaded day replaces that process unit’s production day. This job does not rewrite the local dashboard JSON.
+
+Downloaded
+Date         Tickets  Unit          Workbook
+2026-12-01   3        fractionation400  F-RFA-004B_2026-12-01.xlsx
+
+---
+Fractionation daily log (F/RFA-004(B))
+Status: OK
+Ran at: 2026-12-02 16:18:01 WIB
+Range: 2026-12-02 through 2026-12-02 (1 day)
+Source: https://logsheet-builder.gamasap.com/report/index/476fba4b-8ee8-4e3b-8fb1-627da45a47d3
+
+The sync finished. Days with tickets were saved and written to production days.
+
+Result
+- Downloaded: 1 day
+- Skipped (no tickets): 0 days
+- Failed: 0 days
+- Production days written: 1
+- Flows: 11
+- Materials: 0
+- Utilities: 4
+- Remarks: 1
+
+A day is downloaded when Total Ticket is greater than 0.
+Each downloaded day replaces that process unit’s production day. This job does not rewrite the local dashboard JSON.
+
+Downloaded
+Date         Tickets  Unit          Workbook
+2026-12-02   8        fractionation400  F-RFA-004B_2026-12-02.xlsx
+
+---
+Fractionation daily log (F/RFA-004(B))
+Status: OK
+Ran at: 2026-12-03 16:00:26 WIB
+Range: 2026-12-03 through 2026-12-03 (1 day)
+Source: https://logsheet-builder.gamasap.com/report/index/476fba4b-8ee8-4e3b-8fb1-627da45a47d3
+
+The sync finished. Days with tickets were saved and written to production days.
+
+Result
+- Downloaded: 1 day
+- Skipped (no tickets): 0 days
+- Failed: 0 days
+- Production days written: 1
+- Flows: 12
+- Materials: 0
+- Utilities: 4
+- Remarks: 1
+
+A day is downloaded when Total Ticket is greater than 0.
+Each downloaded day replaces that process unit’s production day. This job does not rewrite the local dashboard JSON.
+
+Downloaded
+Date         Tickets  Unit          Workbook
+2026-12-03   9        fractionation400  F-RFA-004B_2026-12-03.xlsx
+
+---
+Fractionation daily log (F/RFA-004(B))
+Status: OK
+Ran at: 2026-12-04 16:00:31 WIB
+Range: 2026-12-04 through 2026-12-04 (1 day)
+Source: https://logsheet-builder.gamasap.com/report/index/476fba4b-8ee8-4e3b-8fb1-627da45a47d3
+
+The sync finished. Days with tickets were saved and written to production days.
+
+Result
+- Downloaded: 1 day
+- Skipped (no tickets): 0 days
+- Failed: 0 days
+- Production days written: 1
+- Flows: 6
+- Materials: 0
+- Utilities: 2
+- Remarks: 2
+
+A day is downloaded when Total Ticket is greater than 0.
+Each downloaded day replaces that process unit’s production day. This job does not rewrite the local dashboard JSON.
+
+Downloaded
+Date         Tickets  Unit          Workbook
+2026-12-04   4        fractionation400  F-RFA-004B_2026-12-04.xlsx
+
+---
+Fractionation daily log (F/RFA-004(B))
+Status: OK
+Ran at: 2026-12-07 08:33:21 WIB
+Range: 2026-12-05 through 2026-12-07 (3 days)
+Source: https://logsheet-builder.gamasap.com/report/index/476fba4b-8ee8-4e3b-8fb1-627da45a47d3
+
+The sync finished. Days with tickets were saved and written to production days.
+
+Result
+- Downloaded: 2 days
+- Skipped (no tickets): 1 day
+- Failed: 0 days
+- Production days written: 2
+- Flows: 45
+- Materials: 0
+- Utilities: 10
+- Remarks: 3
+
+A day is downloaded when Total Ticket is greater than 0.
+Each downloaded day replaces that process unit’s production day. This job does not rewrite the local dashboard JSON.
+
+Downloaded
+Date         Tickets  Unit          Workbook
+2026-12-05   16       fractionation400  F-RFA-004B_2026-12-05.xlsx
+2026-12-06   19       fractionation400  F-RFA-004B_2026-12-06.xlsx
+
+Skipped because Total Ticket was 0
+2026-12-07   tickets 0
+
+---

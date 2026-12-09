@@ -266,6 +266,9 @@ export async function loadSiteTanks(site, asked = null) {
   const catalog = await loadCatalog()
   const idOf = await tankIdsByCode(site.id)
   const gaugeProfiles = await loadGaugeProfiles(gauged.map((row) => row.id))
+  // Tanks reported by workbook carry their commodity group, since they have no gauge product to read it from.
+  const reportGroups = new Map((await query("SELECT t.code, t.stock_group FROM tanks t JOIN plants p ON p.id = t.plant_id WHERE p.site_id = $1 AND t.source = 'excel' AND t.stock_group IS NOT NULL", [site.id])).rows.map((row) => [row.code, row.stock_group]))
+  const massProfiles = await loadGaugeProfiles([...thatDay.values()].filter((row) => row.massKg != null && row.tankPk).map((row) => row.tankPk))
   const tanks = [...known].map((tankId) => {
     const sounding = thatDay.get(tankId) ?? {
       roundIndex: 0,
@@ -296,12 +299,20 @@ export async function loadSiteTanks(site, asked = null) {
         }).capacityKg
         stock = { ...NO_STOCK, capacityKg }
       }
+    } else if (sounding.massKg != null) {
+      // A tank reported in mass (an Excel report site) has no level to calibrate from. Use the mass as given,
+      // with the tank's own capacity and bottom stock.
+      stock = stockFromGauge(sounding.massKg, massProfiles.get(sounding.tankPk ?? idOf.get(tankId)), {
+        volumeLitre: sounding.volumeLitre,
+        densityKgM3: sounding.densityKgM3,
+      })
     } else {
       const profile = catalog.profiles.get(idOf.get(tankId))
       if (profile) stock = stockFromProfile(profile, catalog.tables, sounding.soundingLevelM, sounding.temperatureC, sounding.operationalStatus)
     }
     const present = presentTank(sounding, lab, stock, site.timezone)
-    return meta ? { ...present, ...gaugeMeta(meta, live ? 'live' : 'round', live ? meta.fetched_at : sounding.readingAt) } : present
+    if (meta) return { ...present, ...gaugeMeta(meta, live ? 'live' : 'round', live ? meta.fetched_at : sounding.readingAt) }
+    return reportGroups.has(tankId) ? { ...present, stockGroup: reportGroups.get(tankId) } : present
   })
   tanks.sort((a, b) => compareTanks(a.tankId, b.tankId))
   return { tanks, day, live }

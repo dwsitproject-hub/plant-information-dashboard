@@ -68,3 +68,582 @@ Skipped
 Failed
 None.
 ————————————————————————————————————————
+Daily Storage Tank Analytical Result (F/QCO-001)
+Ran: 23 Oct 2026, 16:31 Asia/Jakarta
+Range: 2026-10-23 through 2026-10-23
+Result: OK
+
+Stored in the database
+None.
+
+Skipped
+2026-10-23   tickets 11   no analysis dated that day
+
+Failed
+None.
+————————————————————————————————————————
+Daily Storage Tank Analytical Result (F/QCO-001)
+Ran: 26 Oct 2026, 08:24 Asia/Jakarta
+Range: 2026-10-23 through 2026-10-26
+Result: OK
+
+Stored in the database
+2026-10-23   tickets 11   analysed T12, T28, T29   certificates 11
+
+Skipped
+2026-10-24   tickets 11   no analysis dated that day
+2026-10-25   tickets 11   no analysis dated that day
+2026-10-26   tickets 11   no analysis dated that day
+
+Failed
+None.
+————————————————————————————————————————
+Daily Storage Tank Analytical Result (F/QCO-001)
+Ran: 26 Oct 2026, 16:00 Asia/Jakarta
+Range: 2026-10-24 through 2026-10-26
+Result: OK
+
+Stored in the database
+2026-10-26   tickets 11   analysed T12, T24, T25, T28, T29   certificates 11
+
+Skipped
+2026-10-24   tickets 11   no analysis dated that day
+2026-10-25   tickets 11   no analysis dated that day
+
+Failed
+None.
+————————————————————————————————————————
+Daily Storage Tank Analytical Result (F/QCO-001)
+Ran: 27 Oct 2026, 12:37 Asia/Jakarta
+Range: 2026-10-27 through 2026-10-27
+Result: OK
+
+Stored in the database
+2026-10-27   tickets 11   analysed T12, T24, T25, T28   certificates 11
+
+Skipped
+None.
+
+Failed
+None.
+————————————————————————————————————————
+Daily Storage Tank Analytical Result (F/QCO-001)
+Ran: 27 Oct 2026, 16:10 Asia/Jakarta
+Range: 2026-10-27 through 2026-10-27
+Result: OK
+
+Stored in the database
+2026-10-27   tickets 11   analysed T12, T24, T25, T28   certificates 11
+
+Skipped
+None.
+
+Failed
+None.
+————————————————————————————————————————
+Daily Storage Tank Analytical Result (F/QCO-001)
+Ran: 28 Oct 2026, 16:17 Asia/Jakarta
+Range: 2026-10-28 through 2026-10-28
+Result: OK
+
+Stored in the database
+2026-10-28   tickets 12   analysed T12, T22, T24, T25, T26, T28   certificates 12
+
+Skipped
+None.
+
+Failed
+None.
+————————————————————————————————————————
+Daily Storage Tank Analytical Result (F/QCO-001)
+Ran: 29 Oct 2026, 10:26 Asia/Jakarta
+Range: 2026-10-29 through 2026-10-29
+Result: OK
+
+Stored in the database
+None.
+
+Skipped
+2026-10-29   tickets 12   no analysis dated that day
+
+Failed
+None.
+————————————————————————————————————————
+Daily Storage Tank Analytical Result (F/QCO-001)
+Ran: 29 Oct 2026, 10:47 Asia/Jakarta
+Range: 2026-10-29 through 2026-10-29
+Result: OK
+
+Stored in the database
+None.
+
+Skipped
+2026-10-29   tickets 12   no analysis dated that day
+
+Failed
+None.
+————————————————————————————————————————
+Daily Storage Tank Analytical Result (F/QCO-001)
+Ran: 29 Oct 2026, 16:33 Asia/Jakarta
+Range: 2026-10-29 through 2026-10-29
+Result: OK
+
+Stored in the database
+None.
+
+Skipped
+2026-10-29   tickets 12   no analysis dated that day
+
+Failed
+None.
+————————————————————————————————————————
+Daily Storage Tank Analytical Result (F/QCO-001)
+Ran: 30 Oct 2026, 16:00 Asia/Jakarta
+Range: 2026-10-29 through 2026-10-30
+Result: OK
+
+Stored in the database
+2026-10-29   tickets 12   analysed T15, T22, T24, T26, T27, T28   certificates 12
+2026-10-30   tickets 13   analysed T03, T15, T22, T24, T27   certificates 13
+
+Skipped
+None.
+
+Failed
+None.
+————————————————————————————————————————
+Daily Storage Tank Analytical Result (F/QCO-001)
+Ran: 02 Nov 2026, 16:01 Asia/Jakarta
+Range: 2026-10-31 through 2026-11-02
+Result: OK
+
+Stored in the database
+2026-11-02   tickets 14   analysed T01, T11, T12, T22, T24, T28   certificates 14
+
+Skipped
+2026-10-31   tickets 13   no analysis dated that day
+2026-11-01   tickets 13   no analysis dated that day
+
+Failed
+None.
+————————————————————————————————————————
+Daily Storage Tank Analytical Result (F/QCO-001)
+Ran: 03 Nov 2026, 16:47 Asia/Jakarta
+Range: 2026-11-03 through 2026-11-03
+Result: OK
+
+Stored in the database
+2026-11-03   tickets 14   analysed T01, T03, T11, T12, T22, T24, T28   certificates 14
+
+Skipped
+None.
+
+Failed
+None.
+————————————————————————————————————————
+Daily Storage Tank Analytical Result (F/QCO-001)
+Ran: 04 Nov 2026, 16:01 Asia/Jakarta
+Range: 2026-11-04 through 2026-11-04
+Result: OK
+
+Stored in the database
+2026-11-04   tickets 14   analysed T03, T11, T22, T23, T24, T27, T28   certificates 14
+
+Skipped
+None.
+
+Failed
+None.
+————————————————————————————————————————
+Daily Storage Tank Analytical Result (F/QCO-001)
+Ran: 05 Nov 2026, 16:00 Asia/Jakarta
+Range: 2026-11-05 through 2026-11-05
+Result: OK
+
+Stored in the database
+2026-11-05   tickets 15   analysed T14, T15, T22, T23, T24, T25, T26, T27, T28   certificates 15
+
+Skipped
+None.
+
+Failed
+None.
+————————————————————————————————————————
+Daily Storage Tank Analytical Result (F/QCO-001)
+Ran: 06 Nov 2026, 16:01 Asia/Jakarta
+Range: 2026-11-06 through 2026-11-06
+Result: OK
+
+Stored in the database
+2026-11-06   tickets 15   analysed T23, T24, T25   certificates 15
+
+Skipped
+None.
+
+Failed
+None.
+————————————————————————————————————————
+Daily Storage Tank Analytical Result (F/QCO-001)
+Ran: 09 Nov 2026, 08:22 Asia/Jakarta
+Range: 2026-11-07 through 2026-11-09
+Result: OK
+
+Stored in the database
+None.
+
+Skipped
+2026-11-07   tickets 15   no analysis dated that day
+2026-11-08   tickets 15   no analysis dated that day
+2026-11-09   tickets 15   no analysis dated that day
+
+Failed
+None.
+————————————————————————————————————————
+Daily Storage Tank Analytical Result (F/QCO-001)
+Ran: 09 Nov 2026, 16:00 Asia/Jakarta
+Range: 2026-11-07 through 2026-11-09
+Result: OK
+
+Stored in the database
+2026-11-09   tickets 15   analysed T11, T22, T23, T25, T28   certificates 15
+
+Skipped
+2026-11-07   tickets 15   no analysis dated that day
+2026-11-08   tickets 15   no analysis dated that day
+
+Failed
+None.
+————————————————————————————————————————
+Daily Storage Tank Analytical Result (F/QCO-001)
+Ran: 10 Nov 2026, 16:00 Asia/Jakarta
+Range: 2026-11-10 through 2026-11-10
+Result: OK
+
+Stored in the database
+2026-11-10   tickets 15   analysed T01, T22, T27   certificates 15
+
+Skipped
+None.
+
+Failed
+None.
+————————————————————————————————————————
+Daily Storage Tank Analytical Result (F/QCO-001)
+Ran: 11 Nov 2026, 16:00 Asia/Jakarta
+Range: 2026-11-11 through 2026-11-11
+Result: OK
+
+Stored in the database
+2026-11-11   tickets 15   analysed T15, T22, T27, T28   certificates 15
+
+Skipped
+None.
+
+Failed
+None.
+————————————————————————————————————————
+Daily Storage Tank Analytical Result (F/QCO-001)
+Ran: 12 Nov 2026, 16:00 Asia/Jakarta
+Range: 2026-11-12 through 2026-11-12
+Result: OK
+
+Stored in the database
+None.
+
+Skipped
+2026-11-12   tickets 15   no analysis dated that day
+
+Failed
+None.
+————————————————————————————————————————
+Daily Storage Tank Analytical Result (F/QCO-001)
+Ran: 13 Nov 2026, 16:00 Asia/Jakarta
+Range: 2026-11-12 through 2026-11-13
+Result: OK
+
+Stored in the database
+2026-11-13   tickets 17   analysed T08, T11, T12, T16, T22, T25, T28   certificates 17
+
+Skipped
+2026-11-12   tickets 15   no analysis dated that day
+
+Failed
+None.
+————————————————————————————————————————
+Daily Storage Tank Analytical Result (F/QCO-001)
+Ran: 16 Nov 2026, 08:51 Asia/Jakarta
+Range: 2026-11-14 through 2026-11-16
+Result: OK
+
+Stored in the database
+None.
+
+Skipped
+2026-11-14   tickets 17   no analysis dated that day
+2026-11-15   tickets 17   no analysis dated that day
+2026-11-16   tickets 17   no analysis dated that day
+
+Failed
+None.
+————————————————————————————————————————
+Daily Storage Tank Analytical Result (F/QCO-001)
+Ran: 16 Nov 2026, 16:00 Asia/Jakarta
+Range: 2026-11-14 through 2026-11-16
+Result: OK
+
+Stored in the database
+2026-11-16   tickets 18   analysed T01, T07, T12, T22, T23, T24, T25, T26   certificates 18
+
+Skipped
+2026-11-14   tickets 17   no analysis dated that day
+2026-11-15   tickets 17   no analysis dated that day
+
+Failed
+None.
+————————————————————————————————————————
+Daily Storage Tank Analytical Result (F/QCO-001)
+Ran: 17 Nov 2026, 16:00 Asia/Jakarta
+Range: 2026-11-17 through 2026-11-17
+Result: OK
+
+Stored in the database
+2026-11-17   tickets 18   analysed T12, T22, T23, T24, T26, T28   certificates 18
+
+Skipped
+None.
+
+Failed
+None.
+————————————————————————————————————————
+Daily Storage Tank Analytical Result (F/QCO-001)
+Ran: 18 Nov 2026, 16:00 Asia/Jakarta
+Range: 2026-11-18 through 2026-11-18
+Result: OK
+
+Stored in the database
+2026-11-18   tickets 18   analysed T11, T12   certificates 18
+
+Skipped
+None.
+
+Failed
+None.
+————————————————————————————————————————
+Daily Storage Tank Analytical Result (F/QCO-001)
+Ran: 19 Nov 2026, 16:00 Asia/Jakarta
+Range: 2026-11-19 through 2026-11-19
+Result: OK
+
+Stored in the database
+2026-11-19   tickets 19   analysed T11   certificates 19
+
+Skipped
+None.
+
+Failed
+None.
+————————————————————————————————————————
+Daily Storage Tank Analytical Result (F/QCO-001)
+Ran: 20 Nov 2026, 16:00 Asia/Jakarta
+Range: 2026-11-20 through 2026-11-20
+Result: OK
+
+Stored in the database
+2026-11-20   tickets 19   analysed T11, T12, T22, T23, T24   certificates 19
+
+Skipped
+None.
+
+Failed
+None.
+————————————————————————————————————————
+Daily Storage Tank Analytical Result (F/QCO-001)
+Ran: 23 Nov 2026, 09:38 Asia/Jakarta
+Range: 2026-11-21 through 2026-11-23
+Result: OK
+
+Stored in the database
+None.
+
+Skipped
+2026-11-21   tickets 19   no analysis dated that day
+2026-11-22   tickets 19   no analysis dated that day
+2026-11-23   tickets 19   no analysis dated that day
+
+Failed
+None.
+————————————————————————————————————————
+Daily Storage Tank Analytical Result (F/QCO-001)
+Ran: 23 Nov 2026, 16:03 Asia/Jakarta
+Range: 2026-11-21 through 2026-11-23
+Result: OK
+
+Stored in the database
+2026-11-23   tickets 19   analysed T07, T11, T22, T23, T28   certificates 19
+
+Skipped
+2026-11-21   tickets 19   no analysis dated that day
+2026-11-22   tickets 19   no analysis dated that day
+
+Failed
+None.
+————————————————————————————————————————
+Daily Storage Tank Analytical Result (F/QCO-001)
+Ran: 24 Nov 2026, 16:00 Asia/Jakarta
+Range: 2026-11-24 through 2026-11-24
+Result: OK
+
+Stored in the database
+2026-11-24   tickets 19   analysed T07, T11, T12, T22, T23, T24, T25, T26   certificates 19
+
+Skipped
+None.
+
+Failed
+None.
+————————————————————————————————————————
+Daily Storage Tank Analytical Result (F/QCO-001)
+Ran: 25 Nov 2026, 16:00 Asia/Jakarta
+Range: 2026-11-25 through 2026-11-25
+Result: OK
+
+Stored in the database
+2026-11-25   tickets 19   analysed T07, T22, T23, T24, T25   certificates 19
+
+Skipped
+None.
+
+Failed
+None.
+————————————————————————————————————————
+Daily Storage Tank Analytical Result (F/QCO-001)
+Ran: 26 Nov 2026, 16:06 Asia/Jakarta
+Range: 2026-11-26 through 2026-11-26
+Result: OK
+
+Stored in the database
+2026-11-26   tickets 19   analysed T01, T07, T12, T23, T24, T25, T26   certificates 19
+
+Skipped
+None.
+
+Failed
+None.
+————————————————————————————————————————
+Daily Storage Tank Analytical Result (F/QCO-001)
+Ran: 27 Nov 2026, 16:00 Asia/Jakarta
+Range: 2026-11-27 through 2026-11-27
+Result: OK
+
+Stored in the database
+2026-11-27   tickets 19   analysed T07, T12, T23, T24, T28   certificates 19
+
+Skipped
+None.
+
+Failed
+None.
+————————————————————————————————————————
+Daily Storage Tank Analytical Result (F/QCO-001)
+Ran: 30 Nov 2026, 08:30 Asia/Jakarta
+Range: 2026-11-28 through 2026-11-30
+Result: OK
+
+Stored in the database
+None.
+
+Skipped
+2026-11-28   tickets 19   no analysis dated that day
+2026-11-29   tickets 19   no analysis dated that day
+2026-11-30   tickets 19   no analysis dated that day
+
+Failed
+None.
+————————————————————————————————————————
+Daily Storage Tank Analytical Result (F/QCO-001)
+Ran: 30 Nov 2026, 16:00 Asia/Jakarta
+Range: 2026-11-28 through 2026-11-30
+Result: OK
+
+Stored in the database
+2026-11-30   tickets 19   analysed T11, T22, T25   certificates 19
+
+Skipped
+2026-11-28   tickets 19   no analysis dated that day
+2026-11-29   tickets 19   no analysis dated that day
+
+Failed
+None.
+————————————————————————————————————————
+Daily Storage Tank Analytical Result (F/QCO-001)
+Ran: 01 Dec 2026, 16:00 Asia/Jakarta
+Range: 2026-12-01 through 2026-12-01
+Result: OK
+
+Stored in the database
+2026-12-01   tickets 19   analysed T07, T11, T22, T24   certificates 19
+
+Skipped
+None.
+
+Failed
+None.
+————————————————————————————————————————
+Daily Storage Tank Analytical Result (F/QCO-001)
+Ran: 02 Dec 2026, 16:18 Asia/Jakarta
+Range: 2026-12-02 through 2026-12-02
+Result: OK
+
+Stored in the database
+2026-12-02   tickets 19   analysed T07, T11, T22, T24   certificates 19
+
+Skipped
+None.
+
+Failed
+None.
+————————————————————————————————————————
+Daily Storage Tank Analytical Result (F/QCO-001)
+Ran: 03 Dec 2026, 16:00 Asia/Jakarta
+Range: 2026-12-03 through 2026-12-03
+Result: OK
+
+Stored in the database
+2026-12-03   tickets 19   analysed T07, T11, T22, T24   certificates 19
+
+Skipped
+None.
+
+Failed
+None.
+————————————————————————————————————————
+Daily Storage Tank Analytical Result (F/QCO-001)
+Ran: 04 Dec 2026, 16:00 Asia/Jakarta
+Range: 2026-12-04 through 2026-12-04
+Result: OK
+
+Stored in the database
+2026-12-04   tickets 19   analysed T01, T07, T08, T22, T24, T25, T28   certificates 19
+
+Skipped
+None.
+
+Failed
+None.
+————————————————————————————————————————
+Daily Storage Tank Analytical Result (F/QCO-001)
+Ran: 07 Dec 2026, 08:33 Asia/Jakarta
+Range: 2026-12-05 through 2026-12-07
+Result: OK
+
+Stored in the database
+None.
+
+Skipped
+2026-12-05   tickets 19   no analysis dated that day
+2026-12-06   tickets 19   no analysis dated that day
+2026-12-07   tickets 19   no analysis dated that day
+
+Failed
+None.
+————————————————————————————————————————

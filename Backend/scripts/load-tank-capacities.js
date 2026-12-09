@@ -14,6 +14,7 @@ import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import dotenv from 'dotenv'
 import pg from 'pg'
+import { pgPoolConfig } from '../src/pgConfig.js'
 
 dotenv.config()
 const here = path.dirname(fileURLToPath(import.meta.url))
@@ -32,7 +33,7 @@ if (!file || !process.env.DATABASE_URL) {
 const spec = JSON.parse(fs.readFileSync(file, 'utf8'))
 if (!['ton', 'kg'].includes(spec.unit)) throw new Error('unit must be ton or kg')
 
-const pool = new pg.Pool({ connectionString: process.env.DATABASE_URL })
+const pool = new pg.Pool(pgPoolConfig())
 try {
   const tanks = await pool.query(
     'SELECT t.id, t.code FROM tanks t JOIN plants p ON p.id = t.plant_id WHERE p.site_id = $1',

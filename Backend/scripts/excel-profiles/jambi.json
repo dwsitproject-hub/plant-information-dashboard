@@ -1,0 +1,63 @@
+{
+  "commodityId": "cpo",
+  "timezone": "Asia/Jakarta",
+  "sheet": "Stok per PT",
+  "dateColumn": "B",
+  "firstDataRow": 13,
+  "headerRows": {
+    "tankName": 11,
+    "metric": 12
+  },
+  "unit": "kg",
+  "blockWidth": 3,
+  "rules": {
+    "revisionWindowDays": 7,
+    "loadFrom": "2026-11-01"
+  },
+  "crossCheck": {
+    "enabled": true,
+    "sheet": "Report harian"
+  },
+  "siteId": "jambi",
+  "plantId": null,
+  "name": "Jambi bulking (BSU QQ Pelita)",
+  "filePattern": "Laporan Harian BSU QQ Pelita*.xlsx",
+  "blocks": [
+    {
+      "startColumn": "AQS",
+      "sourceLabel": "STORAGE T30",
+      "tankCode": "T30",
+      "metrics": {
+        "stock": "STOCK",
+        "ffa": "FFA",
+        "moistureImpurities": "M&I"
+      }
+    },
+    {
+      "startColumn": "AQV",
+      "sourceLabel": "STORAGE T49",
+      "tankCode": "T49",
+      "aliases": [
+        "T26"
+      ],
+      "metrics": {
+        "stock": "STOCK",
+        "ffa": "FFA",
+        "moistureImpurities": "M&I"
+      }
+    },
+    {
+      "startColumn": "AQY",
+      "sourceLabel": "STORAGE T 60",
+      "tankCode": "T60",
+      "aliases": [
+        "T27"
+      ],
+      "metrics": {
+        "stock": "STOCK",
+        "ffa": "FFA",
+        "moistureImpurities": "M&I"
+      }
+    }
+  ]
+}

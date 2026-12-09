@@ -12,6 +12,7 @@
 import 'dotenv/config'
 import bcrypt from 'bcryptjs'
 import pg from 'pg'
+import { pgPoolConfig } from '../src/pgConfig.js'
 import { SITE_ID } from '../src/scope.js'
 
 const MIN_LENGTH = 12
@@ -38,7 +39,7 @@ try {
   process.exit(1)
 }
 
-const pool = new pg.Pool({ connectionString: process.env.DATABASE_URL })
+const pool = new pg.Pool(pgPoolConfig())
 const siteId = SITE_ID
 
 const client = await pool.connect()

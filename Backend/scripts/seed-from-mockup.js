@@ -4,6 +4,7 @@ import { fileURLToPath } from 'node:url'
 import bcrypt from 'bcryptjs'
 import dotenv from 'dotenv'
 import pg from 'pg'
+import { pgPoolConfig } from '../src/pgConfig.js'
 import { SITE_ID, PLANT_ID } from '../src/scope.js'
 import { requireSiteReplaceConfirmed } from './guard.js'
 import { seedDefaultStorageSpecs } from '../src/qualityRules.js'
@@ -15,7 +16,7 @@ const dataDir = process.env.SEED_DATA_DIR || path.resolve(here, '../../Frontend/
 const siteId = SITE_ID
 const plantId = PLANT_ID
 requireSiteReplaceConfirmed('seed-from-mockup', siteId)
-const pool = new pg.Pool({ connectionString: process.env.DATABASE_URL })
+const pool = new pg.Pool(pgPoolConfig())
 
 const FORMS = [
   ['F/TNF-003', 'Storage Tank Sounding Report', 'f80caa03-a6b0-4ad7-b823-459b2f828ce3', 'sounding', '06:30,14:30'],

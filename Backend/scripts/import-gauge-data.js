@@ -4,14 +4,16 @@
  *   node scripts/import-gauge-data.js backups/gauge-data.json            dry run: does everything, then rolls back
  *   node scripts/import-gauge-data.js backups/gauge-data.json --apply    saves it
  *
- * The sites must already exist here with the same ids (they come from DataHub). Everything runs in one
- * transaction. Rows already here are updated, never duplicated, so it can be run again after a poll.
+ * The file also carries the companies and sites (with their DataHub codes). Missing ones are created. One that
+ * already exists, without a DataHub code yet (an old staging copy), adopts the code and name from the file. One that
+ * already has a DataHub code is left as it is. Everything runs in one transaction. Rows already here are updated, never duplicated, so it can be run again after a poll.
  * User ids are not carried over. Gauge passwords are never in the file.
  * Reads DATABASE_URL from Backend/.env or the environment.
  */
 import fs from 'node:fs'
 import dotenv from 'dotenv'
 import pg from 'pg'
+import { pgPoolConfig } from '../src/pgConfig.js'
 
 dotenv.config()
 
@@ -25,10 +27,36 @@ if (!file || !process.env.DATABASE_URL) {
 const bundle = JSON.parse(fs.readFileSync(file, 'utf8'))
 if (bundle.version !== 1) throw new Error(`Unsupported file version ${bundle.version}`)
 const t = bundle.tables
-const pool = new pg.Pool({ connectionString: process.env.DATABASE_URL })
+const pool = new pg.Pool(pgPoolConfig())
 
 // One statement per table. $1 is the table's rows as JSON.
 const STEPS = [
+  [
+    'companies',
+    `INSERT INTO companies (id, code, name, short_name, company_code_sap, country, hub_code, hub_record_id, hub_version,
+                           hub_updated_at, is_active, is_activated)
+     SELECT id, code, name, short_name, company_code_sap, country, hub_code, hub_record_id, hub_version,
+            hub_updated_at, COALESCE(is_active, TRUE), COALESCE(is_activated, FALSE)
+     FROM jsonb_populate_recordset(NULL::companies, $1::jsonb)
+     ON CONFLICT (id) DO UPDATE SET name = EXCLUDED.name, short_name = EXCLUDED.short_name,
+       company_code_sap = EXCLUDED.company_code_sap, country = EXCLUDED.country, hub_code = EXCLUDED.hub_code,
+       hub_record_id = EXCLUDED.hub_record_id, hub_version = EXCLUDED.hub_version, hub_updated_at = EXCLUDED.hub_updated_at,
+       updated_at = NOW()
+     WHERE companies.hub_code IS NULL`,
+  ],
+  [
+    'sites',
+    // A new gauge site is switched on so its screens show. An existing site keeps its own on/off setting.
+    `INSERT INTO sites (id, company_id, name, timezone, address, hub_code, hub_record_id, hub_version, hub_updated_at,
+                       is_active, is_activated)
+     SELECT id, company_id, name, timezone, address, hub_code, hub_record_id, hub_version, hub_updated_at,
+            COALESCE(is_active, TRUE), COALESCE(is_activated, TRUE)
+     FROM jsonb_populate_recordset(NULL::sites, $1::jsonb)
+     ON CONFLICT (id) DO UPDATE SET name = EXCLUDED.name, address = EXCLUDED.address, hub_code = EXCLUDED.hub_code,
+       hub_record_id = EXCLUDED.hub_record_id, hub_version = EXCLUDED.hub_version, hub_updated_at = EXCLUDED.hub_updated_at,
+       updated_at = NOW()
+     WHERE sites.hub_code IS NULL`,
+  ],
   [
     'plants',
     `INSERT INTO plants (id, site_id, name, is_active)
@@ -146,10 +174,10 @@ const STEPS = [
 
 const client = await pool.connect()
 try {
-  const sites = await client.query('SELECT id FROM sites WHERE id = ANY($1::text[])', [bundle.sites])
-  const missing = bundle.sites.filter((id) => !sites.rows.some((row) => row.id === id))
-  if (missing.length) {
-    throw new Error(`These sites do not exist here: ${missing.join(', ')}. Run the DataHub sync, or check the site ids, first.`)
+  if (!(t.sites ?? []).length) {
+    const present = await client.query('SELECT id FROM sites WHERE id = ANY($1::text[])', [bundle.sites])
+    const missing = bundle.sites.filter((id) => !present.rows.some((row) => row.id === id))
+    if (missing.length) throw new Error(`These sites are not here and the file does not carry them: ${missing.join(', ')}. Export again with the current script.`)
   }
   console.log(`${apply ? 'APPLY' : 'DRY RUN'}: ${file}, exported ${bundle.exportedAt}, sites ${bundle.sites.join(', ')}`)
 

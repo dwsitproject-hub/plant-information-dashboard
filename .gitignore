@@ -32,3 +32,7 @@ Backend/.env.staging.smoke
 # Gauge data exported for loading into staging
 Backend/backups/gauge-data-*.json
 staging-inbox/
+
+# Excel report folder task: this PC's state and reports, and its folder paths.
+Docs/exports/excel-report-sync/
+Frontend/excel-report-sources.json

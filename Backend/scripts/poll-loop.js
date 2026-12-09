@@ -14,6 +14,7 @@ import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import dotenv from 'dotenv'
 import pg from 'pg'
+import { pgPoolConfig } from '../src/pgConfig.js'
 import { runTankGaugingPoll } from '../src/tankgauging/poll.js'
 
 dotenv.config()
@@ -36,7 +37,7 @@ const everyMinutes = Math.max(1, Number(arg('every') ?? 15) || 15)
 const siteId = arg('siteId') ?? undefined
 const once = process.argv.includes('--once')
 
-const pool = new pg.Pool({ connectionString: process.env.DATABASE_URL })
+const pool = new pg.Pool(pgPoolConfig())
 // Keep the loop alive when an idle connection drops; the pool replaces it.
 pool.on('error', (error) => console.error('pg.pool.idle_client_error', error?.message ?? error))
 let stopping = false

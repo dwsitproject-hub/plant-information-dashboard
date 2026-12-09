@@ -3,6 +3,7 @@ import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import dotenv from 'dotenv'
 import pg from 'pg'
+import { pgPoolConfig } from '../src/pgConfig.js'
 import { SITE_ID, PLANT_ID } from '../src/scope.js'
 import { requireSiteReplaceConfirmed } from './guard.js'
 
@@ -13,7 +14,7 @@ const dataDir = path.resolve(here, '../../Frontend/src/data')
 const siteId = SITE_ID
 const plantId = PLANT_ID
 requireSiteReplaceConfirmed('load-dashboard-files', siteId)
-const pool = new pg.Pool({ connectionString: process.env.DATABASE_URL })
+const pool = new pg.Pool(pgPoolConfig())
 
 const CERT_TESTS = [
   ['ffa', 'lab.ffa'],

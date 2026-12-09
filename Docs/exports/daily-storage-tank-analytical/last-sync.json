@@ -1,13 +1,23 @@
 {
-  "ranAt": "2026-10-23T01:59:57.856Z",
+  "ranAt": "2026-12-07T01:33:31.269Z",
   "result": "OK",
-  "from": "2026-10-23",
-  "to": "2026-10-23",
+  "from": "2026-12-05",
+  "to": "2026-12-07",
   "downloaded": [],
   "skipped": [
     {
-      "day": "2026-10-23",
-      "tickets": 11,
+      "day": "2026-12-05",
+      "tickets": 19,
+      "reason": "no analysis dated that day"
+    },
+    {
+      "day": "2026-12-06",
+      "tickets": 19,
+      "reason": "no analysis dated that day"
+    },
+    {
+      "day": "2026-12-07",
+      "tickets": 19,
       "reason": "no analysis dated that day"
     }
   ],

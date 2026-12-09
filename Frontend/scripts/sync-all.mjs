@@ -65,6 +65,7 @@ export function reportText(report) {
     const exit = job.exitCode == null ? 'n/a' : String(job.exitCode)
     lines.push(`${job.name.padEnd(18)}  ${job.status.padEnd(6)}  exit ${exit.padEnd(4)}  ${seconds(job.durationMs)}s`)
     if (job.error) lines.push(`  ${job.error}`)
+    else if (job.note) lines.push(`  ${job.note}`)
   }
   lines.push('')
   return `${lines.join('\n')}\n`
