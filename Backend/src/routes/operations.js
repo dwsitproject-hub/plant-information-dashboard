@@ -266,6 +266,7 @@ export async function loadSiteTanks(site, asked = null) {
   const catalog = await loadCatalog()
   const idOf = await tankIdsByCode(site.id)
   const gaugeProfiles = await loadGaugeProfiles(gauged.map((row) => row.id))
+  const massProfiles = await loadGaugeProfiles([...thatDay.values()].filter((row) => row.massKg != null && row.tankPk).map((row) => row.tankPk))
   const tanks = [...known].map((tankId) => {
     const sounding = thatDay.get(tankId) ?? {
       roundIndex: 0,
@@ -296,6 +297,13 @@ export async function loadSiteTanks(site, asked = null) {
         }).capacityKg
         stock = { ...NO_STOCK, capacityKg }
       }
+    } else if (sounding.massKg != null) {
+      // A tank reported in mass (an Excel report site) has no level to calibrate from. Use the mass as given,
+      // with the tank's own capacity and bottom stock.
+      stock = stockFromGauge(sounding.massKg, massProfiles.get(sounding.tankPk ?? idOf.get(tankId)), {
+        volumeLitre: sounding.volumeLitre,
+        densityKgM3: sounding.densityKgM3,
+      })
     } else {
       const profile = catalog.profiles.get(idOf.get(tankId))
       if (profile) stock = stockFromProfile(profile, catalog.tables, sounding.soundingLevelM, sounding.temperatureC, sounding.operationalStatus)
