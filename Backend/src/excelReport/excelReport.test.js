@@ -192,5 +192,7 @@ test('days before loadFrom are read past but not loaded', () => {
   const out = parseStockSheet(rows, profile({ rules: { loadFrom: '2025-01-02' } }), { today: '2025-02-01' })
   assert.deepEqual(out.days.map((d) => d.recordedOn), ['2025-01-02', '2025-01-03'])
   assert.equal(out.stats.droppedBeforeLoadFrom, 1)
+  const early = parseStockSheet(sheet([row('2025-01-01', ['#REF!', 4, 0.3]), row('2025-01-02', [200, 4, 0.3])]), profile({ rules: { loadFrom: '2025-01-02' } }), { today: '2025-02-01' })
+  assert.deepEqual(early.warnings, [], 'a bad cell on a day that is not loaded is not reported')
   assert.throws(() => profile({ rules: { loadFrom: 'November' } }), /loadFrom/)
 })

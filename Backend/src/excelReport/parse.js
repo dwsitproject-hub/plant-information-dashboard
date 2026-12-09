@@ -133,6 +133,11 @@ export function parseStockSheet(rows, profile, { today }) {
       continue
     }
     stats.rows += 1
+    // Days before loadFrom are not loaded, so their cells are not checked either: no warnings about them.
+    if (profile.rules.loadFrom && date < profile.rules.loadFrom) {
+      stats.droppedBeforeLoadFrom += 1
+      continue
+    }
     const tanks = []
     for (const block of blocks) {
       const stock = numberCell(cell(rows, r, block.columns.stock))
@@ -192,14 +197,9 @@ export function parseStockSheet(rows, profile, { today }) {
   if (profile.rules.stopAfterLastNonZero && !lastWithStock) cutoff = ''
 
   const days = []
-  const loadFrom = profile.rules.loadFrom
   for (const day of [...byDate.values()].sort((a, b) => (a.recordedOn < b.recordedOn ? -1 : 1))) {
     if (!cutoff || day.recordedOn > cutoff || day.recordedOn > today) {
       stats.droppedAfterCutoff += 1
-      continue
-    }
-    if (loadFrom && day.recordedOn < loadFrom) {
-      stats.droppedBeforeLoadFrom += 1
       continue
     }
     days.push(day)

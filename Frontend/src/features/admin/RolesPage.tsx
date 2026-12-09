@@ -40,7 +40,7 @@ const VIEW_ONLY = new Set(['management-stock'])
 
 const GROUPS: Array<{ title: keyof Messages; keys: string[] }> = [
   { title: 'managementGroup', keys: ['management-stock'] },
-  { title: 'operationsGroup', keys: ['live-ops', 'ops-analytics', 'qc', 'daily-production', 'refinery-fractionation', 'utility', 'coverage'] },
+  { title: 'operationsGroup', keys: ['live-ops', 'ops-analytics', 'qc', 'daily-production', 'refinery-fractionation', 'utility', 'coverage', 'excel-reports'] },
   { title: 'masterGroup', keys: ['master-companies', 'master-sites', 'master-commodities', 'master-calibration', 'master-tanks', 'master-logsheets', 'master-quality-rules'] },
   { title: 'administration', keys: ['admin-users', 'admin-roles', 'admin-datahub'] },
 ]
@@ -54,6 +54,7 @@ const LABELS: Record<string, keyof Messages> = {
   'refinery-fractionation': 'refineryFractionation',
   utility: 'utility',
   coverage: 'coverage',
+  'excel-reports': 'excelReports',
   'master-companies': 'company',
   'master-sites': 'site',
   'master-commodities': 'commodities',

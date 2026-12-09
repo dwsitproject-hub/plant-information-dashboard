@@ -173,17 +173,6 @@ export async function ingestExcelReport(pool, input) {
     )
     const sourceId = source.rows[0].id
 
-    if (apply && fileHash && !input.force) {
-      const same = await client.query(
-        `SELECT id, started_at FROM report_ingest_runs WHERE source_id = $1 AND file_sha256 = $2 AND status = 'succeeded' ORDER BY id DESC LIMIT 1`,
-        [sourceId, fileHash],
-      )
-      if (same.rows[0]) {
-        await client.query('ROLLBACK')
-        return { status: 'already_loaded', runId: same.rows[0].id, loadedAt: same.rows[0].started_at }
-      }
-    }
-
     const { byCode, created } = await ensureTanks(client, profile, parsed, commodities)
 
     const days = parsed.days
@@ -207,9 +196,22 @@ export async function ingestExcelReport(pool, input) {
     const plan = planChanges(existing, days, { today, revisionWindowDays: profile.rules.revisionWindowDays })
     report.plan = { counts: plan.counts, changed: plan.changes.slice(0, 50), outsideWindow: plan.outsideWindow.length }
 
+    // The same file again is a no-op, but only when the database already matches it. If a value was changed
+    // after the load, loading the file again puts it back, so the guard looks at the diff, not just the hash.
+    if (apply && fileHash && !input.force && plan.counts.new === 0 && plan.counts.changed === 0) {
+      const same = await client.query(
+        `SELECT id, started_at FROM report_ingest_runs WHERE source_id = $1 AND file_sha256 = $2 AND status = 'succeeded' ORDER BY id DESC LIMIT 1`,
+        [sourceId, fileHash],
+      )
+      if (same.rows[0]) {
+        await client.query('ROLLBACK')
+        return { ...report, status: 'already_loaded', applied: false, runId: same.rows[0].id, loadedAt: same.rows[0].started_at }
+      }
+    }
+
     if (plan.outsideWindow.length && !input.allowRevisions) {
       await client.query('ROLLBACK')
-      return { ...report, status: 'needs_confirmation', applied: false, message: `${plan.outsideWindow.length} past value(s) older than ${profile.rules.revisionWindowDays} days would change. Review them and confirm (allowRevisions).` }
+      return { ...report, status: 'needs_confirmation', applied: false, message: `${plan.outsideWindow.length} past value(s) older than ${profile.rules.revisionWindowDays} days would change. Review them below and confirm.` }
     }
 
     const readings = []

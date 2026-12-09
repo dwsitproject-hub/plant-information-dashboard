@@ -8,6 +8,7 @@ import portfolio from './routes/portfolio.js'
 import production from './routes/production.js'
 import qc from './routes/qc.js'
 import utility from './routes/utility.js'
+import excelReports from './routes/excel-reports.js'
 import auth from './routes/auth.js'
 import hubAuth from './routes/hub-auth.js'
 import admin from './routes/admin.js'
@@ -89,6 +90,7 @@ app.use('/api/v1', operations)
 app.use('/api/v1', production)
 app.use('/api/v1/sites/:siteId/qc', qc)
 app.use('/api/v1/sites/:siteId/utility', utility)
+app.use('/api/v1/sites/:siteId/excel-reports', excelReports)
 
 // Unknown API paths answer JSON, not Express's HTML page.
 app.use('/api', (_req, res) => res.status(404).json({ error: 'not_found' }))

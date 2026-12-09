@@ -1,6 +1,6 @@
 # Excel report ingest: Palembang and Jambi (bulking sites on a 3rd-party plant)
 
-Status (2026-12-09): **Phase 1 built and verified** (migration, parser, load, CLI, tests). Screens, upload and the folder task are not built yet. Written after reading both workbooks and the existing sounding, tank-gauging and DataHub code.
+Status (2026-12-09): **Phase 1 and Phase 2 built and verified** (migration, parser, load, CLI, tests, upload API, screen). The folder task (Phase 3) is not built yet. Written after reading both workbooks and the existing sounding, tank-gauging and DataHub code.
 
 ## Decisions
 
@@ -61,6 +61,22 @@ Third source type next to the two we have:
 | LogSheet | Bekasi and the other plants | PC task downloads logsheet days, outbox, staging inbox |
 | Tank gauge (ATG) | Bontang, Tanjung Pura | API poller writes rounds |
 | **Excel report (new)** | **Palembang, Jambi** | **Workbook upload or watched folder, parsed by a mapping profile** |
+
+## What is built (Phase 2)
+
+| Piece | File |
+| --- | --- |
+| Shared entry point: read, parse, cross-check, load (used by upload now, folder task next) | `Backend/src/excelReport/service.js` |
+| API under `/api/v1/sites/:siteId/excel-reports`: `GET /` sources, `PUT /profile` (Administrator), `POST /:id/preview`, `POST /:id/apply?allowRevisions=1&force=1`, `GET /:id/runs`. The workbook is the raw request body (`application/octet-stream`, name in `X-File-Name`), so no upload library | `Backend/src/routes/excel-reports.js` |
+| Page right `excel-reports` (view = see, edit = preview and apply), site access enforced per site | `Backend/src/access.js` |
+| Screen "Excel report load": mapping summary, choose file, automatic preview (counts, cross-check, changed past values, warnings), confirm, Apply, recent loads, Administrator mapping editor | `Frontend/src/features/excel-reports/ExcelReportsPage.tsx`, route `/data-load/excel-reports`, sidebar entry, role label |
+| Request body limit 64 MB for `/api/` (JSON stays at the API's own 100 kb) | the four nginx configs |
+
+Verified in a real browser against a throwaway database with the real Jambi workbook: preview, cross-check, a tampered past value shown and confirmed, apply, run history. Also verified by API: wrong file is rejected with cell-level reasons (422) and logged as a rejected run, a non-xlsx is refused, a plant of another site is refused, a user without the site gets 403.
+
+Found and fixed while testing: the "same file already loaded" guard blocked a legitimate repair. A repeated file is now a no-op only when the database already matches it; otherwise it restores the differing values.
+
+Not in the screen yet: a visual column-picker for the mapping (it is a JSON editor with server-side validation that lists every problem), and tank capacity editing (use Master, Tank).
 
 ## 2. What is in the files (verified, not assumed)
 
