@@ -26,6 +26,7 @@ function inRange(iso, from, to) {
 const CERT_FIELD = {
   'lab.ffa': 'ffa',
   'lab.moisture': 'moisture',
+  'lab.mi': 'moistureImpurities',
   'lab.color_r': 'colorR',
   'lab.color_y': 'colorY',
   'lab.iv': 'iv',
@@ -75,7 +76,7 @@ router.get('/storage', async (req, res, next) => {
       .filter((row) => inRange(row.snapshot_on, from, to))
       .map((row) => {
         const testsForRow = {
-          ffa: null, moisture: null, colorR: null, colorY: null, iv: null, pv: null, smp: null,
+          ffa: null, moisture: null, moistureImpurities: null, colorR: null, colorY: null, iv: null, pv: null, smp: null,
           cloudPoint: null, anv: null, carotene: null, phosphorus: null, dobi: null, totox: null,
         }
         for (const test of byCertificate.get(row.id) ?? []) {
