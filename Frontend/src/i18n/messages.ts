@@ -56,6 +56,8 @@ export interface Messages {
   ffaAgeHint: string
   emptySpace: string
   labShort: string
+  labTop: string
+  labBottom: string
   labNotConnected: string
   labNotOnCertificate: string
   labNoResult: string
@@ -939,6 +941,8 @@ export const MESSAGES: Record<Locale, Messages> = {
     ffaAgeHint: 'Red when the latest lab result is more than 7 days old.',
     emptySpace: 'Empty space',
     labShort: 'Lab',
+    labTop: 'Top',
+    labBottom: 'Bottom',
     labNotConnected: 'Lab results are not connected for this site yet.',
     labNotOnCertificate: 'Not on the latest certificate for this product',
     labNoResult: 'No lab result yet',
@@ -1820,6 +1824,8 @@ export const MESSAGES: Record<Locale, Messages> = {
     ffaAgeHint: 'Merah jika hasil lab terbaru berumur lebih dari 7 hari.',
     emptySpace: 'Ruang kosong',
     labShort: 'Lab',
+    labTop: 'Atas',
+    labBottom: 'Bawah',
     labNotConnected: 'Hasil lab belum terhubung untuk site ini.',
     labNotOnCertificate: 'Tidak ada di sertifikat terbaru untuk produk ini',
     labNoResult: 'Belum ada hasil lab',

@@ -90,7 +90,7 @@ export function presentTank(sounding, lab, stock, timeZone) {
     massAvailability: stock.quantityKg == null ? 'unavailable' : 'known',
     fillRatio: stock.levelRatio,
     quality: lab
-      ? assessStorage(oilFamily, lab.parameters, lab.analysisDate, timeZone, { ...(lab.judged ?? {}), commodityId: lab.commodityId ?? null, limits: lab.limits ?? [] })
+      ? { ...assessStorage(oilFamily, lab.parameters, lab.analysisDate, timeZone, { ...(lab.judged ?? {}), commodityId: lab.commodityId ?? null, limits: lab.limits ?? [] }), samples: lab.samples ?? null }
       : null,
   }
 }

@@ -36,11 +36,27 @@ export interface LabParameter {
   unit: string
 }
 
+/** One test of a certificate with separate top and bottom samples (a workbook site). */
+export interface LabSample {
+  code: string
+  label: string
+  unit: string
+  digits: number
+  top: number | null
+  bottom: number | null
+  /** The only reading, when the test has no top/bottom split. */
+  value: number | null
+  /** Text such as a colour: kept as written. */
+  text: string | null
+}
+
 export interface TankQuality {
   analysisDate: string | null
   ageDays: number | null
   retestRequired: boolean
   parameters: LabParameter[]
+  /** Every test with its top and bottom sample, for sites that report them. Null otherwise. */
+  samples?: LabSample[] | null
   storageVerdict: StorageVerdict
   /** From the API: the product's limits (Master > Commodities) and the ones this result breaks. */
   commodityId?: string | null

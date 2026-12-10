@@ -3,7 +3,7 @@ import { query } from '../db.js'
 import { requireAny, requireAuth, requireSiteAccess, requireSiteModule } from '../access.js'
 import { loadCatalog, tankIdsByCode } from '../catalog.js'
 import { evaluateStorage, limitsFor, loadStorageRules, valuesFromTests } from '../qualityRules.js'
-import { labParameters } from '../domain/lab.js'
+import { labParameters, labSamples } from '../domain/lab.js'
 import { massToKg, stockFromGauge, stockFromProfile } from '../domain/stock.js'
 import { assessStorage, oilFamilyOf, presentLogistics, presentTank } from '../domain/present.js'
 import { gaugeMeta, liveSounding, loadGaugedTanks, newestReading } from '../tankgauging/live.js'
@@ -93,6 +93,7 @@ function labFrom(row) {
     snapshotOn: row.snapshot_on,
     temperatureC: num(row.temperature_c),
     parameters: labParameters(row.tests),
+    samples: labSamples(row.tests),
     judged: row.judged ?? null,
     commodityId: row.commodity_id ?? null,
     limits: row.limits ?? [],
@@ -108,7 +109,7 @@ async function certificateLabs(siteId) {
   const result = await query(
     `SELECT t.code AS tank_code, c.oil AS product_name, c.analysis_date, c.snapshot_on, c.temperature_c, c.odor,
             COALESCE(c.commodity_id, a.commodity_id, al.commodity_id) AS commodity_id,
-            p.canonical_code, p.numeric_value
+            p.canonical_code, p.numeric_value, p.text_value
      FROM storage_certificates c
      JOIN tanks t ON t.id = c.tank_id
      LEFT JOIN commodity_aliases a ON a.site_id = c.site_id AND a.source_text = c.oil
@@ -502,6 +503,7 @@ export async function loadTankLabs(site, tankId) {
       snapshotOn: lab.snapshotOn,
       analysisDate: lab.analysisDate,
       parameters: quality.parameters,
+      samples: lab.samples,
       storageVerdict: quality.storageVerdict,
     }
   })

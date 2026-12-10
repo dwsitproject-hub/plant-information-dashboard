@@ -1,4 +1,4 @@
-import type { ReactNode } from 'react'
+import { Fragment, type ReactNode } from 'react'
 import { useLocale } from '../../i18n/LocaleContext.tsx'
 import type { TankLive } from '../../domain/types.ts'
 import { sourceOfTanks } from '../../domain/dataSource.ts'
@@ -75,7 +75,8 @@ export function TankCard({
   const ageTitle = stale && tank.quality?.analysisDate
     ? t.qualityAge.replace('{age}', String(tank.quality.ageDays)).replace('{day}', formatDay(tank.quality.analysisDate, locale))
     : undefined
-  const showLabRow = hasLabData && (hasLabValue || tank.quality?.retestRequired || quarantined || outOfSpec)
+  const samples = tank.quality?.samples?.length ? tank.quality.samples : null
+  const showLabRow = hasLabData && (hasLabValue || samples != null || tank.quality?.retestRequired || quarantined || outOfSpec)
 
   return (
     <article className={[
@@ -139,7 +140,28 @@ export function TankCard({
               {varianceCount > 0 && <span className="badge badge--variance" title={t.qualityChangedFlag}>{t.qualityChangedFlag}</span>}
             </span>
           </div>
-          <div className="tank-lab__grid">
+          {samples && (
+            <div className="tank-lab__samples" title={analysed}>
+              <span />
+              <small>{t.labTop}</small>
+              <small>{t.labBottom}</small>
+              {samples.map((sample) => {
+                const shown = (v: number | null) => (v == null ? '–' : formatMeasure(v, sample.digits))
+                const unit = sample.unit === '%' ? '%' : ''
+                return (
+                  <Fragment key={sample.code}>
+                    <small>{sample.label}</small>
+                    {sample.text != null
+                      ? <b className="tank-lab__text" title={sample.text}>{sample.text}</b>
+                      : sample.value != null
+                        ? <b className="tank-lab__single">{shown(sample.value)}{unit}</b>
+                        : (<><b>{shown(sample.top)}{unit}</b><b>{shown(sample.bottom)}{unit}</b></>)}
+                  </Fragment>
+                )
+              })}
+            </div>
+          )}
+          <div className="tank-lab__grid" hidden={samples != null}>
             {slots.map((slot) => slot.value == null
               ? (
                 <span key={slot.key} className="tank-lab__cell tank-lab__cell--missing">

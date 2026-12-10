@@ -914,6 +914,39 @@ button.qty-link.qty-link--alert {
   font-size: var(--font-size-xs);
 }
 
+.tank-lab__samples {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) minmax(0, 1fr);
+  gap: 1px 8px;
+  align-items: baseline;
+}
+
+.tank-lab__samples small {
+  color: var(--color-text-steel);
+  font-size: var(--font-size-xs);
+  line-height: 1.3;
+}
+
+.tank-lab__samples b {
+  color: var(--color-text-charcoal);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
+  font-variant-numeric: tabular-nums;
+  line-height: 1.3;
+  white-space: nowrap;
+}
+
+.tank-lab__samples .tank-lab__single,
+.tank-lab__samples .tank-lab__text {
+  grid-column: 2 / 4;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.tank-lab__grid[hidden] {
+  display: none;
+}
+
 .tank-lab__grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
