@@ -52,7 +52,7 @@ try {
   const stored = (await pool.query('SELECT id, profile FROM report_sources WHERE site_id = $1 AND name = $2', [profile.siteId, profile.name])).rows[0]
   const same = stored && mappingFingerprint(stored.profile) === mappingFingerprint(profile)
   console.log(`Source:    "${profile.name}" - ${!stored ? 'not stored yet' : same ? 'already stored with this mapping' : 'stored with a DIFFERENT mapping (would be replaced)'}`)
-  console.log(`Loads from ${profile.rules.loadFrom ?? 'the first reported day'}, ${profile.blocks.filter((b) => !b.ignore).length} tank block(s).`)
+  console.log(`Loads from ${profile.rules.loadFrom ?? 'the first reported day'}, ${profile.layout === 'daySheets' ? 'one sheet per day, tanks matched to the plant by code' : `${profile.blocks.filter((b) => !b.ignore).length} tank block(s)`}.`)
 
   if (!args.apply) {
     console.log('\nChecked only. Add --apply to store it.')

@@ -4,7 +4,7 @@
  */
 import fs from 'node:fs'
 import XLSX from 'xlsx'
-import { MAX_WORKBOOK_BYTES, sheetRowsFrom } from './sheetRows.js'
+import { daySheetRowsFrom, MAX_WORKBOOK_BYTES, sheetRowsFrom } from './sheetRows.js'
 
 export { looksLikeXlsx, MAX_WORKBOOK_BYTES, sha256, sheetsFor } from './sheetRows.js'
 
@@ -16,4 +16,8 @@ export function readFileBuffer(filePath) {
 
 export function readSheets(buffer, sheetNames) {
   return sheetRowsFrom(XLSX, buffer, sheetNames)
+}
+
+export function readDaySheets(buffer, pick) {
+  return daySheetRowsFrom(XLSX, buffer, pick)
 }

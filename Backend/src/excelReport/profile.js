@@ -49,6 +49,7 @@ const MIN_DATE = '2000-01-01'
  * so a person fixing it does not need one round trip per mistake.
  */
 export function validateProfile(input) {
+  if (input && typeof input === 'object' && input.layout === 'daySheets') return validateDaySheetProfile(input)
   const errors = []
   const p = input && typeof input === 'object' ? input : {}
   const need = (cond, message) => {
@@ -142,6 +143,61 @@ export function validateProfile(input) {
     blocks: normalizedBlocks,
     rules: { ...DEFAULT_RULES, ...(p.rules ?? {}) },
     crossCheck: p.crossCheck?.enabled ? { enabled: true, sheet: text(p.crossCheck.sheet) || 'Report harian' } : { enabled: false },
+    minDate: MIN_DATE,
+  }
+}
+
+const SECTION_TITLES = ['RAW MATERIAL', 'DETAIL CPO', 'CO PRODUCT EDIBLE', 'PRODUCT EDIBLE', 'PRODUCT BIODIESEL', 'PRODUCT SOLID', 'CHEMICAL']
+
+/**
+ * A profile for a workbook with one sheet per day (the Tanjung Pura STR, form F/PPC-004). There is no block
+ * of columns per tank: tanks are rows, matched to the plant's tanks by code, and the quality columns are found
+ * from the header rows of each section. See Docs/Plan/STR-Tanjungpura-Ingest.md.
+ */
+function validateDaySheetProfile(p) {
+  const errors = []
+  const need = (cond, message) => {
+    if (!cond) errors.push(message)
+  }
+  const text = (v) => (typeof v === 'string' ? v.trim() : '')
+  need(text(p.siteId), 'siteId is required')
+  const dateCell = text(p.dateCell) || 'D5'
+  need(/^[A-Za-z]{1,3}[1-9]\d{0,3}$/.test(dateCell), 'dateCell must be a cell such as D5')
+  const columns = { tankCode: 'C', cargo: 'D', capacity: 'E', ...(p.columns ?? {}) }
+  for (const [key, letters] of Object.entries(columns)) need(columnIndex(letters) != null, `columns.${key} must be column letters`)
+  const unit = p.unit ?? 'ton'
+  need(['kg', 'ton'].includes(unit), 'unit must be kg or ton')
+  const quantitySource = p.quantity?.source ?? 'atg'
+  need(['atg', 'manual'].includes(quantitySource), 'quantity.source must be atg or manual')
+  const loadFrom = p.rules?.loadFrom ?? null
+  need(loadFrom == null || /^\d{4}-\d{2}-\d{2}$/.test(String(loadFrom)), 'rules.loadFrom must be a date as yyyy-mm-dd')
+  const aliases = p.tankAliases ?? {}
+  need(aliases && typeof aliases === 'object' && !Array.isArray(aliases), 'tankAliases must map a workbook code to a tank code')
+  if (errors.length) {
+    const error = new Error(`Invalid profile: ${errors.join('; ')}`)
+    error.code = 'invalid_profile'
+    error.errors = errors
+    throw error
+  }
+  return {
+    layout: 'daySheets',
+    siteId: text(p.siteId),
+    plantId: text(p.plantId) || null,
+    name: text(p.name) || text(p.siteId),
+    commodityId: null,
+    timezone: text(p.timezone) || 'Asia/Jakarta',
+    filePattern: text(p.filePattern) || null,
+    dateCell: dateCell.toUpperCase(),
+    formCode: text(p.formCode) || null,
+    columns: Object.fromEntries(Object.entries(columns).map(([k, v]) => [k, String(v).toUpperCase()])),
+    unit,
+    quantity: { source: quantitySource },
+    sections: Array.isArray(p.sections) && p.sections.length ? p.sections.map(normalizeLabel) : SECTION_TITLES,
+    labels: p.labels && typeof p.labels === 'object' ? p.labels : {},
+    tankAliases: Object.fromEntries(Object.entries(aliases).map(([k, v]) => [normalizeLabel(k), String(v).trim()])),
+    blocks: [],
+    rules: { ...DEFAULT_RULES, qualityOnlyWithStock: true, stopAfterLastNonZero: false, ...(p.rules ?? {}) },
+    crossCheck: { enabled: false },
     minDate: MIN_DATE,
   }
 }

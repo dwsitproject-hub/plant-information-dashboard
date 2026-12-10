@@ -4,6 +4,7 @@
  */
 import { localDate } from '../tankgauging/rounds.js'
 import { ingestExcelReport } from './ingest.js'
+import { ingestStrReport } from './strIngest.js'
 import { parseWorkbookIsolated } from './isolated.js'
 import { validateProfile } from './profile.js'
 import { sha256 } from './sheetRows.js'
@@ -39,6 +40,15 @@ export async function loadWorkbook(pool, source, buffer, options) {
   if (!read.ok) {
     if (apply) await recordRejected(pool, source.id, { fileName, hash, mode, userId, message: read.message, problems: read.problems ?? [] })
     return { status: 'rejected', code: read.code, message: read.message, problems: read.problems ?? [], sha256: hash }
+  }
+
+  if (profile.layout === 'daySheets') {
+    const quantitySource = ['atg', 'manual'].includes(options.quantitySource) ? options.quantitySource : profile.quantity.source
+    const result = await ingestStrReport(pool, {
+      profile, parsed: read.parsed, mode, today: day, apply, allowRevisions, force, userId, quantitySource,
+      file: { name: fileName, sha256: hash },
+    })
+    return { ...result, sha256: hash, today: day }
   }
 
   const result = await ingestExcelReport(pool, {

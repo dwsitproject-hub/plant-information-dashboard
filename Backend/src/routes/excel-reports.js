@@ -27,6 +27,10 @@ function toSource(row) {
     lastRunOk: row.last_run_ok,
     lastError: row.last_error,
     summary: {
+      layout: profile.layout ?? 'dateColumn',
+      quantitySource: profile.quantity?.source ?? null,
+      dateCell: profile.dateCell ?? null,
+      formCode: profile.formCode ?? null,
       sheet: profile.sheet,
       dateColumn: profile.dateColumn,
       commodityId: profile.commodityId,
@@ -137,6 +141,7 @@ async function handleUpload(req, res, next, apply) {
       apply,
       allowRevisions: apply && req.query.allowRevisions === '1',
       force: apply && req.query.force === '1',
+      quantitySource: ['atg', 'manual'].includes(req.query.quantity) ? req.query.quantity : undefined,
       userId: req.sessionUser.id,
     })
     // A rejected workbook is the person's to fix (wrong file, shifted sheet): 422 with the reasons.

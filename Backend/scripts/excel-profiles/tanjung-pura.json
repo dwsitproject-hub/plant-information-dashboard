@@ -1,0 +1,13 @@
+{
+  "layout": "daySheets",
+  "name": "Tanjung Pura STR (F/PPC-004)",
+  "timezone": "Asia/Jakarta",
+  "filePattern": "STR*.xlsx",
+  "dateCell": "D5",
+  "formCode": "F/PPC-004",
+  "unit": "ton",
+  "quantity": { "source": "atg" },
+  "columns": { "tankCode": "C", "cargo": "D", "capacity": "E" },
+  "rules": { "revisionWindowDays": 7, "loadFrom": "2026-12-01" },
+  "tankAliases": {}
+}
