@@ -1,16 +1,17 @@
 #!/usr/bin/env bash
-# PID Zone B pilot preflight - READ-ONLY, changes nothing (guideline: "Run a pre-flight check").
+# PID two-zone pilot preflight - READ-ONLY, changes nothing (guideline Phase 2, step 5).
 #
-#   bash deploy/zone-b-pilot/preflight.sh be     # on the Zone B BE server
-#   bash deploy/zone-b-pilot/preflight.sh fe     # on the Zone B FE server
+#   bash deploy/zone-b-pilot/preflight.sh be     # on BE Zone B and BE Zone A Test
+#   bash deploy/zone-b-pilot/preflight.sh fe     # on FE Zone B and FE Zone A Test
 #
-# Reports: is the server clean (nothing copied from Zone A is running), are the pilot ports free, a /24 for
+# Reports: which server this is, is it clean (nothing copied from Zone A is running), do the host routes go via
+# the vSwitch gateway (never a Docker bridge), are the pilot ports free, a /24 for
 # PID_SUBNET OUTSIDE 172.16.0.0/12 that collides with no Docker network or route, and the outbound paths
 # (both RDS hosts, the gauges, GitHub, registries). Every line starts with OK / WARN / FAIL / INFO; paste the
 # whole output back for review.
 #
 # Settings (environment, all optional): PORTS, RDS_HOST (production database host, for the one-time dump),
-# STAGING_RDS_HOST, GAUGES, TCP_CHECKS, BACKEND_ADDRS (FE: "172.28.96.51:13011 172.28.96.51:13012").
+# STAGING_RDS_HOST, GAUGES, TCP_CHECKS, ALB_ADDRS (FE: the ALB internal listener, default below).
 set -u
 ROLE="${1:-}"
 case "$ROLE" in be|fe) ;; *) echo "usage: preflight.sh be|fe"; exit 2 ;; esac
@@ -18,8 +19,11 @@ RUN="${PID_PILOT_DIR:-/opt/pid-pilot}"
 RDS_HOST="${RDS_HOST:-}"
 STAGING_RDS_HOST="${STAGING_RDS_HOST:-pgm-d9jx9o06qae8gf3h.pgsql.ap-southeast-5.rds.aliyuncs.com}"
 GAUGES="${GAUGES:-172.16.250.15:80 172.16.250.16:80 172.16.11.77:80 172.16.11.28:80}"
+ALB_ADDRS="${ALB_ADDRS:-172.28.92.68:13010 172.28.103.207:13010}"
+OFFICE_PROBE="${OFFICE_PROBE:-172.30.61.190}"   # any office laptop address
+SYNOLOGY="${SYNOLOGY:-172.30.1.94}"
 if [ "$ROLE" = be ]; then
-  PORTS="${PORTS:-13011 13012}"
+  PORTS="${PORTS:-13011}"
   TCP_CHECKS="${TCP_CHECKS:-${RDS_HOST:+$RDS_HOST:5432 }$STAGING_RDS_HOST:5432 $GAUGES github.com:22 registry.npmjs.org:443 registry-1.docker.io:443}"
 else
   PORTS="${PORTS:-8092}"
@@ -44,6 +48,21 @@ CRON=$( { crontab -l 2>/dev/null; cat /etc/cron.d/* 2>/dev/null; } | grep -vE '^
 [ -z "$CRON" ] && say OK "no cron lines on this host" || { say WARN "cron lines on this host - anything copied from Zone A must go before the pilot:"; echo "$CRON" | sed 's/^/        /'; }
 [ -f /etc/cron.d/pid-production ] && say FAIL "/etc/cron.d/pid-production exists on a pilot server" || true
 for d in "$RUN"; do [ -d "$d" ] && say INFO "$d exists: $(ls -A "$d" | tr '\n' ' ')" || say INFO "$d not created yet (mkdir -p $d; chmod 700 $d)"; done
+
+# -- host routes (guideline Phase 2, step 2): the default route goes via the vSwitch gateway, and the office and
+#    Synology lines must say "via <gateway> dev eth0", never "dev br-..." (a Docker network capturing the replies)
+say INFO "default route: $(ip route | awk '/^default/{print; exit}')"
+for t in "$SYNOLOGY" "$OFFICE_PROBE"; do
+  R=$(ip route get "$t" 2>/dev/null | head -1)
+  case "$R" in
+    *" dev br-"*|*" dev docker"*) say FAIL "route to $t goes into a Docker bridge: $R (remove the cloned Docker network once its app is stopped)" ;;
+    "") say FAIL "no route to $t" ;;
+    *) say OK "route to $t: $R" ;;
+  esac
+done
+say INFO "host nginx: $(systemctl is-active nginx 2>/dev/null || echo not installed)"
+FST=$(grep -nE 'cifs|nfs' /etc/fstab 2>/dev/null | grep -v '^[0-9]*:#')
+[ -z "$FST" ] && say OK "no network mounts in /etc/fstab" || { say WARN "network mounts in /etc/fstab (a clone carries production mounts - disable them before the next boot unless they are yours):"; echo "$FST" | sed 's/^/        /'; }
 
 # -- ports: ss sees host services too; docker ps -a sees stopped containers' reservations --
 LISTEN=$(ss -ltnH 2>/dev/null | awk '{print $4}' | sed -E 's/.*:([0-9]+)$/\1/' | sort -n | uniq)
@@ -82,7 +101,9 @@ print("NONE")
 PY
 )
 [ "$SUGGEST" = NONE ] && say FAIL "no free 192.168.32-250.0/24 - choose by hand with Infra" || say OK "suggested PID_SUBNET: $SUGGEST (outside 172.16.0.0/12; Infra must confirm the office/VPN ranges do not use it)"
-for hp in ${BACKEND_ADDRS:-}; do tcp "${hp%:*}" "${hp##*:}" && say OK "backend $hp answers" || say INFO "backend $hp not answering yet (expected before the backend release)"; done
+if [ "$ROLE" = fe ]; then
+  for hp in $ALB_ADDRS; do tcp "${hp%:*}" "${hp##*:}" && say OK "ALB internal listener $hp answers" || say INFO "ALB internal listener $hp not answering yet (expected before ALB setup, README Phase 7)"; done
+fi
 
 # -- outbound --
 for hp in $TCP_CHECKS; do

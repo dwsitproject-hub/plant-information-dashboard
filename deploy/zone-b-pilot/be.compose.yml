@@ -1,44 +1,38 @@
-# ZONE B PILOT - backend server (guide Step 4: "Isolated Zone B pilot"). TWO API containers on one server,
-# a stand-in for "one node per zone". Completely cut off from production: its own database (on the staging
-# RDS), its own settings in /opt/pid-pilot, no Hub sign-in, no cron, gauges switched off in the copy.
+# TWO-ZONE PILOT - backend server (guideline runbook, Phase 5). ONE API container per backend server:
+# run this file on BE Zone B (172.28.96.51) and on BE Zone A Test (172.28.85.51), with the same settings
+# except the bind address. Completely cut off from production: its own database (pid_pilot on the staging RDS),
+# its own settings in /opt/pid-pilot, no Hub sign-in, no cron, gauges switched off in the copy.
 # Runbook: deploy/zone-b-pilot/README.md. Run through dc.sh be (or release.sh), never by hand:
-#   /opt/pid-pilot/.env              PID_SUBNET, PID_PILOT_BIND_IP, optional ports (compose.env.example)
-#   /opt/pid-pilot/pilot.env         settings (pilot.env.example)
-#   /opt/pid-pilot/secrets.pilot.env secrets (secrets.pilot.env.example, chmod 600)
-# Names are prefixed pid-pilot so nothing here can be mistaken for, or collide with, the production pid-api.
+#   /opt/pid-pilot/.env               PID_SUBNET, PID_PILOT_BIND_IP, optional port (compose.env.example)
+#   /opt/pid-pilot/pilot.env          settings (pilot.env.example)
+#   /opt/pid-pilot/secrets.pilot.env  secrets (secrets.pilot.env.example, chmod 600)
+# Names carry "pilot" so nothing here can be mistaken for, or collide with, a production container.
 name: pid-pilot
 
-x-api: &api
-  image: pid-api:pilot
-  init: true
-  restart: unless-stopped
-  stop_grace_period: 30s
-  env_file:
-    - ./pilot.env
-    - ./secrets.pilot.env
-  environment:
-    NODE_ENV: production
-    PORT: 3010
-  volumes:
-    # Optional: the ApsaraDB CA for DATABASE_SSL_MODE=require (see pilot.env). The folder may be empty.
-    - ${PID_PILOT_CERTS:-./certs}:/app/certs:ro
-  networks: [pilot]
-  logging:
-    driver: json-file
-    options: { max-size: "10m", max-file: "5" }
-
 services:
-  pid-api-1:
-    <<: *api
-    container_name: pid-pilot-api-1
+  pid-api:
+    image: pid-api:pilot
+    container_name: pid-pilot-api
+    init: true
+    restart: unless-stopped
+    # Longer than SHUTDOWN_FORCE_MS (25 s in pilot.env): Docker never kills it before it has drained.
+    stop_grace_period: 30s
+    env_file:
+      - ./pilot.env
+      - ./secrets.pilot.env
+    environment:
+      NODE_ENV: production
+      PORT: 3010
+    volumes:
+      # Optional: the ApsaraDB CA for DATABASE_SSL_MODE=require (see pilot.env). The folder may be empty.
+      - ${PID_PILOT_CERTS:-./certs}:/app/certs:ro
     ports:
-      - "${PID_PILOT_BIND_IP:?set PID_PILOT_BIND_IP in /opt/pid-pilot/.env}:${PID_PILOT_API1_PORT:-13011}:3010"
-
-  pid-api-2:
-    <<: *api
-    container_name: pid-pilot-api-2
-    ports:
-      - "${PID_PILOT_BIND_IP:?set PID_PILOT_BIND_IP in /opt/pid-pilot/.env}:${PID_PILOT_API2_PORT:-13012}:3010"
+      # This server's own private address, never 0.0.0.0 (a copied value from the other zone fails to start).
+      - "${PID_PILOT_BIND_IP:?set PID_PILOT_BIND_IP in /opt/pid-pilot/.env}:${PID_PILOT_API_PORT:-13011}:3010"
+    networks: [pilot]
+    logging:
+      driver: json-file
+      options: { max-size: "10m", max-file: "5" }
 
 networks:
   pilot:
@@ -46,5 +40,5 @@ networks:
     ipam:
       config:
         # Required, no default on purpose. Outside 172.16.0.0/12 and the office ranges (guideline R8):
-        # preflight.sh suggests one.
+        # preflight.sh suggests one; Infra records it in the port and subnet register.
         - subnet: ${PID_SUBNET:?set PID_SUBNET in /opt/pid-pilot/.env - run deploy/zone-b-pilot/preflight.sh be}

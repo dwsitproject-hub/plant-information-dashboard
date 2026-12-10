@@ -14,4 +14,4 @@ read -rs PW; echo
 printf 'Again: '
 read -rs PW2; echo
 [ "$PW" = "$PW2" ] || { echo "STOP - the two entries differ" >&2; exit 1; }
-SEED_ADMIN_PASSWORD="$PW" "$HERE/dc.sh" be exec -T -e SEED_ADMIN_PASSWORD pid-api-1 npm run seed:admin -- --reset-password
+SEED_ADMIN_PASSWORD="$PW" "$HERE/dc.sh" be exec -T -e SEED_ADMIN_PASSWORD pid-api npm run seed:admin -- --reset-password

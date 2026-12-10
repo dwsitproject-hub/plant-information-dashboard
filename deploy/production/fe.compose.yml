@@ -25,6 +25,9 @@ services:
       # arrives through its gateway) and the server's own address. Anyone else is the visitor.
       PID_SUBNET: ${PID_SUBNET:?set PID_SUBNET in /opt/pid/.env - run deploy/production/preflight.sh fe}
       PID_FE_HOST_IP: ${PID_FE_HOST_IP:-172.28.80.50}
+      # Extra addresses allowed to report the visitor (the ALB, once the app is behind it). Default: none.
+      PID_TRUST_RANGE_1: ${PID_TRUST_RANGE_1:-127.0.0.1/32}
+      PID_TRUST_RANGE_2: ${PID_TRUST_RANGE_2:-127.0.0.1/32}
     volumes:
       # The production site config, from the checkout (rendered to /etc/nginx/conf.d/default.conf).
       - ./src/deploy/production/nginx/pid-web.conf.template:/etc/nginx/templates/default.conf.template:ro

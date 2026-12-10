@@ -1,7 +1,9 @@
-# ZONE B PILOT - frontend server. One nginx container: the built pages, and /api + /auth spread over BOTH
-# pilot API containers (PID_BACKEND_SERVERS). Same site config as production (deploy/production/nginx/
-# pid-web.conf.template, read from the checkout). Run through dc.sh fe (or release.sh).
-#   /opt/pid-pilot/.env   PID_SUBNET, PID_PILOT_WEB_BIND, PID_PILOT_FE_IP, PID_BACKEND_SERVERS (compose.env.example)
+# TWO-ZONE PILOT - frontend server (guideline runbook, Phase 6). ONE web container per frontend server: run
+# this file on FE Zone B (172.28.96.50) and on FE Zone A Test (172.28.85.50), same image, same settings except
+# the bind address. nginx serves the built pages and spreads /api and /auth over the ALB-Local INTERNAL
+# listener's two zone addresses (PID_BACKEND_SERVERS), never over a backend IP. Same site config as production
+# (deploy/production/nginx/pid-web.conf.template, read from the checkout). Run through dc.sh fe (or release.sh).
+#   /opt/pid-pilot/.env   see compose.env.example
 name: pid-pilot
 
 services:
@@ -10,14 +12,17 @@ services:
     container_name: pid-pilot-web
     restart: unless-stopped
     environment:
-      PID_BACKEND_SERVERS: ${PID_BACKEND_SERVERS:?set PID_BACKEND_SERVERS in /opt/pid-pilot/.env, e.g. server 172.28.96.51:13011; server 172.28.96.51:13012;}
-      # Who may report the visitor's address: this network and the server's own address.
+      PID_BACKEND_SERVERS: ${PID_BACKEND_SERVERS:?set PID_BACKEND_SERVERS in /opt/pid-pilot/.env (compose.env.example)}
+      # Who may report the visitor's address: this network, the server itself, and the ALB (its addresses
+      # are in the two vSwitch ranges, which Infra's ALB-Local uses).
       PID_SUBNET: ${PID_SUBNET:?set PID_SUBNET in /opt/pid-pilot/.env - run deploy/zone-b-pilot/preflight.sh fe}
       PID_FE_HOST_IP: ${PID_PILOT_FE_IP:?set PID_PILOT_FE_IP in /opt/pid-pilot/.env}
+      PID_TRUST_RANGE_1: ${PID_TRUST_RANGE_1:-172.28.80.0/20}
+      PID_TRUST_RANGE_2: ${PID_TRUST_RANGE_2:-172.28.96.0/20}
     volumes:
       - ${PID_SRC_DIR:?run through dc.sh}/deploy/production/nginx/pid-web.conf.template:/etc/nginx/templates/default.conf.template:ro
     ports:
-      - "${PID_PILOT_WEB_BIND:?set PID_PILOT_WEB_BIND in /opt/pid-pilot/.env, e.g. 172.28.96.50:8092}:80"
+      - "${PID_PILOT_WEB_BIND:?set PID_PILOT_WEB_BIND in /opt/pid-pilot/.env, this server's own IP and port}:80"
     networks: [pilot]
     healthcheck:
       test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1/healthz"]

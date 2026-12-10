@@ -64,6 +64,8 @@ services:
       PID_BACKEND_SERVERS: "server api1:3010; server api2:3010;"
       PID_SUBNET: 192.168.251.0/24
       PID_FE_HOST_IP: 127.0.0.1
+      PID_TRUST_RANGE_1: 127.0.0.1/32
+      PID_TRUST_RANGE_2: 127.0.0.1/32
     volumes:
       - ../production/nginx/pid-web.conf.template:/etc/nginx/templates/default.conf.template:ro
     ports: ["127.0.0.1:8095:80"]
