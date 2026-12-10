@@ -1,23 +1,20 @@
 Monitor Masuk dan Keluar Minyak (F/TNF-004)
-Status: OK
-Ran at: 2026-12-07 08:33:08 WIB
-Range: 2026-12-05 through 2026-12-07 (3 days)
+Status: FAILED
+Ran at: 2026-12-10 16:00:09 WIB
+Range: the job stopped before a date range was chosen
 Source: https://logsheet-builder.gamasap.com/report/index/200e78d6-a1d6-4cfe-b01c-69b02909d345
 
-The sync finished. Downloaded days were written to the database.
+The sync did not finish cleanly. The failed days below were not stored.
 
 Result
-- Downloaded: 3 days
+- Downloaded: 0 days
 - Skipped (no tickets): 0 days
-- Failed: 0 days
-- Database visits written: 136
+- Failed: 1 day
+- Database visits written: 0
 
 A day is downloaded when Total Ticket is greater than 0.
 Vehicle visits are stored in Postgres. The workbook stays as the downloaded source.
 
-Downloaded
-Date         Tickets  Visits  Workbook
-2026-12-05   41       41      F-TNF-004_2026-12-05.xlsx
-2026-12-06   52       52      F-TNF-004_2026-12-06.xlsx
-2026-12-07   43       43      F-TNF-004_2026-12-07.xlsx
+Failed
+-   Logsheet login failed. Check the identifier and password in Frontend/.env.sync
 

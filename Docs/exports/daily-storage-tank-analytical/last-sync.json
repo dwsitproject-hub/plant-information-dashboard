@@ -1,26 +1,10 @@
 {
-  "ranAt": "2026-12-07T01:33:31.269Z",
-  "result": "OK",
-  "from": "2026-12-05",
-  "to": "2026-12-07",
+  "ranAt": "2026-12-09T09:00:17.821Z",
+  "result": "FAILED",
+  "from": null,
+  "to": null,
   "downloaded": [],
-  "skipped": [
-    {
-      "day": "2026-12-05",
-      "tickets": 19,
-      "reason": "no analysis dated that day"
-    },
-    {
-      "day": "2026-12-06",
-      "tickets": 19,
-      "reason": "no analysis dated that day"
-    },
-    {
-      "day": "2026-12-07",
-      "tickets": 19,
-      "reason": "no analysis dated that day"
-    }
-  ],
+  "skipped": [],
   "failed": [],
-  "error": null
+  "error": "Logsheet login failed. Check the identifier and password in Frontend/.env.sync"
 }

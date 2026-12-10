@@ -991,3 +991,93 @@ Skipped because Total Ticket was 0
 2026-12-07   tickets 0
 
 ---
+Storage Tank Sounding Report (F/TNF-003)
+Status: OK
+Ran at: 2026-12-07 16:00:08 WIB
+Range: 2026-12-07 through 2026-12-07 (1 day)
+Source: https://logsheet-builder.gamasap.com/report/index/f80caa03-a6b0-4ad7-b823-459b2f828ce3
+
+The sync finished. Downloaded days were written to the database.
+
+Result
+- Downloaded: 1 day
+- Skipped (no tickets): 0 days
+- Failed: 0 days
+- Database soundings written: 27
+- Unknown tanks left off the sounding table: 0
+
+A day is downloaded when Total Ticket is greater than 0.
+Tank rows are stored in Postgres. This job does not rewrite the local dashboard JSON.
+
+Downloaded
+Date         Tickets  Tanks  Workbook
+2026-12-07   27       27     F-TNF-003_2026-12-07.xlsx
+
+---
+Storage Tank Sounding Report (F/TNF-003)
+Status: OK
+Ran at: 2026-12-08 16:00:10 WIB
+Range: 2026-12-08 through 2026-12-08 (1 day)
+Source: https://logsheet-builder.gamasap.com/report/index/f80caa03-a6b0-4ad7-b823-459b2f828ce3
+
+The sync finished. Downloaded days were written to the database.
+
+Result
+- Downloaded: 1 day
+- Skipped (no tickets): 0 days
+- Failed: 0 days
+- Database soundings written: 27
+- Unknown tanks left off the sounding table: 0
+
+A day is downloaded when Total Ticket is greater than 0.
+Tank rows are stored in Postgres. This job does not rewrite the local dashboard JSON.
+
+Downloaded
+Date         Tickets  Tanks  Workbook
+2026-12-08   27       27     F-TNF-003_2026-12-08.xlsx
+
+---
+Storage Tank Sounding Report (F/TNF-003)
+Status: FAILED
+Ran at: 2026-12-09 16:00:06 WIB
+Range: the job stopped before a date range was chosen
+Source: https://logsheet-builder.gamasap.com/report/index/f80caa03-a6b0-4ad7-b823-459b2f828ce3
+
+The sync did not finish cleanly. The failed days below were not stored.
+
+Result
+- Downloaded: 0 days
+- Skipped (no tickets): 0 days
+- Failed: 1 day
+- Database soundings written: 0
+- Unknown tanks left off the sounding table: 0
+
+A day is downloaded when Total Ticket is greater than 0.
+Tank rows are stored in Postgres. This job does not rewrite the local dashboard JSON.
+
+Failed
+-   Logsheet login failed. Check the identifier and password in Frontend/.env.sync
+
+---
+Storage Tank Sounding Report (F/TNF-003)
+Status: FAILED
+Ran at: 2026-12-10 16:00:06 WIB
+Range: the job stopped before a date range was chosen
+Source: https://logsheet-builder.gamasap.com/report/index/f80caa03-a6b0-4ad7-b823-459b2f828ce3
+
+The sync did not finish cleanly. The failed days below were not stored.
+
+Result
+- Downloaded: 0 days
+- Skipped (no tickets): 0 days
+- Failed: 1 day
+- Database soundings written: 0
+- Unknown tanks left off the sounding table: 0
+
+A day is downloaded when Total Ticket is greater than 0.
+Tank rows are stored in Postgres. This job does not rewrite the local dashboard JSON.
+
+Failed
+-   Logsheet login failed. Check the identifier and password in Frontend/.env.sync
+
+---

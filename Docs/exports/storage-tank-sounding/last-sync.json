@@ -1,34 +1,22 @@
 {
-  "ranAt": "2026-12-07 08:33:00 WIB",
-  "from": "2026-12-05",
-  "to": "2026-12-07",
+  "ranAt": "2026-12-08 16:00:10 WIB",
+  "from": "2026-12-08",
+  "to": "2026-12-08",
   "downloaded": [
     {
-      "day": "2026-12-05",
+      "day": "2026-12-08",
       "tickets": 27,
-      "bytes": 55888,
-      "file": "D:\\Cursor\\Plant Information Dashboard\\Docs\\exports\\storage-tank-sounding\\F-TNF-003_2026-12-05.xlsx",
-      "tanks": 27
-    },
-    {
-      "day": "2026-12-06",
-      "tickets": 27,
-      "bytes": 55894,
-      "file": "D:\\Cursor\\Plant Information Dashboard\\Docs\\exports\\storage-tank-sounding\\F-TNF-003_2026-12-06.xlsx",
+      "bytes": 55927,
+      "file": "D:\\Cursor\\Plant Information Dashboard\\Docs\\exports\\storage-tank-sounding\\F-TNF-003_2026-12-08.xlsx",
       "tanks": 27
     }
   ],
-  "skipped": [
-    {
-      "day": "2026-12-07",
-      "tickets": 0
-    }
-  ],
+  "skipped": [],
   "failed": [],
   "ingested": {
-    "downloaded": 2,
-    "skipped": 1,
-    "soundings": 54,
+    "downloaded": 1,
+    "skipped": 0,
+    "soundings": 27,
     "unknownTanks": [],
     "duplicateRows": []
   },

@@ -647,3 +647,46 @@ Skipped
 Failed
 None.
 ————————————————————————————————————————
+Daily Storage Tank Analytical Result (F/QCO-001)
+Ran: 07 Dec 2026, 16:00 Asia/Jakarta
+Range: 2026-12-05 through 2026-12-07
+Result: OK
+
+Stored in the database
+2026-12-07   tickets 19   analysed T07, T11, T22, T24, T26, T27   certificates 19
+
+Skipped
+2026-12-05   tickets 19   no analysis dated that day
+2026-12-06   tickets 19   no analysis dated that day
+
+Failed
+None.
+————————————————————————————————————————
+Daily Storage Tank Analytical Result (F/QCO-001)
+Ran: 08 Dec 2026, 16:00 Asia/Jakarta
+Range: 2026-12-08 through 2026-12-08
+Result: OK
+
+Stored in the database
+2026-12-08   tickets 20   analysed T04, T08, T11, T12, T15, T16, T21, T22, T24, T26   certificates 20
+
+Skipped
+None.
+
+Failed
+None.
+————————————————————————————————————————
+Daily Storage Tank Analytical Result (F/QCO-001)
+Ran: 09 Dec 2026, 16:00 Asia/Jakarta
+Range: null through null
+Result: FAILED
+
+Stored in the database
+None.
+
+Skipped
+None.
+
+Failed
+Logsheet login failed. Check the identifier and password in Frontend/.env.sync
+————————————————————————————————————————

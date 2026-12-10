@@ -1,49 +1,49 @@
 {
-  "ranAt": "2026-12-07 08:38:18 WIB",
-  "status": "OK",
-  "durationMs": 329775,
+  "ranAt": "2026-12-10 16:00:26 WIB",
+  "status": "FAILED",
+  "durationMs": 22842,
   "jobs": [
     {
       "name": "sounding",
-      "exitCode": 0,
-      "durationMs": 11763,
-      "status": "OK"
+      "exitCode": 1,
+      "durationMs": 3150,
+      "status": "FAILED"
     },
     {
       "name": "tnf004",
-      "exitCode": 0,
-      "durationMs": 7790,
-      "status": "OK"
+      "exitCode": 1,
+      "durationMs": 2426,
+      "status": "FAILED"
     },
     {
       "name": "rfa004a",
-      "exitCode": 0,
-      "durationMs": 6803,
-      "status": "OK"
+      "exitCode": 1,
+      "durationMs": 2647,
+      "status": "FAILED"
     },
     {
       "name": "rfa004b",
-      "exitCode": 0,
-      "durationMs": 6429,
-      "status": "OK"
+      "exitCode": 1,
+      "durationMs": 2984,
+      "status": "FAILED"
     },
     {
       "name": "analytical",
-      "exitCode": 0,
-      "durationMs": 10524,
-      "status": "OK"
+      "exitCode": 1,
+      "durationMs": 3092,
+      "status": "FAILED"
     },
     {
       "name": "refinery-quality",
-      "exitCode": 0,
-      "durationMs": 182613,
-      "status": "OK"
+      "exitCode": 1,
+      "durationMs": 2299,
+      "status": "FAILED"
     },
     {
       "name": "utility",
-      "exitCode": 0,
-      "durationMs": 103618,
-      "status": "OK"
+      "exitCode": 1,
+      "durationMs": 6227,
+      "status": "FAILED"
     }
   ]
 }

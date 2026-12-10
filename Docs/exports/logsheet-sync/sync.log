@@ -544,3 +544,59 @@ refinery-quality    OK      exit 0     183s
 utility             OK      exit 0     104s
 
 ---
+Status: OK
+Finished: 2026-12-07 16:04:38 WIB
+Duration: 275s
+
+Jobs
+sounding            OK      exit 0     5s
+tnf004              OK      exit 0     6s
+rfa004a             OK      exit 0     9s
+rfa004b             OK      exit 0     8s
+analytical          OK      exit 0     13s
+refinery-quality    OK      exit 0     197s
+utility             OK      exit 0     36s
+
+---
+Status: FAILED
+Finished: 2026-12-08 16:08:48 WIB
+Duration: 524s
+
+Jobs
+sounding            OK      exit 0     7s
+tnf004              OK      exit 0     6s
+rfa004a             OK      exit 0     6s
+rfa004b             OK      exit 0     7s
+analytical          OK      exit 0     9s
+refinery-quality    FAILED  exit 1     429s
+utility             OK      exit 0     61s
+
+---
+Status: FAILED
+Finished: 2026-12-09 16:00:22 WIB
+Duration: 19s
+
+Jobs
+sounding            FAILED  exit 1     3s
+tnf004              FAILED  exit 1     3s
+rfa004a             FAILED  exit 1     3s
+rfa004b             FAILED  exit 1     3s
+analytical          FAILED  exit 1     3s
+refinery-quality    FAILED  exit 1     2s
+utility             FAILED  exit 1     2s
+
+---
+Status: FAILED
+Finished: 2026-12-10 16:00:26 WIB
+Duration: 23s
+
+Jobs
+sounding            FAILED  exit 1     3s
+tnf004              FAILED  exit 1     2s
+rfa004a             FAILED  exit 1     3s
+rfa004b             FAILED  exit 1     3s
+analytical          FAILED  exit 1     3s
+refinery-quality    FAILED  exit 1     2s
+utility             FAILED  exit 1     6s
+
+---

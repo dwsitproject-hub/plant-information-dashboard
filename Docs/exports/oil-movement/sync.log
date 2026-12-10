@@ -1047,3 +1047,89 @@ Date         Tickets  Visits  Workbook
 2026-12-07   43       43      F-TNF-004_2026-12-07.xlsx
 
 ---
+Monitor Masuk dan Keluar Minyak (F/TNF-004)
+Status: OK
+Ran at: 2026-12-07 16:00:14 WIB
+Range: 2026-12-07 through 2026-12-07 (1 day)
+Source: https://logsheet-builder.gamasap.com/report/index/200e78d6-a1d6-4cfe-b01c-69b02909d345
+
+The sync finished. Downloaded days were written to the database.
+
+Result
+- Downloaded: 1 day
+- Skipped (no tickets): 0 days
+- Failed: 0 days
+- Database visits written: 53
+
+A day is downloaded when Total Ticket is greater than 0.
+Vehicle visits are stored in Postgres. The workbook stays as the downloaded source.
+
+Downloaded
+Date         Tickets  Visits  Workbook
+2026-12-07   53       53      F-TNF-004_2026-12-07.xlsx
+
+---
+Monitor Masuk dan Keluar Minyak (F/TNF-004)
+Status: OK
+Ran at: 2026-12-08 16:00:16 WIB
+Range: 2026-12-08 through 2026-12-08 (1 day)
+Source: https://logsheet-builder.gamasap.com/report/index/200e78d6-a1d6-4cfe-b01c-69b02909d345
+
+The sync finished. Downloaded days were written to the database.
+
+Result
+- Downloaded: 1 day
+- Skipped (no tickets): 0 days
+- Failed: 0 days
+- Database visits written: 29
+
+A day is downloaded when Total Ticket is greater than 0.
+Vehicle visits are stored in Postgres. The workbook stays as the downloaded source.
+
+Downloaded
+Date         Tickets  Visits  Workbook
+2026-12-08   29       29      F-TNF-004_2026-12-08.xlsx
+
+---
+Monitor Masuk dan Keluar Minyak (F/TNF-004)
+Status: FAILED
+Ran at: 2026-12-09 16:00:09 WIB
+Range: the job stopped before a date range was chosen
+Source: https://logsheet-builder.gamasap.com/report/index/200e78d6-a1d6-4cfe-b01c-69b02909d345
+
+The sync did not finish cleanly. The failed days below were not stored.
+
+Result
+- Downloaded: 0 days
+- Skipped (no tickets): 0 days
+- Failed: 1 day
+- Database visits written: 0
+
+A day is downloaded when Total Ticket is greater than 0.
+Vehicle visits are stored in Postgres. The workbook stays as the downloaded source.
+
+Failed
+-   Logsheet login failed. Check the identifier and password in Frontend/.env.sync
+
+---
+Monitor Masuk dan Keluar Minyak (F/TNF-004)
+Status: FAILED
+Ran at: 2026-12-10 16:00:09 WIB
+Range: the job stopped before a date range was chosen
+Source: https://logsheet-builder.gamasap.com/report/index/200e78d6-a1d6-4cfe-b01c-69b02909d345
+
+The sync did not finish cleanly. The failed days below were not stored.
+
+Result
+- Downloaded: 0 days
+- Skipped (no tickets): 0 days
+- Failed: 1 day
+- Database visits written: 0
+
+A day is downloaded when Total Ticket is greater than 0.
+Vehicle visits are stored in Postgres. The workbook stays as the downloaded source.
+
+Failed
+-   Logsheet login failed. Check the identifier and password in Frontend/.env.sync
+
+---
