@@ -10,7 +10,8 @@
 import fs from 'node:fs'
 import { crossCheck, parseDailyReport, parseStockSheet, SheetMismatchError } from './parse.js'
 import { validateProfile } from './profile.js'
-import { readSheets, sheetsFor } from './readWorkbook.js'
+import { readDaySheets, readSheets, sheetsFor } from './readWorkbook.js'
+import { dateCellOf, hasFormCode, parseStrWorkbook } from './strParse.js'
 
 const chunks = []
 for await (const chunk of process.stdin) chunks.push(chunk)
@@ -23,6 +24,28 @@ try {
   const { file, profile: rawProfile, today } = JSON.parse(Buffer.concat(chunks).toString('utf8'))
   const profile = validateProfile(rawProfile)
   const buffer = fs.readFileSync(file)
+  if (profile.layout === 'daySheets') {
+    let picked
+    try {
+      // Only day sheets from the load-from date on are read in full.
+      picked = readDaySheets(buffer, (name, head) => {
+        if (!hasFormCode(head, profile)) return false
+        const date = dateCellOf(head, profile)
+        return Boolean(date) && (!profile.rules.loadFrom || date >= profile.rules.loadFrom) && date <= today
+      })
+    } catch (error) {
+      reply({ ok: false, code: error.code === 'not_xlsx' ? 'not_xlsx' : 'unreadable', message: error.code === 'not_xlsx' ? 'The file is not an .xlsx workbook.' : `The workbook could not be read: ${error.message}` })
+      process.exit(0)
+    }
+    if (!picked.sheets.length) {
+      const from = profile.rules.loadFrom ? ` from ${profile.rules.loadFrom}` : ''
+      reply({ ok: false, code: 'sheet_mismatch', message: `The workbook has no day sheet${from} (${profile.formCode ?? 'form'} with a date in ${profile.dateCell}).`, problems: [`${picked.available.length} sheet(s) in the file, none is a day sheet${from}`] })
+      process.exit(0)
+    }
+    const parsed = parseStrWorkbook(picked.sheets, profile, { today })
+    reply({ ok: true, parsed, daily: null, check: [] })
+    process.exit(0)
+  }
   let sheets
   try {
     ;({ sheets } = readSheets(buffer, sheetsFor(profile)))

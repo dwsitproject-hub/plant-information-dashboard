@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useRef, useState } from 'react'
+import { Fragment, useCallback, useEffect, useRef, useState } from 'react'
 import { api, ApiError, apiUrl } from '../../data/api.ts'
 import { useActiveSite } from '../../data/ActiveSiteContext.tsx'
 import { useAuth } from '../../data/AuthContext.tsx'
@@ -22,6 +22,10 @@ interface Source {
   lastRunOk: boolean | null
   lastError: string | null
   summary: {
+    layout: string
+    quantitySource: 'atg' | 'manual' | null
+    dateCell: string | null
+    formCode: string | null
     sheet: string
     dateColumn: string
     commodityId: string | null
@@ -38,12 +42,31 @@ interface Change {
   tankCode: string
   recordedOn: string
   ageDays: number
-  diffs: Array<{ metric: string; from: number | null; to: number }>
+  diffs: Array<{ metric: string; from: number | string | null; to: number | string }>
 }
 
 interface Warning {
   kind: string
   message: string
+}
+
+interface LatestQuality {
+  code: string
+  label: string
+  kind: 'single' | 'sample' | 'text'
+  value: number | null
+  top: number | null
+  bottom: number | null
+  text: string | null
+}
+
+interface LatestTank {
+  tankCode: string
+  cargo: string
+  section: string
+  strKg: number
+  gaugeKg: number | null
+  quality: LatestQuality[]
 }
 
 interface Result {
@@ -61,6 +84,12 @@ interface Result {
   warnings?: Warning[]
   warningCount?: number
   blockedByOtherSource?: number
+  quantitySource?: 'atg' | 'manual'
+  unmatched?: Array<{ code: string; cargo: string; days: number }>
+  gaugeCompared?: { days: number; differing: number }
+  latest?: { date: string; tanks: LatestTank[] }
+  soundings?: number
+  keptGauge?: number
   crossCheck?: Array<{ label: string; tankCode: string; date: string; stockSheetKg: number | null; dailyReportKg: number | null; same: boolean }>
   stats?: { textDateRows: number; droppedAfterCutoff: number; droppedBeforeLoadFrom: number }
 }
@@ -89,6 +118,41 @@ const REASON: Record<string, string> = {
 }
 
 const METRIC_LABEL: Record<string, string> = { stock_kg: 'Stock kg', ffa: 'FFA %', moisture_impurities: 'M&I %' }
+
+/** lab.ffa.bottom -> "FFA bottom"; lab.moisture_30cm.top -> "moisture 30cm top". The workbook's own header is shown elsewhere. */
+const metricName = (metric: string) => {
+  if (METRIC_LABEL[metric]) return METRIC_LABEL[metric]
+  return metric.replace(/^lab\./, '').replace(/[._]/g, ' ').replace(/^(\w+)/, (w) => (w.length <= 4 ? w.toUpperCase() : w))
+}
+
+const n3 = (n: number | null | undefined) => (n == null ? '—' : String(Math.round(n * 1000) / 1000))
+
+/** The tests of one tank as a small grid: test, top, bottom. A single value or text spans both sample columns. */
+function QualityGrid({ tests }: { tests: LatestQuality[] }) {
+  if (!tests.length) return <span className="admin-sub">—</span>
+  return (
+    <div style={{ display: 'grid', gridTemplateColumns: 'max-content max-content max-content', columnGap: 14, rowGap: 2, whiteSpace: 'nowrap' }}>
+      <span />
+      <span className="admin-sub">Top</span>
+      <span className="admin-sub">Bottom</span>
+      {tests.map((q) => (
+        <Fragment key={q.code}>
+          <span className="admin-sub">{q.label}</span>
+          {q.kind === 'sample' ? (
+            <>
+              <span>{n3(q.top)}</span>
+              <span>{n3(q.bottom)}</span>
+            </>
+          ) : q.kind === 'single' ? (
+            <span style={{ gridColumn: '2 / 4' }}>{n3(q.value)}</span>
+          ) : (
+            <span className="admin-sub" style={{ gridColumn: '2 / 4' }}>{q.text}</span>
+          )}
+        </Fragment>
+      ))}
+    </div>
+  )
+}
 
 const kg = (n: number | null | undefined) => (n == null ? '—' : Math.round(n).toLocaleString('en-US'))
 const when = (iso: string | null) => (iso ? new Date(iso).toLocaleString() : '—')
@@ -120,6 +184,7 @@ export function ExcelReportsPage() {
   const [busy, setBusy] = useState<'preview' | 'apply' | null>(null)
   const [confirmed, setConfirmed] = useState(false)
   const [force, setForce] = useState(false)
+  const [quantity, setQuantity] = useState<'atg' | 'manual' | null>(null)
   const [error, setError] = useState<string | null>(null)
   const [notice, setNotice] = useState<string | null>(null)
   const [showProfile, setShowProfile] = useState(false)
@@ -162,13 +227,18 @@ export function ExcelReportsPage() {
 
   const reasonOf = (code?: string) => (code ? (REASON[code] ?? code) : 'Request failed')
 
-  const run = async (mode: 'preview' | 'apply', chosen: File | null = file) => {
+  const isDaySheets = source?.summary.layout === 'daySheets'
+  const quantityChoice = quantity ?? source?.summary.quantitySource ?? 'atg'
+
+  const run = async (mode: 'preview' | 'apply', chosen: File | null = file, quantityOverride: 'atg' | 'manual' | null = null) => {
     if (!chosen || sourceId == null) return
     setBusy(mode)
     setError(null)
     setNotice(null)
     try {
-      const flags = mode === 'apply' ? `?${confirmed ? 'allowRevisions=1&' : ''}${force ? 'force=1' : ''}` : ''
+      const chosenQuantity = quantityOverride ?? quantityChoice
+      const quantityFlag = isDaySheets ? `quantity=${chosenQuantity}&` : ''
+      const flags = mode === 'apply' ? `?${quantityFlag}${confirmed ? 'allowRevisions=1&' : ''}${force ? 'force=1' : ''}` : isDaySheets ? `?${quantityFlag}` : ''
       const { status, body } = await send(`${base}/${sourceId}/${mode}${flags}`, chosen)
       if (status >= 400 && status !== 422) {
         setError(reasonOf(body.error))
@@ -266,12 +336,14 @@ export function ExcelReportsPage() {
             ) : null}
           </div>
           <p className="admin-sub">
-            Sheet “{source.summary.sheet}”, dates in column {source.summary.dateColumn}, stock in {source.summary.unit}.
+            {isDaySheets
+              ? `One sheet per day (form ${source.summary.formCode ?? '—'}), the date in ${source.summary.dateCell}. Tanks are matched to the plant by code; quality is read per section.`
+              : `Sheet “${source.summary.sheet}”, dates in column ${source.summary.dateColumn}, stock in ${source.summary.unit}.`}
             {source.summary.loadFrom ? ` Loads from ${source.summary.loadFrom}.` : ' Loads every day in the file.'}
             {source.summary.filePattern ? ` Expected file: ${source.summary.filePattern}.` : ''}
             {' '}Last load: {source.lastRunAt ? `${when(source.lastRunAt)} — ${source.lastRunOk ? 'ok' : `failed: ${source.lastError ?? ''}`}` : 'none yet'}.
           </p>
-          <div className="master-table-wrap">
+          {isDaySheets ? null : <div className="master-table-wrap">
             <table className="master-table">
               <thead><tr><th>Columns from</th><th>Name in the workbook</th><th>Tank</th><th>Other names</th><th>Commodity</th></tr></thead>
               <tbody>
@@ -286,13 +358,28 @@ export function ExcelReportsPage() {
                 ))}
               </tbody>
             </table>
-          </div>
+          </div>}
         </section>
       ) : null}
 
       {source && canEdit ? (
         <section className="master-panel">
           <h2>Load a workbook</h2>
+          {isDaySheets ? (
+            <fieldset className="admin-toolbar__tools" style={{ border: 0, padding: 0 }}>
+              <legend className="admin-sub">Stock quantity from</legend>
+              {(['atg', 'manual'] as const).map((choice) => (
+                <label key={choice}>
+                  <input type="radio" name="quantity-source" checked={quantityChoice === choice} disabled={busy !== null}
+                    onChange={() => { setQuantity(choice); setConfirmed(false); setForce(false); if (file) void run('preview', file, choice) }} />{' '}
+                  {choice === 'atg' ? 'ATG (gauge)' : 'Manual (the STR quantity)'}
+                </label>
+              ))}
+              <span className="admin-sub">
+                The STR quantity is always kept. Manual also writes it as stock for days the gauge has no reading; the gauge is never overwritten.
+              </span>
+            </fieldset>
+          ) : null}
           <div className="admin-toolbar__tools">
             <input ref={input} type="file" accept=".xlsx" className="admin-input" aria-label="Workbook"
               onChange={(e) => choose(e.target.files?.[0] ?? null)} disabled={busy !== null} />
@@ -325,6 +412,45 @@ export function ExcelReportsPage() {
                 <div className="prod-kpi"><span className="prod-kpi__label">Changed</span><span className="prod-kpi__value">{result.plan.counts.changed}</span></div>
               </div>
               {result.tanksCreated?.length ? <p className="admin-sub">New tanks will be created: {result.tanksCreated.join(', ')}.</p> : null}
+              {result.gaugeCompared ? (
+                <p className="admin-sub">
+                  Stock quantity from {result.quantitySource === 'manual' ? 'the STR (manual)' : 'the gauge (ATG)'}.
+                  {result.soundings != null ? ` ${result.soundings} stock reading(s) written, ${result.keptGauge ?? 0} kept from the gauge.` : ''}
+                  {' '}STR and gauge both have a reading for {result.gaugeCompared.days} tank-day(s); {result.gaugeCompared.differing} differ by more than 2%.
+                </p>
+              ) : null}
+
+              {result.latest?.tanks.length ? (
+                <>
+                  <h3>Latest day, {result.latest.date} ({result.latest.tanks.length} tanks matched)</h3>
+                  <div className="master-table-wrap">
+                    <table className="master-table">
+                      <thead><tr><th>Tank</th><th>STR cargo</th><th>STR kg</th><th>Gauge kg</th><th>Difference</th><th>Quality</th></tr></thead>
+                      <tbody>
+                        {result.latest.tanks.map((t) => {
+                          const diff = t.gaugeKg == null ? null : t.strKg - t.gaugeKg
+                          return (
+                            <tr key={t.tankCode}>
+                              <td>{t.tankCode}</td>
+                              <td>{t.cargo}</td>
+                              <td>{kg(t.strKg)}</td>
+                              <td>{kg(t.gaugeKg)}</td>
+                              <td>{diff == null ? '—' : <span className={Math.abs(diff) > Math.max(1000, 0.02 * Math.max(t.strKg, t.gaugeKg ?? 0)) ? undefined : 'admin-sub'} style={Math.abs(diff) > Math.max(1000, 0.02 * Math.max(t.strKg, t.gaugeKg ?? 0)) ? { color: '#b42318', fontWeight: 600 } : undefined}>{diff > 0 ? '+' : ''}{kg(diff)}</span>}</td>
+                              <td><QualityGrid tests={t.quality} /></td>
+                            </tr>
+                          )
+                        })}
+                      </tbody>
+                    </table>
+                  </div>
+                </>
+              ) : null}
+              {result.unmatched?.length ? (
+                <details>
+                  <summary className="admin-sub">{result.unmatched.length} row(s) in the STR have no tank in this plant and are skipped</summary>
+                  <ul className="admin-sub">{result.unmatched.map((u) => <li key={u.code}>{u.code} ({u.cargo}), {u.days} day(s)</li>)}</ul>
+                </details>
+              ) : null}
               {result.blockedByOtherSource ? <p className="master-error">{result.blockedByOtherSource} reading(s) conflict with a row another source wrote and will be skipped.</p> : null}
 
               {result.crossCheck?.length ? (
@@ -359,9 +485,9 @@ export function ExcelReportsPage() {
                         {result.plan.changed.flatMap((c) =>
                           c.diffs.map((d) => (
                             <tr key={`${c.tankCode}|${c.recordedOn}|${d.metric}`}>
-                              <td>{c.tankCode}</td><td>{c.recordedOn}</td><td>{METRIC_LABEL[d.metric] ?? d.metric}</td>
-                              <td>{d.metric === 'stock_kg' ? kg(d.from) : (d.from ?? '—')}</td>
-                              <td>{d.metric === 'stock_kg' ? kg(d.to) : d.to}</td>
+                              <td>{c.tankCode}</td><td>{c.recordedOn}</td><td>{metricName(d.metric)}</td>
+                              <td>{d.metric === 'stock_kg' && typeof d.from === 'number' ? kg(d.from) : (d.from ?? '—')}</td>
+                              <td>{d.metric === 'stock_kg' && typeof d.to === 'number' ? kg(d.to) : d.to}</td>
                               <td>{c.ageDays}</td>
                             </tr>
                           )),
