@@ -57,6 +57,16 @@ Also required by the guideline:
 6. Jump-host SSH target after cutover.
 7. Image registry for DR (D5).
 
+## Progress
+
+| Step | Status |
+|---|---|
+| 1. Score the app | Done, awaiting HA lead review |
+| 2. Code and config on SIT | Done; in `main` and in releases v1.0.4 / v1.0.5 |
+| 3. Two-node test | Done locally: `deploy/ha-test/ha-test.sh`, 19 of 19 checks |
+| 4. Isolated Zone B pilot | Kit ready: `deploy/zone-b-pilot/` (runbook in its README). Needs Infra: clean servers, pilot database, subnet |
+| 5-7. ALB onboarding, cutover, remove old path | Not started |
+
 ## Gate
 
 Step 1 passes when the HA lead has reviewed this list.
