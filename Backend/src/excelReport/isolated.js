@@ -45,6 +45,7 @@ export async function parseWorkbookIsolated({ buffer, profile, today }, options 
 
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'pid-excel-'))
   const file = path.join(dir, 'workbook.xlsx')
+  const resultFile = path.join(dir, 'result.json')
   try {
     fs.writeFileSync(file, buffer, { mode: 0o600 })
     return await new Promise((resolve, reject) => {
@@ -79,16 +80,21 @@ export async function parseWorkbookIsolated({ buffer, profile, today }, options 
       proc.on('error', (error) => finish(reject, error))
       proc.on('close', (code) => {
         if (settled) return
-        const text = Buffer.concat(out).toString('utf8')
         try {
-          finish(resolve, JSON.parse(text))
+          // The answer is in the file the reader was given, not in the pipe (see readChild.js).
+          const stat = fs.statSync(resultFile)
+          if (stat.size > MAX_OUTPUT_BYTES) {
+            finish(resolve, { ok: false, code: 'parse_too_large', message: 'The workbook produced more data than allowed and was stopped.' })
+            return
+          }
+          finish(resolve, JSON.parse(fs.readFileSync(resultFile, 'utf8')))
         } catch {
-          // No JSON: the child died (out of memory, killed). Say so, never expose its output.
+          // No answer: the reader died (out of memory, killed). Say so, never expose its output.
           finish(resolve, { ok: false, code: 'parse_failed', message: `The workbook could not be read (the reader stopped, exit ${code}). It may be too large or damaged.` })
         }
       })
       proc.stdin.on('error', () => {})
-      proc.stdin.end(JSON.stringify({ file, profile, today }))
+      proc.stdin.end(JSON.stringify({ file, profile, today, resultFile }))
     })
   } finally {
     active -= 1
