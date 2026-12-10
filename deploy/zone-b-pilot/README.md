@@ -8,15 +8,14 @@ The local rehearsal of the same checks is `deploy/ha-test/ha-test.sh`.
 
 | Node | IP | Runs | Port |
 |---|---|---|---|
-| FE Zone A Test | 172.28.85.50 | `pid-pilot-web` (nginx: pages, /healthz, /api + /auth proxy) | 8092 |
-| FE Zone B | 172.28.96.50 | the same image | 8092 |
+| FE Zone A Test | 172.28.85.50 | `pid-pilot-web` (nginx: pages, /healthz, /api + /auth proxy) | 8093 |
+| FE Zone B | 172.28.96.50 | the same image | 8093 |
 | BE Zone A Test | 172.28.85.51 | `pid-pilot-api` | 13011 |
 | BE Zone B | 172.28.96.51 | `pid-pilot-api` | 13011 |
 | ALB-Local | 172.28.92.68 (A), 172.28.103.207 (B) | HTTP:80 rule `pid-pilot.kpndomain.com` -> both frontends; internal HTTP:**13010** (frontends only) -> both backends | 80, 13010 |
 
-Ports are PID's own: PM's pilot uses 8082, 13001 and 13000 on the same servers. Confirm 8092, 13011 and 13010 are
-free and recorded in Infra's register (preflight checks the host side). Request path: browser -> ALB :80 -> FE
-:8092 -> nginx sends /api to the ALB :13010 -> BE :13011 -> staging RDS.
+Ports are PID's own. 8092 is taken by the Overtime pilot on FE Zone A Test, so PID uses 8093; 13011 and 13010 were free on 10 Dec. Confirm all three are in Infra's register (preflight checks the host side). Request path: browser -> ALB :80 -> FE
+:8093 -> nginx sends /api to the ALB :13010 -> BE :13011 -> staging RDS.
 
 What PID does **not** need from the runbook: **Phase 3 (Synology)** and the **mail catcher**. PID stores no files
 (the Excel parser only uses a scratch temp folder) and sends no e-mail. Everything else applies.
@@ -29,26 +28,26 @@ here. Passwords go in with `nano`, never on a command line. `FILL_` marks a valu
 
 PM's pilot used these same servers, so most should hold. Confirm with Infra before you start:
 
-1. Servers built from a clean image, not clones (Phase 2 step 1 shows what is on them).
+1. Servers: they are clones, not clean (surveyed 10 Dec with `assess.sh`). Clean up only PID's own leftovers: `/etc/cron.d/pid-production` on both BEs, the production `pid-api` / `pid-web` containers (FE Zone B's is running) and `/opt/pid` (copied production secrets).
 2. Internet through the NAT gateway: `curl -sS -m 10 -o /dev/null -w "%{http_code}\n" https://github.com` prints 200 on all four.
 3. Each vSwitch is on route table `vtb-k1aud9ikcs1qclmxrigna`, and the office is routed to whole ranges `172.28.80.0/20` and `172.28.96.0/20`.
-4. **Security group KPN-EUP**, one rule per line with a description naming PID: FE port **8092** and BE port **13011** from `172.28.80.0/20` and `172.28.96.0/20`.
+4. **Security group KPN-EUP**, one rule per line with a description naming PID: FE port **8093** and BE port **13011** from `172.28.80.0/20` and `172.28.96.0/20`.
 5. **RDS whitelist:** both backend IPs (172.28.85.51, 172.28.96.51) on the staging RDS; BE Zone B also on the production RDS, read once for the copy. Check `SHOW max_connections;` against 2 x `PG_POOL_MAX` (10).
-6. **Port and subnet register:** PID's FE 8092, BE 13011, ALB internal listener 13010 and a Docker `/24` per server.
+6. **Port and subnet register:** PID's FE 8093, BE 13011, ALB internal listener 13010 and a Docker `/24` per server.
 7. **Test hostname** `pid-pilot.kpndomain.com`: no DNS record, testers use a hosts-file line (Phase 7).
 
 ## Phase 2: prepare every server (all four)
 
 Run as root over PuTTY; **`hostname -I | awk '{print $1}'` first**, it must print the server you meant.
 
-1. **What already runs.** `docker ps --format '{{.Names}}\t{{.Status}}\t{{.Ports}}'`, `crontab -l; ls /etc/cron.d`, `systemctl is-active nginx`, `grep -nE 'cifs|nfs' /etc/fstab`. On a clean server the rest is empty. On a clone, get Infra's agreement, then stop what is not yours (`docker update --restart=no <name> && docker stop <name>`, `systemctl disable --now nginx`, comment out copied cron lines and `//172.30.1.94/` fstab lines).
+1. **What already runs.** `docker ps --format '{{.Names}}\t{{.Status}}\t{{.Ports}}'`, `crontab -l; ls /etc/cron.d`, `systemctl is-active nginx`, `grep -nE 'cifs|nfs' /etc/fstab`. These servers also host the JPS and PM Tool pilots, so expect their containers: leave them alone. On a clone, get Infra's agreement before stopping anything that is not yours (JPS found leftover production cron and Synology mounts on BE Zone A Test).
 2. **Host routes.** `ip route`, `ip route get 172.30.1.94`, `ip route get 172.30.61.190`. They must say `via <vSwitch gateway> dev eth0` (Zone A 172.28.95.253, Zone B 172.28.111.253), never `dev br-...`. The guideline's Phase 2 step 2 has the fixes.
 3. **Code.** `cd /opt && git clone https://github.com/dwsitproject-hub/plant-information-dashboard.git && git -C /opt/plant-information-dashboard checkout sit`
 4. **Settings folder.** `mkdir -p /opt/pid-pilot && chmod 700 /opt/pid-pilot`, then copy the examples in (below).
 5. **Preflight (read-only).** `bash /opt/plant-information-dashboard/deploy/zone-b-pilot/preflight.sh be` on a backend, `... fe` on a frontend. Add `RDS_HOST=<production db host>` on BE Zone B.
 
 **Phase 2 is done when** preflight shows no FAIL line on any of the four servers and the routes show the gateway.
-Preflight prints a `PID_SUBNET` for **that server**: put it in that server's `.env`.
+Preflight prints a `PID_SUBNET` for **that server**: put it in that server's `.env`. Subnets must be unique per app on a shared server (PM 192.168.250.0/24, JPS 192.168.251.0/24): PID uses **192.168.247.0/24** on all four (free everywhere on 10 Dec; preflight's own suggestion may differ per server, ignore it).
 
 ## Phase 4: test database (BE Zone B)
 
@@ -79,7 +78,7 @@ Preflight prints a `PID_SUBNET` for **that server**: put it in that server's `.e
 
 | Step | Setting |
 |---|---|
-| 1. Server group `pid-pilot-web` | FE 172.28.85.50 and 172.28.96.50 on **8092**, weight 100. Health check HTTP **HEAD `/healthz`**, timeout 2 s, interval 2 s, healthy 2, unhealthy 2, `http_2xx` only. Draining on, 30 s. Session persistence off |
+| 1. Server group `pid-pilot-web` | FE 172.28.85.50 and 172.28.96.50 on **8093**, weight 100. Health check HTTP **HEAD `/healthz`**, timeout 2 s, interval 2 s, healthy 2, unhealthy 2, `http_2xx` only. Draining on, 30 s. Session persistence off |
 | 2. Rule on HTTP:80 | Domain `pid-pilot.kpndomain.com` -> forward to `pid-pilot-web`. Leave the default action alone |
 | 3. Server group `pid-pilot-api` | BE 172.28.85.51 and 172.28.96.51 on **13011**, weight 100. Health check HTTP **GET `/api/v1/health/ready`**, same 2 s / 2 s / 2 / 2, `http_2xx`. Draining on, 30 s |
 | 4. Internal listener | HTTP **13010**, name `pid-pilot-api-internal`, default action -> `pid-pilot-api`. Request timeout 120 s, idle timeout **75 s**, add X-Forwarded-For |

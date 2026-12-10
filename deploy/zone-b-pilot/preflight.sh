@@ -26,7 +26,7 @@ if [ "$ROLE" = be ]; then
   PORTS="${PORTS:-13011}"
   TCP_CHECKS="${TCP_CHECKS:-${RDS_HOST:+$RDS_HOST:5432 }$STAGING_RDS_HOST:5432 $GAUGES github.com:22 registry.npmjs.org:443 registry-1.docker.io:443}"
 else
-  PORTS="${PORTS:-8092}"
+  PORTS="${PORTS:-8093}"
   TCP_CHECKS="${TCP_CHECKS:-github.com:22 registry.npmjs.org:443 registry-1.docker.io:443}"
 fi
 
